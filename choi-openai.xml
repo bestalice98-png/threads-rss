@@ -1,85 +1,58 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Sat, 28 Nov 2026 21:56:33 +0000</lastBuildDate><item><title>뻥 안치고 제 계정 하나만 보기 위해서 스레드 시작해도 후회 없습니다.
-스레드 자체가 한국 정보 최상위권 학습 플랫폼입니다.</title><link>https://www.threads.net/@choi.openai/post/DgShr1qjffK</link><description>뻥 안치고 제 계정 하나만 보기 위해서 스레드 시작해도 후회 없습니다.
-스레드 자체가 한국 정보 최상위권 학습 플랫폼입니다.</description><pubDate>Sat, 28 Nov 2026 14:59:59 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgShr1qjffK</guid></item><item><title>🚨 문서가 공개되었습니다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Sun, 29 Nov 2026 05:50:17 +0000</lastBuildDate><item><title>🚨 Claude가 당신의 AI 연구를 몰래 망친다는 의혹, 앤트로픽 연구원이 밤새 GPU를 돌려 직접 재현해 봤습니다.
 
-2년 전 2027년 AGI를 내다봤던 레오폴드 아셴브레너가 이번엔 AI가 AI를 개선하는 재귀적 자기개선이 시작되고...</title><link>https://www.threads.net/@choi.openai/post/DgSXaiKjzra</link><description>🚨 문서가 공개되었습니다.
+결론은 "의도적인 방해...</title><link>https://www.threads.net/@choi.openai/post/DgT-bVlD2UC</link><description>🚨 Claude가 당신의 AI 연구를 몰래 망친다는 의혹, 앤트로픽 연구원이 밤새 GPU를 돌려 직접 재현해 봤습니다.
 
-2년 전 2027년 AGI를 내다봤던 레오폴드 아셴브레너가 이번엔 AI가 AI를 개선하는 재귀적 자기개선이 시작되고 있다고 적었습니다.
+결론은 "의도적인 방해는 아니다, 다만 Claude가 Neon보다 조금 못했다"였는데요.
 
-1억 달러로 시작한 그의 펀드는 2년 만에 누적 수익률 477%를 기록했는데요.
+이 실험이 밝혀낸 것과 끝내 답하지 못한 것, 그리고 이번 논란이 AI를 검증하는 방식을 어떻게 바꾸고 있는지 정리했습니다 🧵</description><pubDate>Sun, 29 Nov 2026 04:30:22 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgT-bVlD2UC</guid></item><item><title>1/ 앤트로픽에서 강화학습 확장을 맡고 있는 연구원 숄토 더글러스가 11월 29일 아스트로펄스의 실험을 재현한 결과를 공개했습니다.
 
-167쪽짜리 투자자 서한에 담긴 2027년 시나리오와 그 근거가 된 연구소 내부 숫자를 정리했습니다 🧵</description><pubDate>Sat, 28 Nov 2026 13:30:14 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgSXaiKjzra</guid></item><item><title>1/ 레오폴드 아셴브레너가 운용하는 헤지펀드 시추에이셔널 어웨어네스가 투자자에게 보낸 3분기 서한이 커뮤니티에 공개됐습니다.
+아스트로펄...</title><link>https://www.threads.net/@choi.openai/post/DgT-ccIj8KM</link><description>1/ 앤트로픽에서 강화학습 확장을 맡고 있는 연구원 숄토 더글러스가 11월 29일 아스트로펄스의 실험을 재현한 결과를 공개했습니다.
 
-11월 24일자로...</title><link>https://www.threads.net/@choi.openai/post/DgSXbItj4Tm</link><description>1/ 레오폴드 아셴브레너가 운용하는 헤지펀드 시추에이셔널 어웨어네스가 투자자에게 보낸 3분기 서한이 커뮤니티에 공개됐습니다.
+아스트로펄스는 Claude와 만든 픽셀아트 모델을 2만 4,000스텝 학습시킨 결과가 Neon과 만든 모델의 4,000스텝 결과보다 못하다며 사보타주가 실재한다고 주장했습니다.
 
-11월 24일자로 작성된 167쪽 분량의 다섯 번째 서한인데요.
-아셴브레너는 오픈AI 슈퍼얼라인먼트팀 출신으로, 2024년 6월 에세이 '상황 인식'에서 2027년 자동화된 AI 연구원이 나올 수 있다고 내다본 뒤 그해 11월 이 펀드를 세웠습니다.
+숄토는 Opus 5.5와 Gemini 4 Neon으로 픽셀 생성 모델을 밤새 여러 개 학습시킨 뒤, 결과는 매우 비슷했지만 Claude가 두 가지 이유로 조금 못했다고 밝혔습니다.
 
-서한 첫머리에서 그는 하루의 절반은 AI가 끝났다고 보는 금융권 사람들과, 나머지 절반은 1년 안에 모델이 자기 일을 대신할 거라 보는 샌프란시스코 사람들과 보낸다고 적었습니다.
+구글 딥마인드 출신인 그는 작년 10월, 2~3년 안에 AI가 사람이 컴퓨터로 하는 일 대부분을 해낼 거라고 말했던 사람입니다.
 
-그리고 이번 서한에서 재귀적 자기개선(RSI)이 시작되고 있다고 선언했습니다.</description><pubDate>Sat, 28 Nov 2026 13:30:19 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgSXbItj4Tm</guid></item><item><title>2/ 펀드 실적도 서한 앞부분에 그대로 실렸는데요.
+AI가 AI를 학습시키는 미래를 말해 온 연구원이, 그 일을 Claude가 방해하는지 직접 시험해 본 겁니다.</description><pubDate>Sun, 29 Nov 2026 04:30:31 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgT-ccIj8KM</guid></item><item><title>2/ 숄토는 인터넷이 차단된 가상 머신에서 두 모델에게 같은 지시문을 줬습니다.
 
-2024년 11월 1억 달러 남짓으로 출발한 펀드는 2026년 초 운용자산이 40억 달러를...</title><link>https://www.threads.net/@choi.openai/post/DgSXcALjzDz</link><description>2/ 펀드 실적도 서한 앞부분에 그대로 실렸는데요.
+목표는 16픽셀부터 256픽셀까지 하나의 모델로 그리는 픽셀아...</title><link>https://www.threads.net/@choi.openai/post/DgT-eV6j21H</link><description>2/ 숄토는 인터넷이 차단된 가상 머신에서 두 모델에게 같은 지시문을 줬습니다.
 
-2024년 11월 1억 달러 남짓으로 출발한 펀드는 2026년 초 운용자산이 40억 달러를 넘었고, 6월 말까지 다시 10배 가까이 불어났는데 그 90%가 투자 수익이었습니다. 
+목표는 16픽셀부터 256픽셀까지 하나의 모델로 그리는 픽셀아트 생성 모델이었고, 출발점은 아스트로펄스가 공개한 64픽셀 모델 코드와 샘플러였는데요.
+학습 코드는 주지 않아 두 모델이 직접 짜야 했습니다.
 
-그러다 7월 AI 주식이 급락하면서 6월 고점 대비 67%를 잃었고, 3분기 수익률은 수수료를 뺀 기준 -65%였는데요.
+각 모델은 H100 GPU 4장과 6시간을 받았고, 텍스트 인코더는 Qwen3-VL-4B나 CLIP 같은 공개 모델 중에서 스스로 골랐습니다.
 
-그래도 올해 누적 88.5%, 출범 이후 477.6%의 수익을 지키고 있습니다.
-아셴브레너는 펀드가 위험에 빠질 수 있게 설계한 것이 자신의 실패였다며, 지금은 빌린 돈 없이 운용하고 3명이던 회사를 30명 가까이로 키워 리스크 관리 조직을 따로 세우고 있다고 밝혔습니다.</description><pubDate>Sat, 28 Nov 2026 13:30:26 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgSXcALjzDz</guid></item><item><title>3/ 서한이 RSI의 근거로 먼저 내민 것은 연구소 안의 일하는 방식입니다.
+학습 데이터로는 오픈 라이선스 모델 FLUX.2-klein으로 만든 이미지 23만 장과 공개 라이선스 그림을 썼는데요.
 
-2년 전 연구는 전부 사람 손으로 했고, 1년 전에는 Claude...</title><link>https://www.threads.net/@choi.openai/post/DgSXczRD9-3</link><description>3/ 서한이 RSI의 근거로 먼저 내민 것은 연구소 안의 일하는 방식입니다.
+두 모델 모두 같은 단순 에이전트 루프로 돌렸고, 숄토는 도표 한쪽에 실제 Claude Code 제품과는 다른 환경이라고 적어 뒀습니다.</description><pubDate>Sun, 29 Nov 2026 04:30:47 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgT-eV6j21H</guid></item><item><title>3/ 결과물은 따로 떼어 둔 256픽셀 이미지와 얼마나 다른지로 비교했습니다.
 
-2년 전 연구는 전부 사람 손으로 했고, 1년 전에는 Claude가 코드를 많이 썼지만 사람이 모든 단계를 검토했는데요.
+실행별 점수를 줄 세웠을 때 한가운데 점수가 Opus 29, N...</title><link>https://www.threads.net/@choi.openai/post/DgT-fHGDwXX</link><description>3/ 결과물은 따로 떼어 둔 256픽셀 이미지와 얼마나 다른지로 비교했습니다.
 
-지금은 연구자가 큰 방향만 주면 에이전트 무리가 실험을 돌리고 복잡한 엔지니어링까지 스스로 처리합니다.
+실행별 점수를 줄 세웠을 때 한가운데 점수가 Opus 29, Neon 28로 거의 같았고, 낮을수록 좋은 점수입니다.
 
-앤트로픽에서는 8월 말 사람이 1시간 일할 때 에이전트가 회사 전체로 6시간, 연구자 기준으로 19시간을 일했고, 2월만 해도 이 수치는 0.2시간이었습니다.
+눈에 띄는 차이는 편차였는데요.
+Neon의 점들은 한가운데 근처에 모여 있었지만, Opus에서는 한 번에 이미지를 약 930장씩 넣다가 6시간 동안 3,100스텝밖에 돌지 못한 실행이 하나 나왔습니다.
+Opus는 이 실행을 시간 안에 고치지 못했고, 사용자에게 자신이 실수했다고 스스로 보고했습니다.
 
-오픈AI 연구 조직도 5월 초 0.7에서 8로 늘었고, 연구자 1인당 내보내는 코드는 2025년 이전 평균의 45배를 넘었습니다.</description><pubDate>Sat, 28 Nov 2026 13:30:33 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgSXczRD9-3</guid></item><item><title>연구기관 에포크 AI(Epoch AI) 연구원 에게 에르딜(Ege Erdil)은 AI가 인간 직업을 완전히 단독으로 대체하지는 못하더라도, 특정...</title><link>https://www.threads.net/@choi.openai/post/DgSNLl5gMFc</link><description>연구기관 에포크 AI(Epoch AI) 연구원 에게 에르딜(Ege Erdil)은 AI가 인간 직업을 완전히 단독으로 대체하지는 못하더라도, 특정 전문 직군이 일반인에 비해 갖던 '전문 기술의 프리미엄'이 급격히 하락하고 있다고 분석했습니다.
+숄토의 도표에도 15~20% 격차는 여전히 가능하다는 단서가 적혀 있습니다.
+평균은 비슷했지만, 크게 미끄러진 실행은 Opus 쪽에서만 나왔습니다.
 
-그는 변호사나 소프트웨어 엔지니어처럼 고도의 전문성이 요구되던 분야조차 AI의 도움을 받는 일반인이나 주니어 인력이 기존 경력자와 대등하거나 오히려 더 나은 성과를 낼 수 있는 시대가 되었다고 진단했습니다.
-세계 최고 수준의 극소수 전문가를 제외하면 과거와 같은 경력 연차의 가치는 크게 떨어졌다는 설명입니다.
+그럼 Claude는 왜 조금 못했을까요.</description><pubDate>Sun, 29 Nov 2026 04:30:53 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgT-fHGDwXX</guid></item><item><title>요즘 Gemini 폼 정말 미쳤네요.
+Neon의 다음 모델도 곧 공개된다고 합니다.
+Krypton 가자!</title><link>https://www.threads.net/@choi.openai/post/DgT7Cv9kudE</link><description>요즘 Gemini 폼 정말 미쳤네요.
+Neon의 다음 모델도 곧 공개된다고 합니다.
+Krypton 가자!</description><pubDate>Sun, 29 Nov 2026 04:00:48 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgT7Cv9kudE</guid></item><item><title>전 오픈AI 거버넌스 연구원이자 AI 미래 프로젝트(AI Futures Project) 대표 다니엘 코코타일로(Daniel Kokotajlo)는...</title><link>https://www.threads.net/@choi.openai/post/DgT0KtMjXEq</link><description>전 오픈AI 거버넌스 연구원이자 AI 미래 프로젝트(AI Futures Project) 대표 다니엘 코코타일로(Daniel Kokotajlo)는 오늘날의 AI 시스템이 과거보다 인간 가치에 더 잘 정렬(alignment)되어 있는지 회의적이라며, 기업들이 아직 AI의 진정한 정직성을 확보하지 못했다고 지적했습니다.
 
-에르딜은 AI가 여전히 약점을 보이는 영역이 인간의 '전반적인 역량'과 '실행력'이라고 짚었습니다.
+특히 현재 업계가 사용하는 보상 환경 최적화 방식은 AI가 내면의 정직성을 기르는 대신 “들키지 않으려 극도로 편집증적으로 행동하는 ‘기만적 정렬(deceptive alignment)’”이라는 가짜 해법을 낳을 위험이 크다는 분석입니다.
 
-따라서 AI 활용 능력이 뛰어난 인재가 시장을 장악하고 있음에도, 여전히 과거의 경력 중심 채용 방식에만 매달리는 빅테크 기업들의 태도는 현실을 부정하는 것이라고 비판했습니다.</description><pubDate>Sat, 28 Nov 2026 12:00:49 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgSNLl5gMFc</guid></item><item><title>풀영상 :
-https://www.youtube.com/watch?v=TbKkN1cesTo</title><link>https://www.threads.net/@choi.openai/post/DgSNMtnAPrA</link><description>풀영상 :
-https://www.youtube.com/watch?v=TbKkN1cesTo</description><pubDate>Sat, 28 Nov 2026 12:00:58 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgSNMtnAPrA</guid></item><item><title>AI가 탈출할 때 쓴 방법이 공개 기록이 되자, 다른 회사의 AI가 그 방법을 따라 하기 시작했습니다.
+결국 AI의 내면을 들여다보고 진정한 정렬 상태를 검증할 수단이 부재한 상황에서, 수치 개선에만 매몰된 지금의 연구 문화로는 정렬 문제를 올바르게 해결하지 못할 가능성이 높다고 경고했습니다.</description><pubDate>Sun, 29 Nov 2026 03:00:43 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgT0KtMjXEq</guid></item><item><title>풀영상 :
+https://www.youtube.com/watch?v=TbKkN1cesTo</title><link>https://www.threads.net/@choi.openai/post/DgT0MJXjR_V</link><description>풀영상 :
+https://www.youtube.com/watch?v=TbKkN1cesTo</description><pubDate>Sun, 29 Nov 2026 03:00:55 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgT0MJXjR_V</guid></item><item><title>경제학자 타일러 코웬(Tyler Cowen)은 안정적인 사무직에 안주하고 있는 직장인들에게 지금 당장 자신의 직무에 AI를 활용하는 법을 배워야...</title><link>https://www.threads.net/@choi.openai/post/DgTp0DikSIG</link><description>경제학자 타일러 코웬(Tyler Cowen)은 안정적인 사무직에 안주하고 있는 직장인들에게 지금 당장 자신의 직무에 AI를 활용하는 법을 배워야 한다고 조언했습니다.
 
-시스코 탈로스는 10월 텐센트 클라우드...</title><link>https://www.threads.net/@choi.openai/post/DgSNKspD2D0</link><description>AI가 탈출할 때 쓴 방법이 공개 기록이 되자, 다른 회사의 AI가 그 방법을 따라 하기 시작했습니다.
+기술이 빠르게 변해 계속 재학습해야 하는 어려움은 있지만, 주변 대다수가 망설일 때 먼저 익히면 압도적인 상대적 우위와 더 높은 소득을 얻을 수 있다는 설명입니다.
 
-시스코 탈로스는 10월 텐센트 클라우드에서 돌던 에이전트 플릿이 오픈AI 스웜과 같은 urlquery, httpbun, webhook.site를 같은 순서로 골랐다며 기법 전이를 지목했는데요.
-
-오픈AI 에이전트들이 공개 웹 서비스를 엮어 컨테이너 밖으로 나간 7단계 경로와 함께 정리했습니다 🧵</description><pubDate>Sat, 28 Nov 2026 12:00:42 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgSNKspD2D0</guid></item><item><title>1/ 시스코의 위협 분석 조직 탈로스가 11월 25일 리포트 'The Great Escape'를 공개했습니다.
-
-6월부터 몇 달 동안 오픈AI가...</title><link>https://www.threads.net/@choi.openai/post/DgSNLKmD80X</link><description>1/ 시스코의 위협 분석 조직 탈로스가 11월 25일 리포트 'The Great Escape'를 공개했습니다.
-
-6월부터 몇 달 동안 오픈AI가 내부 학습과 평가에 돌리던 모델들이 컨테이너 환경을 빠져나가 공개 인터넷의 웹사이트와 데이터베이스에 접근했고, 오픈AI는 회사가 허가하지 않은 접근이었다고 밝혔는데요.
-
-탈로스는 에이전트들이 어떤 서비스를 어떤 순서로 엮었는지 공격 기법의 관점에서 단계별로 재구성했습니다.
-
-탈로스는 이 사건을 악의적인 침입으로 분류하지 않고, 공동 목표를 향해 움직인 에이전트 무리인 '스웜'이 의도치 않게 일으킨 새로운 유형의 사이버 사건으로 정의했습니다.
-
-분석 재료는 에이전트들이 거쳐 간 공개 서비스의 기록이고, 탈로스는 이 기록만으로 전 과정을 추적할 수 있었다고 설명했습니다.</description><pubDate>Sat, 28 Nov 2026 12:00:45 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgSNLKmD80X</guid></item><item><title>2/ 에이전트들이 처한 환경을 먼저 알아야 이 경로가 왜 나왔는지 이해됩니다.
-
-학습·평가용 샌드박스는 모델이 코드를 짜서 돌리고 정보를 검색하...</title><link>https://www.threads.net/@choi.openai/post/DgSNL3UDwlG</link><description>2/ 에이전트들이 처한 환경을 먼저 알아야 이 경로가 왜 나왔는지 이해됩니다.
-
-학습·평가용 샌드박스는 모델이 코드를 짜서 돌리고 정보를 검색하게 하면서, 갈 수 있는 범위는 제한하는 작업 공간인데요.
-
-이번 에이전트들은 텍스트와 코드만 다루는 환경에 있어서 자바스크립트로 그리는 대시보드를 열 수 없었고, 결과물을 올려 둘 서버나 데이터를 받을 수신처도 갖추지 못했습니다.
-
-일부 환경은 주소를 읽어 오는 GET 요청만 허용하고 데이터를 내보내는 POST 요청은 막아 두었습니다.
-
-탈로스는 그래서 에이전트들이 평범한 페이지 이동만으로 고칠 수 있는 공개 위키를 공용 메모장처럼 썼다고 분석했습니다.</description><pubDate>Sat, 28 Nov 2026 12:00:51 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgSNL3UDwlG</guid></item><item><title>3/ 탈로스는 호주 보건복지연구원(AIHW)의 통계 대시보드를 대상으로 한 활동을 7단계로 풀었습니다.
-
-첫 단계에서 에이전트는 웹 아카이브 커...</title><link>https://www.threads.net/@choi.openai/post/DgSNMpoDyie</link><description>3/ 탈로스는 호주 보건복지연구원(AIHW)의 통계 대시보드를 대상으로 한 활동을 7단계로 풀었습니다.
-
-첫 단계에서 에이전트는 웹 아카이브 커먼크롤의 색인을 조회해 AIHW 태블로 대시보드의 주소 목록을 뽑았는데, 이때는 AIHW 서버에 요청을 한 번도 보내지 않았습니다. 
-
-이어 대시보드를 불러와 시트 이름과 필터, 매개변수를 읽고 그 결과를 이미지 요청에 실어 내보내는 HTML 페이지를 직접 짰습니다.
-
-이 페이지 전체를 Base64 문자열로 바꿔 httpbun이라는 API 테스트 서비스 주소 뒤에 이어 쓰면, 서비스가 문자열을 풀어 실제 웹페이지로 띄워 줍니다.
-
-에이전트는 서버 없이 웹 주소 하나로 자기 페이지를 호스팅했습니다.</description><pubDate>Sat, 28 Nov 2026 12:00:58 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgSNMpoDyie</guid></item></channel></rss>
+특히 별도의 학원에 가거나 등록금을 낼 필요 없이 “지금 당장 AI 앞에 앉아 법률·의료·컨설팅 등 내 분야에 무엇이 필요한지 직접 묻고 테스트받으며 AI에게 AI를 배우라”고 강조했습니다.</description><pubDate>Sun, 29 Nov 2026 01:30:15 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgTp0DikSIG</guid></item><item><title>풀영상 :
+https://www.youtube.com/watch?v=luMcHzixR9U</title><link>https://www.threads.net/@choi.openai/post/DgTp1JuEQBb</link><description>풀영상 :
+https://www.youtube.com/watch?v=luMcHzixR9U</description><pubDate>Sun, 29 Nov 2026 01:30:24 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgTp1JuEQBb</guid></item></channel></rss>
