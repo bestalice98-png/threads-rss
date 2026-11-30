@@ -1,32 +1,84 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Sun, 29 Nov 2026 21:58:10 +0000</lastBuildDate><item><title>앤드류 응(Andrew Ng)은 AI 시대의 진정한 격차는 기술 지식 그 자체가 아니라, 이를 실제 산업 현장에 적용하는 ‘실무 구현 노하우’에...</title><link>https://www.threads.net/@choi.openai/post/DgVvs2LCK98</link><description>앤드류 응(Andrew Ng)은 AI 시대의 진정한 격차는 기술 지식 그 자체가 아니라, 이를 실제 산업 현장에 적용하는 ‘실무 구현 노하우’에서 발생할 것이라고 강조했습니다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Mon, 30 Nov 2026 06:27:46 +0000</lastBuildDate><item><title>오픈AI 코덱스(Codex) 팀 출신이자 레벨업 랩스 공동창업자인 키리티 바담(Kiriti Badam)은 AI로 찍어낸 ‘AI 슬롭(AI slo...</title><link>https://www.threads.net/@choi.openai/post/DgWtjSmkc7Q</link><description>오픈AI 코덱스(Codex) 팀 출신이자 레벨업 랩스 공동창업자인 키리티 바담(Kiriti Badam)은 AI로 찍어낸 ‘AI 슬롭(AI slop)’ 양산형 포트폴리오로는 취업 시장에서 경쟁력을 가질 수 없다고 지적했습니다.
 
-기술 자체는 빠르게 확산되겠지만, 이를 은행이나 의료 시스템, 제조 공장에 도입해 운영 방식을 개선하고 비용을 절감하며 신뢰성을 높이는 실질적인 적용 과정은 향후 10년 가까이 걸리는 장기 과제가 될 것이라는 분석입니다.
+오늘날 누구나 코덱스 같은 도구로 20분 만에 에이전트 프로토타입을 만들 수 있어, 단순 결과물 개수는 더 이상 실력의 척도가 아닙니다.
 
-특히 그는 비AI 조직을 ‘AI 네이티브(AI-native) 팀’으로 재편하는 작업의 어려움을 지적했습니다.
+바담은 채용 담당자가 진짜로 보는 것은 프로젝트 구축 과정에서의 '의사결정'과 '사고 과정'이라고 강조했습니다.
 
-교육과 훈련도 중요하지만, “AI를 잘 다루는 개인들을 단순히 모아놓는다고 해서 AI 네이티브 팀이 되는 것은 아니다”라며, 구성원들이 AI를 중심으로 함께 일하는 협업 방식과 조직 구조를 새롭게 정립하는 것이 핵심 과제라고 밝혔습니다.</description><pubDate>Sun, 29 Nov 2026 21:00:10 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgVvs2LCK98</guid></item><item><title>풀영상 :
-https://www.youtube.com/watch?v=aDHf1r6ZZRA</title><link>https://www.threads.net/@choi.openai/post/DgVvu3ciJL-</link><description>풀영상 :
-https://www.youtube.com/watch?v=aDHf1r6ZZRA</description><pubDate>Sun, 29 Nov 2026 21:00:27 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgVvu3ciJL-</guid></item><item><title>앤트로픽(Anthropic) 플랫폼 엔지니어링 책임자 케이틀린 레시(Katelyn Lesse)는 AI 에이전트 시대의 소프트웨어 엔지니어링 핵심...</title><link>https://www.threads.net/@choi.openai/post/DgVle5Kgrh6</link><description>앤트로픽(Anthropic) 플랫폼 엔지니어링 책임자 케이틀린 레시(Katelyn Lesse)는 AI 에이전트 시대의 소프트웨어 엔지니어링 핵심 역량으로 ‘조율(Coordination)’과 ‘깊이 있는 전문성’을 꼽았습니다.
+어떤 데이터셋을 택했고, 어떤 평가 지표로 성능을 검증·개선했는지 등 뚜렷한 의도로 한 가지 아이디어를 집요하게 파고들어 남들과 다른 '깊이'를 증명해야 채용으로 이어진다는 분석입니다.</description><pubDate>Mon, 30 Nov 2026 06:00:38 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgWtjSmkc7Q</guid></item><item><title>풀영상 :
+https://www.youtube.com/watch?v=QSWCHXccCC4</title><link>https://www.threads.net/@choi.openai/post/DgWtkWfEa-p</link><description>풀영상 :
+https://www.youtube.com/watch?v=QSWCHXccCC4</description><pubDate>Mon, 30 Nov 2026 06:00:47 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgWtkWfEa-p</guid></item><item><title>하버드 의대 유전학 교수 데이비드 싱클레어(David Sinclair)는 AI가 향후 10년 내 수천 가지 질병을 완치할 것이라는 낙관론에 대해...</title><link>https://www.threads.net/@choi.openai/post/DgWjOaaipAN</link><description>하버드 의대 유전학 교수 데이비드 싱클레어(David Sinclair)는 AI가 향후 10년 내 수천 가지 질병을 완치할 것이라는 낙관론에 대해 기술적으로는 가능하지만 규제와 임상 현실 탓에 그 기간 안에는 어렵다고 선을 그었습니다.
 
-그녀는 “아이디어를 현실로 구현해 고품질 제품을 출시하려면, 사람과 에이전트가 같은 목표를 바라보게 만드는 거대한 조율의 망(coordination web)이 여전히 필수적”이라고 강조했습니다.
-단순 작업은 에이전트에게 맡길 수 있지만, 전체 개발 메커니즘을 조망하고 방향을 잡는 역할은 인간의 몫이라는 뜻입니다.
+AI 덕분에 동물 실험 전 단계에서 안전하고 효과적인 신약 후보 물질을 예측하는 기간이 4~5년가량 획기적으로 단축된 것은 사실입니다.
 
-또한 보안이나 시스템 신뢰성처럼 기술 발전으로 복잡성이 커지는 영역에서는 기존보다 더 깊은 전문성이 요구된다고 말했습니다.
+이제는 수백만 개의 후보 물질을 빠르게 쏟아낼 수 있지만, 정작 인체 투여가 시작되는 순간 FDA 등 엄격한 규제와 5~10년이 걸리는 막대한 임상 비용이라는 병목에 부딪힌다는 설명입니다.
 
-“에이전트가 당장 눈앞의 문제를 해결해 줄 수는 있지만, 앞으로 다가올 더 복잡한 위기를 미리 내다보고 선제적으로 대비하려면 결국 깊이 있는 전문성과 책임감을 가진 인간에게 크게 의존할 수밖에 없다”고 덧붙였습니다.</description><pubDate>Sun, 29 Nov 2026 19:30:53 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgVle5Kgrh6</guid></item><item><title>풀영상 :
-https://www.youtube.com/watch?v=9oNvKMd7xJo</title><link>https://www.threads.net/@choi.openai/post/DgVlhqvglPr</link><description>풀영상 :
-https://www.youtube.com/watch?v=9oNvKMd7xJo</description><pubDate>Sun, 29 Nov 2026 19:31:16 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgVlhqvglPr</guid></item><item><title>OpenAI 코덱스 팀 출신이자 레벨업 랩스 공동창업자인 키리티 바담(Kiriti Badam)은 채용 면접을 통과하는 이력서 작성의 핵심으로 ‘...</title><link>https://www.threads.net/@choi.openai/post/DgVbIiyD079</link><description>OpenAI 코덱스 팀 출신이자 레벨업 랩스 공동창업자인 키리티 바담(Kiriti Badam)은 채용 면접을 통과하는 이력서 작성의 핵심으로 ‘XYZ 프레임워크’를 강조했습니다.
+싱클레어는 규제 당국의 절차 자체가 혁신적으로 완화되지 않는 한, 후보 물질 발굴 속도가 곧바로 10년 내 모든 질병의 완치로 이어지기는 힘들다고 진단했습니다.</description><pubDate>Mon, 30 Nov 2026 04:30:24 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgWjOaaipAN</guid></item><item><title>풀영상 :
+https://www.youtube.com/watch?v=svdww-tW3Ys</title><link>https://www.threads.net/@choi.openai/post/DgWjQidioqd</link><description>풀영상 :
+https://www.youtube.com/watch?v=svdww-tW3Ys</description><pubDate>Mon, 30 Nov 2026 04:30:41 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgWjQidioqd</guid></item><item><title>떨어지는 낙엽을 보고 눈물을 흘렸다.
 
-단순히 ‘데이터베이스를 확장했다(X)’는 결과만 적지 말고, 어떤 지표(Y)로 측정되었으며 본인이 무엇을(Z) 했는지 구체적으로 써야 합니다.
-실제로 그는 구글 광고(Google Ads) 경력을 적을 때 ‘전 세계 40개 지역에서 초당 30억 건의 쿼리를 처리하는 시스템’이라고 수치화해 역량을 드러냈습니다.
+낙엽은 누군가를 위로하려고 떨어지지 않는다.
 
-또한 팀 전체 성과와 ‘본인만의 기여도’를 명확히 구분해야 면접관이 깊이 있게 질문하고 실질적인 역량을 검증할 수 있다고 조언했습니다.</description><pubDate>Sun, 29 Nov 2026 18:00:27 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgVbIiyD079</guid></item><item><title>풀영상 :
-https://www.youtube.com/watch?v=QSWCHXccCC4</title><link>https://www.threads.net/@choi.openai/post/DgVbJx4j0DI</link><description>풀영상 :
-https://www.youtube.com/watch?v=QSWCHXccCC4</description><pubDate>Sun, 29 Nov 2026 18:00:37 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgVbJx4j0DI</guid></item><item><title>하버드 의대 유전학 교수 데이비드 싱클레어(David Sinclair)는 단일 약물로 수많은 질병을 동시에 예방하고 치료하는 ‘만능 신약(uni...</title><link>https://www.threads.net/@choi.openai/post/DgVQ150jlO_</link><description>하버드 의대 유전학 교수 데이비드 싱클레어(David Sinclair)는 단일 약물로 수많은 질병을 동시에 예방하고 치료하는 ‘만능 신약(universal drug)’이 내년에 등장할 확률을 50%, 5년 내 실현될 확률은 99%에 달한다고 전망했습니다.
+그런데도 우리는 그 앞에서 울고, 그 눈물은 언제나 우리 ...</title><link>https://www.threads.net/@choi.openai/post/DgWf_D1jxHP</link><description>떨어지는 낙엽을 보고 눈물을 흘렸다.
 
-과거에는 약물 하나가 두 가지 질병에 효과를 보이는 것조차 이례적이었으나, 최근 일라이 릴리와 노보 노디스크의 GLP-1 계열 약물이 환자의 후성유전학적 나이를 되돌리는 데이터를 발표하면서 건강수명 연장 약물 시대의 전환점이 열렸다는 설명입니다.
+낙엽은 누군가를 위로하려고 떨어지지 않는다.
 
-그는 “알약 하나로 심장병, 치매, 당뇨병 같은 주요 치명적 질환들을 치료하거나 예방할 수 있는 세상이 올 것”이라며, 현재 GLP-1은 시작에 불과하고 암·루게릭병(ALS)·다발성경화증(MS) 등 폭넓은 질환군까지 아우르는 범용 치료제 개발이 충분히 실현 가능하다고 강조했습니다.</description><pubDate>Sun, 29 Nov 2026 16:30:32 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgVQ150jlO_</guid></item><item><title>풀영상 :
-https://www.youtube.com/watch?v=svdww-tW3Ys</title><link>https://www.threads.net/@choi.openai/post/DgVQ3DCDjV3</link><description>풀영상 :
-https://www.youtube.com/watch?v=svdww-tW3Ys</description><pubDate>Sun, 29 Nov 2026 16:30:41 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgVQ3DCDjV3</guid></item></channel></rss>
+그런데도 우리는 그 앞에서 울고, 그 눈물은 언제나 우리 것이었다.</description><pubDate>Mon, 30 Nov 2026 04:02:05 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgWf_D1jxHP</guid></item><item><title>1/ 가을 산책길이었다.
+바람이 불자 나뭇잎 몇 장이 천천히 떨어졌고, 나는 그 자리에 서서 한참을 울었다.
+
+낙엽이 떨어지는 모습은 현상이고,...</title><link>https://www.threads.net/@choi.openai/post/DgWf_ekjwEl</link><description>1/ 가을 산책길이었다.
+바람이 불자 나뭇잎 몇 장이 천천히 떨어졌고, 나는 그 자리에 서서 한참을 울었다.
+
+낙엽이 떨어지는 모습은 현상이고, 그 모습을 보고 눈물을 흘리는 건 반응이다.
+낙엽은 나를 울리려고 떨어지지 않았다.
+
+계절이 바뀌었고, 나무가 잎을 놓았을 뿐이다.
+
+그런데 왜 나는 울었을까.
+흘러간 시간과 떨어진다는 것, 무언가 끝난다는 것의 의미는 사람마다 제각각이다.
+그래도 그날의 낙엽은 내 안에 오래 쌓아 둔 마음을 꺼내 줄 매개체가 되기에 충분했다.
+
+그 순간 낙엽에게 감정이 있었는지는 중요하지 않았다.
+
+나는 그 앞에서 울었고, 울고 나서 조금 가벼워졌다.</description><pubDate>Mon, 30 Nov 2026 04:02:09 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgWf_ekjwEl</guid></item><item><title>2/ 오늘도 누군가는 발표를 마치고 몇 번이나 고개를 숙였다.
+
+회의실에서는 웃으며 괜찮다고 말했고, 상사의 지적에도 감사하다고 답했다.
+
+그리...</title><link>https://www.threads.net/@choi.openai/post/DgWf__IDwJx</link><description>2/ 오늘도 누군가는 발표를 마치고 몇 번이나 고개를 숙였다.
+
+회의실에서는 웃으며 괜찮다고 말했고, 상사의 지적에도 감사하다고 답했다.
+
+그리고 집에 돌아와 엄마에게 오늘 하루가 힘들었다고 툴툴대며 방으로 들어갔다.
+문을 닫고, 불을 끄고, 이어폰을 꽂는다.
+
+우리 대부분은 이렇게 산다.
+
+밖에서는 허리를 굽히고, 방에 들어와서야 무너진다.
+무너진 마음을 받아 줄 곳은 누구에게나 필요하다.
+
+술을 찾는 사람도 있고 친구에게 전화하는 사람도 있지만, 가장 쉽게 손이 가는 위로는 결국 노래다.
+
+3분 안팎의 노래 한 곡이 누구에게도 하지 못한 말을 대신 해 준다.</description><pubDate>Mon, 30 Nov 2026 04:02:13 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgWf__IDwJx</guid></item><item><title>3/ 그런데 지친 30대와 40대에게 위로가 되어 줄 노래는 생각보다 적었다.
+
+차트는 10대 팬덤이 사랑하는 노래로 채워졌고, 아이를 재우고 ...</title><link>https://www.threads.net/@choi.openai/post/DgWgAeuDzGk</link><description>3/ 그런데 지친 30대와 40대에게 위로가 되어 줄 노래는 생각보다 적었다.
+
+차트는 10대 팬덤이 사랑하는 노래로 채워졌고, 아이를 재우고 퇴근길 지하철에 선 어른의 하루를 노래하는 곡은 점점 귀해졌다.
+
+머무르의 '꿈꾸던 어른이 되었나요?'는 육아 영상과 퇴근길 영상, 지나간 청춘을 돌아보는 영상에 깔리며 퍼졌다.
+
+이 노래를 들은 사람의 66%가 30~40대였고, 음악방송 1위 점수의 97.7%는 팬덤 투표가 빠진 음원 점수에서 나왔다.
+
+사람들이 찾은 건 AI 노래였을까. 그들이 찾은 건 자기 하루를 대신 말해 줄 노래였다. 
+그 노래가 그들에게는 그날의 낙엽이었다.</description><pubDate>Mon, 30 Nov 2026 04:02:17 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgWgAeuDzGk</guid></item><item><title>Grok Bot도 사용자를 대신해 전화를 걸 수 있습니다.
+
+국내에서 서비스 중인 피클과 유사한 기능인데요.
+
+Grok Bot은 ARS 메뉴를 ...</title><link>https://www.threads.net/@choi.openai/post/DgWY96LgRXA</link><description>Grok Bot도 사용자를 대신해 전화를 걸 수 있습니다.
+
+국내에서 서비스 중인 피클과 유사한 기능인데요.
+
+Grok Bot은 ARS 메뉴를 탐색하고, 통화 내용을 실시간으로 보여주며, 상담원과 연결되면 사용자에게 전화를 넘겨줄 수도 있습니다.
+
+고객센터 상담원 연결을 기다리는 시간까지 AI에게 맡기는 것이죠.
+
+다만 현재 전화 기능은 미국과 영국 일부 지역에서 지원되며, 한국에서는 피클을 통해 유사한 기능을 이용할 수 있습니다.</description><pubDate>Mon, 30 Nov 2026 03:00:46 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgWY96LgRXA</guid></item></channel></rss>
