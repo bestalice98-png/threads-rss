@@ -1,84 +1,72 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Mon, 30 Nov 2026 06:27:46 +0000</lastBuildDate><item><title>오픈AI 코덱스(Codex) 팀 출신이자 레벨업 랩스 공동창업자인 키리티 바담(Kiriti Badam)은 AI로 찍어낸 ‘AI 슬롭(AI slo...</title><link>https://www.threads.net/@choi.openai/post/DgWtjSmkc7Q</link><description>오픈AI 코덱스(Codex) 팀 출신이자 레벨업 랩스 공동창업자인 키리티 바담(Kiriti Badam)은 AI로 찍어낸 ‘AI 슬롭(AI slop)’ 양산형 포트폴리오로는 취업 시장에서 경쟁력을 가질 수 없다고 지적했습니다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Mon, 30 Nov 2026 20:51:07 +0000</lastBuildDate><item><title>🚨 오픈AI가 "사람이 통제권을 잃는 방식이라면 초지능을 차라리 만들지 않겠다"고 공식 선언했습니다.
 
-오늘날 누구나 코덱스 같은 도구로 20분 만에 에이전트 프로토타입을 만들 수 있어, 단순 결과물 개수는 더 이상 실력의 척도가 아닙니다.
+ChatGPT 출시 4주년인 11월 30...</title><link>https://www.threads.net/@choi.openai/post/DgYOwlHkzTD</link><description>🚨 오픈AI가 "사람이 통제권을 잃는 방식이라면 초지능을 차라리 만들지 않겠다"고 공식 선언했습니다.
 
-바담은 채용 담당자가 진짜로 보는 것은 프로젝트 구축 과정에서의 '의사결정'과 '사고 과정'이라고 강조했습니다.
+ChatGPT 출시 4주년인 11월 30일, 샘 알트만과 그렉 브록먼이 직접 이름을 걸고 낸 글인데요.
 
-어떤 데이터셋을 택했고, 어떤 평가 지표로 성능을 검증·개선했는지 등 뚜렷한 의도로 한 가지 아이디어를 집요하게 파고들어 남들과 다른 '깊이'를 증명해야 채용으로 이어진다는 분석입니다.</description><pubDate>Mon, 30 Nov 2026 06:00:38 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgWtjSmkc7Q</guid></item><item><title>풀영상 :
-https://www.youtube.com/watch?v=QSWCHXccCC4</title><link>https://www.threads.net/@choi.openai/post/DgWtkWfEa-p</link><description>풀영상 :
-https://www.youtube.com/watch?v=QSWCHXccCC4</description><pubDate>Mon, 30 Nov 2026 06:00:47 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgWtkWfEa-p</guid></item><item><title>하버드 의대 유전학 교수 데이비드 싱클레어(David Sinclair)는 AI가 향후 10년 내 수천 가지 질병을 완치할 것이라는 낙관론에 대해...</title><link>https://www.threads.net/@choi.openai/post/DgWjOaaipAN</link><description>하버드 의대 유전학 교수 데이비드 싱클레어(David Sinclair)는 AI가 향후 10년 내 수천 가지 질병을 완치할 것이라는 낙관론에 대해 기술적으로는 가능하지만 규제와 임상 현실 탓에 그 기간 안에는 어렵다고 선을 그었습니다.
+초지능이 사람보다 얼마나 똑똑해져도 되는지 상한선을 두자는 두 원칙과, 그 상한을 잴 숫자까지 정리했습니다 🧵</description><pubDate>Mon, 30 Nov 2026 20:10:03 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgYOwlHkzTD</guid></item><item><title>1/ 오픈AI가 11월 30일 '사람이 미래의 통제권을 쥐고 있어야 한다(People must remain in control of the fu...</title><link>https://www.threads.net/@choi.openai/post/DgYOxQ8k8n_</link><description>1/ 오픈AI가 11월 30일 '사람이 미래의 통제권을 쥐고 있어야 한다(People must remain in control of the future)'는 글을 올렸습니다.
 
-AI 덕분에 동물 실험 전 단계에서 안전하고 효과적인 신약 후보 물질을 예측하는 기간이 4~5년가량 획기적으로 단축된 것은 사실입니다.
+필자는 샘 알트만, 그렉 브록먼, 그리고 오픈AI이고, ChatGPT가 나온 지 정확히 4년 되는 날입니다.
 
-이제는 수백만 개의 후보 물질을 빠르게 쏟아낼 수 있지만, 정작 인체 투여가 시작되는 순간 FDA 등 엄격한 규제와 5~10년이 걸리는 막대한 임상 비용이라는 병목에 부딪힌다는 설명입니다.
+글은 핵심 믿음 하나에서 출발합니다.
+AI는 사람의 역량을 최대한 키우고, 사람이 미래를 계속 통제하게 해야 한다는 건데요.
 
-싱클레어는 규제 당국의 절차 자체가 혁신적으로 완화되지 않는 한, 후보 물질 발굴 속도가 곧바로 10년 내 모든 질병의 완치로 이어지기는 힘들다고 진단했습니다.</description><pubDate>Mon, 30 Nov 2026 04:30:24 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgWjOaaipAN</guid></item><item><title>풀영상 :
-https://www.youtube.com/watch?v=svdww-tW3Ys</title><link>https://www.threads.net/@choi.openai/post/DgWjQidioqd</link><description>풀영상 :
-https://www.youtube.com/watch?v=svdww-tW3Ys</description><pubDate>Mon, 30 Nov 2026 04:30:41 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgWjQidioqd</guid></item><item><title>떨어지는 낙엽을 보고 눈물을 흘렸다.
+오픈AI는 이 믿음이 AI를 계속 만드는 이유이면서, 초지능이 사람에 비해 얼마나 강해질지 한계를 두는 이유라고 적었습니다.
 
-낙엽은 누군가를 위로하려고 떨어지지 않는다.
+같은 믿음에서 '계속 만든다'와 '한계를 둔다'가 함께 나온다는 점이 이 글 전체를 이해하는 열쇠입니다.</description><pubDate>Mon, 30 Nov 2026 20:10:08 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgYOxQ8k8n_</guid></item><item><title>2/ 한계를 이야기하기에 앞서 오픈AI는 AI 개발을 바라보는 세 가지 관점을 제시했습니다.
 
-그런데도 우리는 그 앞에서 울고, 그 눈물은 언제나 우리 ...</title><link>https://www.threads.net/@choi.openai/post/DgWf_D1jxHP</link><description>떨어지는 낙엽을 보고 눈물을 흘렸다.
+상업적 관점, 국가적 관점, 인류의 관점입니다.
+...</title><link>https://www.threads.net/@choi.openai/post/DgYOyC7k6Z_</link><description>2/ 한계를 이야기하기에 앞서 오픈AI는 AI 개발을 바라보는 세 가지 관점을 제시했습니다.
 
-낙엽은 누군가를 위로하려고 떨어지지 않는다.
+상업적 관점, 국가적 관점, 인류의 관점입니다.
 
-그런데도 우리는 그 앞에서 울고, 그 눈물은 언제나 우리 것이었다.</description><pubDate>Mon, 30 Nov 2026 04:02:05 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgWf_D1jxHP</guid></item><item><title>1/ 가을 산책길이었다.
-바람이 불자 나뭇잎 몇 장이 천천히 떨어졌고, 나는 그 자리에 서서 한참을 울었다.
+상업적 관점에서 경쟁은 기술 발전을 촉진하고 사람들에게 선택지를 제공하며 권력 집중을 막습니다.
+국가적 관점에서 각국은 가장 강력한 AI를 국가 안보와 경쟁력의 핵심으로 보고 있고요.
+인류의 관점에서는 초지능에 가까워질수록 책임 있는 AI 개발이 모두의 공동 이익이 됩니다.
 
-낙엽이 떨어지는 모습은 현상이고,...</title><link>https://www.threads.net/@choi.openai/post/DgWf_ekjwEl</link><description>1/ 가을 산책길이었다.
-바람이 불자 나뭇잎 몇 장이 천천히 떨어졌고, 나는 그 자리에 서서 한참을 울었다.
+그래서 결론은 경쟁은 이어가되, 초지능에 대한 공통 기준은 함께 만들자는 겁니다.
+오픈AI는 여러 기업이 함께 성공하는 생태계를 지향하며, 한 기업만 승자가 되는 경쟁을 원하지 않는다고 밝혔습니다.
 
-낙엽이 떨어지는 모습은 현상이고, 그 모습을 보고 눈물을 흘리는 건 반응이다.
-낙엽은 나를 울리려고 떨어지지 않았다.
+AI 선두 기업이 승자독식 구도를 공개적으로 지양했다는 점이 눈에 띕니다.</description><pubDate>Mon, 30 Nov 2026 20:10:15 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgYOyC7k6Z_</guid></item><item><title>3/ 첫 번째 원칙은 AI의 지능이 인간의 지능을 얼마나 앞설 수 있는지에 상한선을 설정하고, 기술 발전과 안전성 확보 수준에 따라 이를 조정하...</title><link>https://www.threads.net/@choi.openai/post/DgYOypfE1yT</link><description>3/ 첫 번째 원칙은 AI의 지능이 인간의 지능을 얼마나 앞설 수 있는지에 상한선을 설정하고, 기술 발전과 안전성 확보 수준에 따라 이를 조정하자는 겁니다.
 
-계절이 바뀌었고, 나무가 잎을 놓았을 뿐이다.
+오픈AI가 그 이유로 제시한 설명이 인상적인데요.
 
-그런데 왜 나는 울었을까.
-흘러간 시간과 떨어진다는 것, 무언가 끝난다는 것의 의미는 사람마다 제각각이다.
-그래도 그날의 낙엽은 내 안에 오래 쌓아 둔 마음을 꺼내 줄 매개체가 되기에 충분했다.
+완벽하게 정렬된 AI를 만드는 데 성공하더라도, 인간의 이해 능력을 크게 뛰어넘는 AI는 인간의 통제 범위까지 벗어날 수 있다는 겁니다.
+AI 정렬이 인간의 의도와 가치에 맞게 AI를 행동하도록 만드는 문제라면, 이 원칙은 AI가 실제로 인간의 의도대로 행동하는지 검증할 수 있느냐는 별개의 문제를 제기한 것입니다.
 
-그 순간 낙엽에게 감정이 있었는지는 중요하지 않았다.
+물론 상한선은 고정되지 않습니다.
+안전·보안·정렬 기술에 대한 신뢰가 높아지고 인간의 역량도 함께 향상된다면 상한선을 높일 수 있습니다.
 
-나는 그 앞에서 울었고, 울고 나서 조금 가벼워졌다.</description><pubDate>Mon, 30 Nov 2026 04:02:09 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgWf_ekjwEl</guid></item><item><title>2/ 오늘도 누군가는 발표를 마치고 몇 번이나 고개를 숙였다.
+기존의 연산량이나 학습 규모를 제한하는 접근과 달리, AI가 도달할 수 있는 지능 수준 자체를 제한하자는 제안입니다.</description><pubDate>Mon, 30 Nov 2026 20:10:20 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgYOypfE1yT</guid></item><item><title>샤오미가 4B 규모의 오픈소스 멀티모달 AI 모델 Xiaomi-Lens-0를 공개했습니다.
 
-회의실에서는 웃으며 괜찮다고 말했고, 상사의 지적에도 감사하다고 답했다.
+Qwen3.5-4B를 기반으로 이미지 속 객체의 위...</title><link>https://www.threads.net/@choi.openai/post/DgYKR6FDxGS</link><description>샤오미가 4B 규모의 오픈소스 멀티모달 AI 모델 Xiaomi-Lens-0를 공개했습니다.
 
-그리...</title><link>https://www.threads.net/@choi.openai/post/DgWf__IDwJx</link><description>2/ 오늘도 누군가는 발표를 마치고 몇 번이나 고개를 숙였다.
+Qwen3.5-4B를 기반으로 이미지 속 객체의 위치 파악, 픽셀 단위 영역 분할, 시각적 추론을 하나의 모델에서 처리하는데요.
 
-회의실에서는 웃으며 괜찮다고 말했고, 상사의 지적에도 감사하다고 답했다.
+예를 들어 사진을 보여주고 선물을 포장할 수 있는 물건을 찾아달라고 하면, 적절한 물건을 추론하고 해당 영역까지 표시해 줍니다.
 
-그리고 집에 돌아와 엄마에게 오늘 하루가 힘들었다고 툴툴대며 방으로 들어갔다.
-문을 닫고, 불을 끄고, 이어폰을 꽂는다.
+객체 위치 파악 벤치마크에서는 8개 평가 항목 중 7개에서 1위를 기록했습니다.
 
-우리 대부분은 이렇게 산다.
+모델 가중치와 학습·추론 코드, 평가 도구까지 오픈소스로 공개됐습니다.</description><pubDate>Mon, 30 Nov 2026 19:30:54 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgYKR6FDxGS</guid></item><item><title>프로젝트 주소 :
+https://xiaomi-research.github.io/xiaomi-lens-0/</title><link>https://www.threads.net/@choi.openai/post/DgYKTV_j3Ho</link><description>프로젝트 주소 :
+https://xiaomi-research.github.io/xiaomi-lens-0/</description><pubDate>Mon, 30 Nov 2026 19:31:06 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgYKTV_j3Ho</guid></item><item><title>와.. 진짜 똑똑한 발상이네요.
 
-밖에서는 허리를 굽히고, 방에 들어와서야 무너진다.
-무너진 마음을 받아 줄 곳은 누구에게나 필요하다.
+일본의 미디어 아티스트 Sogen Handa가 AI로 생성한 6억 건의 가짜 개인정보를 일부러 유출시키는 프로...</title><link>https://www.threads.net/@choi.openai/post/DgX_6ZSCAoB</link><description>와.. 진짜 똑똑한 발상이네요.
 
-술을 찾는 사람도 있고 친구에게 전화하는 사람도 있지만, 가장 쉽게 손이 가는 위로는 결국 노래다.
+일본의 미디어 아티스트 Sogen Handa가 AI로 생성한 6억 건의 가짜 개인정보를 일부러 유출시키는 프로젝트를 진행 중입니다.
 
-3분 안팎의 노래 한 곡이 누구에게도 하지 못한 말을 대신 해 준다.</description><pubDate>Mon, 30 Nov 2026 04:02:13 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgWf__IDwJx</guid></item><item><title>3/ 그런데 지친 30대와 40대에게 위로가 되어 줄 노래는 생각보다 적었다.
+보안이 취약한 WordPress 서버를 통해 해커들이 가짜 정보를 훔쳐 가도록 유도하고, 개인정보 암거래 시장의 데이터 가치를 떨어뜨리겠다는 것인데요.
 
-차트는 10대 팬덤이 사랑하는 노래로 채워졌고, 아이를 재우고 ...</title><link>https://www.threads.net/@choi.openai/post/DgWgAeuDzGk</link><description>3/ 그런데 지친 30대와 40대에게 위로가 되어 줄 노래는 생각보다 적었다.
+국내에서도 매일같이 보안 사고 소식이 들려오고 있습니다.
+오늘은 우체국에서 이름, 주소, 전화번호 등 73만 건의 개인정보가 유출됐다는 소식이 전해졌는데여.
 
-차트는 10대 팬덤이 사랑하는 노래로 채워졌고, 아이를 재우고 퇴근길 지하철에 선 어른의 하루를 노래하는 곡은 점점 귀해졌다.
+기존 보안 체계 강화와 함께 유출된 정보의 악용을 어렵게 만드는 새로운 대응 방책도 필요해 보입니다.</description><pubDate>Mon, 30 Nov 2026 18:00:19 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgX_6ZSCAoB</guid></item><item><title>Google Antigravity에서 Gmail까지 관리할 수 있게 됐습니다.
 
-머무르의 '꿈꾸던 어른이 되었나요?'는 육아 영상과 퇴근길 영상, 지나간 청춘을 돌아보는 영상에 깔리며 퍼졌다.
+채팅창에 /gmail을 입력하면 읽지 않은 이메일을 분류하고, ...</title><link>https://www.threads.net/@choi.openai/post/DgX1lHhjD4T</link><description>Google Antigravity에서 Gmail까지 관리할 수 있게 됐습니다.
 
-이 노래를 들은 사람의 66%가 30~40대였고, 음악방송 1위 점수의 97.7%는 팬덤 투표가 빠진 음원 점수에서 나왔다.
+채팅창에 /gmail을 입력하면 읽지 않은 이메일을 분류하고, 답장 초안을 작성하거나 이메일에 라벨을 지정하고 보관할 수 있는데요.
 
-사람들이 찾은 건 AI 노래였을까. 그들이 찾은 건 자기 하루를 대신 말해 줄 노래였다. 
-그 노래가 그들에게는 그날의 낙엽이었다.</description><pubDate>Mon, 30 Nov 2026 04:02:17 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgWgAeuDzGk</guid></item><item><title>Grok Bot도 사용자를 대신해 전화를 걸 수 있습니다.
+이메일 발송은 사용자의 명시적인 승인을 거쳐 진행됩니다.
 
-국내에서 서비스 중인 피클과 유사한 기능인데요.
-
-Grok Bot은 ARS 메뉴를 ...</title><link>https://www.threads.net/@choi.openai/post/DgWY96LgRXA</link><description>Grok Bot도 사용자를 대신해 전화를 걸 수 있습니다.
-
-국내에서 서비스 중인 피클과 유사한 기능인데요.
-
-Grok Bot은 ARS 메뉴를 탐색하고, 통화 내용을 실시간으로 보여주며, 상담원과 연결되면 사용자에게 전화를 넘겨줄 수도 있습니다.
-
-고객센터 상담원 연결을 기다리는 시간까지 AI에게 맡기는 것이죠.
-
-다만 현재 전화 기능은 미국과 영국 일부 지역에서 지원되며, 한국에서는 피클을 통해 유사한 기능을 이용할 수 있습니다.</description><pubDate>Mon, 30 Nov 2026 03:00:46 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgWY96LgRXA</guid></item></channel></rss>
+플러그인 마켓플레이스에서 설치할 수 있습니다.</description><pubDate>Mon, 30 Nov 2026 16:30:02 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgX1lHhjD4T</guid></item></channel></rss>
