@@ -1,54 +1,30 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Tue, 01 Dec 2026 14:31:43 +0000</lastBuildDate><item><title>사용자가 잠든 사이 스스로 AI 모델을 학습시키는 개인용 컴퓨터가 등장했습니다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Wed, 02 Dec 2026 05:24:59 +0000</lastBuildDate><item><title>걍 앱스토어 미래를 보고 싶으면 이걸 보세요.
 
-Truffle¹은 이메일, Slack 등 사용자의 앱과 연동해...</title><link>https://www.threads.net/@choi.openai/post/DgaMts2il9J</link><description>사용자가 잠든 사이 스스로 AI 모델을 학습시키는 개인용 컴퓨터가 등장했습니다.
+개인적으로 Dots에게 바랬던 기능인데 피클에서 먼저 시작을 하네요.
 
-Truffle¹은 이메일, Slack 등 사용자의 앱과 연동해 일상 데이터를 수집하고, 매일 밤 이를 기반으로 LoRA 파인튜닝을 진행하는데요.
+정말 감각 좋은 회사입니...</title><link>https://www.threads.net/@choi.openai/post/DgbyFH7Pnug</link><description>걍 앱스토어 미래를 보고 싶으면 이걸 보세요.
 
-사용할수록 사용자의 사고방식과 업무 스타일에 맞춰지는 구조입니다.
+개인적으로 Dots에게 바랬던 기능인데 피클에서 먼저 시작을 하네요.
 
-128GB 메모리와 자체 개발한 T1 AI 가속기를 탑재했으며, 복잡한 작업은 외부 AI 모델에 위임할 수도 있습니다.
+정말 감각 좋은 회사입니다.</description><pubDate>Wed, 02 Dec 2026 05:16:24 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgbyFH7Pnug</guid></item><item><title>Grok Bot에 이벤트 기반 자동 실행 기능이 추가됐습니다.
 
-개인마다 서로 다른 AI 모델을 갖게 되는 시대가 다가오고 있네요.</description><pubDate>Tue, 01 Dec 2026 14:30:39 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgaMts2il9J</guid></item><item><title>주소 :
-https://truffle.net</title><link>https://www.threads.net/@choi.openai/post/DgaMwQBikfX</link><description>주소 :
-https://truffle.net</description><pubDate>Tue, 01 Dec 2026 14:31:00 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgaMwQBikfX</guid></item><item><title>AI 서비스 제공업체조차 사용자의 질문과 답변을 읽을 수 없는 LLM이 등장했습니다.
+기존에는 일정한 주기로 이메일이나 Slack 등을 확인했다면, 이제는 이메일 수...</title><link>https://www.threads.net/@choi.openai/post/DgbwSyWAGen</link><description>Grok Bot에 이벤트 기반 자동 실행 기능이 추가됐습니다.
 
-Belfort Labs가 종단간 암호화를 지원하는 Bel...</title><link>https://www.threads.net/@choi.openai/post/DgaJQXsALj2</link><description>AI 서비스 제공업체조차 사용자의 질문과 답변을 읽을 수 없는 LLM이 등장했습니다.
+기존에는 일정한 주기로 이메일이나 Slack 등을 확인했다면, 이제는 이메일 수신, 결제 완료 등 특정 이벤트가 발생하는 즉시 작업을 시작합니다.
 
-Belfort Labs가 종단간 암호화를 지원하는 Bel-0을 공개했는데요.
+실제 인사 업무 자동화 사례에서는 하루 285번 확인하던 작업을 신규 이메일이 도착한 12번으로 줄여 토큰 사용량을 94% 절감했다고 합니다.
 
-완전동형암호(FHE) 기술을 활용해 데이터를 복호화하지 않고 암호화된 상태로 AI 연산을 수행합니다.
+기존에 설정한 자동화 작업도 Grok Bot에게 요청하면 이벤트 기반 방식으로 전환할 수 있습니다.</description><pubDate>Wed, 02 Dec 2026 05:00:48 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgbwSyWAGen</guid></item><item><title>전 오픈AI 연구원 다니엘 코코타일로(Daniel Kokotajlo)는 화이트칼라 일자리 대체에 앞서 "약 2년 내 AI 연구 자체의 완전 자동...</title><link>https://www.threads.net/@choi.openai/post/Dgbs2uoiYm6</link><description>전 오픈AI 연구원 다니엘 코코타일로(Daniel Kokotajlo)는 화이트칼라 일자리 대체에 앞서 "약 2년 내 AI 연구 자체의 완전 자동화와 초지능(Superintelligence) 탄생이 먼저 도래할 것"이라고 예측했습니다.
 
-Llama 3.1 8B 기반으로, NVIDIA B200에서 초당 1.7토큰을 생성하며 내년에는 20배 빠른 Bel-1을 출시할 계획입니다.
+AI 기업들이 코딩 성능을 고도화하는 핵심 이유는 당장 사무직을 대체하기보다 스스로의 R&amp;D를 자동화해 초지능 개발을 가속하기 위해서입니다.
 
-개인정보와 기밀문서 유출 우려로 AI 도입이 어려웠던 의료, 금융, 법률 분야에서 특히 유용할 것으로 보입니다.</description><pubDate>Tue, 01 Dec 2026 14:00:26 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgaJQXsALj2</guid></item><item><title>주소 :
-https://bel.belfortlabs.com/</title><link>https://www.threads.net/@choi.openai/post/DgaJRwWgNCm</link><description>주소 :
-https://bel.belfortlabs.com/</description><pubDate>Tue, 01 Dec 2026 14:00:38 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgaJRwWgNCm</guid></item><item><title>엔비디아와 SpaceX가 본격적으로 우주 데이터센터 구축에 나섭니다.
+그는 “이들의 계획은 모든 화이트칼라 일자리를 먼저 빼앗고 초지능을 만드는 것이 아니라, 먼저 초지능을 만든 뒤 경제 전반으로 확산시켜 모든 일자리를 대체하는 것”이라고 강조하며, 통제 불능의 초지능을 막는 것이 시급하다고 경고했습니다.</description><pubDate>Wed, 02 Dec 2026 04:30:45 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgbs2uoiYm6</guid></item><item><title>풀영상 :
+https://www.youtube.com/watch?v=69lmLakvDdE</title><link>https://www.threads.net/@choi.openai/post/Dgbs3wSCa_g</link><description>풀영상 :
+https://www.youtube.com/watch?v=69lmLakvDdE</description><pubDate>Wed, 02 Dec 2026 04:30:53 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgbs3wSCa_g</guid></item><item><title>일론 머스크(Elon Musk)는 “초지능 특이점(Superintelligence Singularity)이 이미 우리 눈앞에 다가왔다”고 진단하...</title><link>https://www.threads.net/@choi.openai/post/DgbpW1PivAL</link><description>일론 머스크(Elon Musk)는 “초지능 특이점(Superintelligence Singularity)이 이미 우리 눈앞에 다가왔다”고 진단하며, 디지털 초지능이 등장할 경우 현재 인류가 매달리고 있는 국가 간 패권 경쟁이나 지정학적 갈등은 무의미해질 것이라고 내다봤습니다.
 
-양사가 공동 설계한 우주용 AI 컴퓨팅 인프라 Kyber Galaxy를 ...</title><link>https://www.threads.net/@choi.openai/post/DgaF1vgAdbi</link><description>엔비디아와 SpaceX가 본격적으로 우주 데이터센터 구축에 나섭니다.
+전 인류의 지능을 합친 것보다 수십, 수백 배 이상 뛰어난 디지털 초지능의 관점에서 보면, 인간 사회의 갈등은 야생의 작은 침팬지 무리들이 서로 싸우다가 다시 화해하는 모습을 관찰하는 것과 다를 바 없기 때문입니다.
 
-양사가 공동 설계한 우주용 AI 컴퓨팅 인프라 Kyber Galaxy를 공개했는데요.
-
-72개의 Rubin GPU와 36개의 Vera CPU를 탑재하면서도 지상용 시스템 대비 크기를 3분의 1로 줄였습니다.
-
-태양광으로 전력을 공급하고, 액체 냉각과 방열판을 통해 우주 공간으로 열을 방출하는 구조입니다.
-
-지상의 AI 추론 작업을 우주에서 처리하는 것이 목표인데요.
-
-일론 머스크가 이야기하던 우주 데이터센터가 구체화되고 있네요.</description><pubDate>Tue, 01 Dec 2026 13:30:35 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgaF1vgAdbi</guid></item><item><title>내용 :
-https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-c...</title><link>https://www.threads.net/@choi.openai/post/DgaF3bvAdZI</link><description>내용 :
-https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex</description><pubDate>Tue, 01 Dec 2026 13:30:49 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgaF3bvAdZI</guid></item><item><title>고맙습니다.. 감사합니다..
-
-NVIDIA와 Cerebras가 AI 추론 가속을 위한 다년간의 협력을 발표했습니다.
-
-NVIDIA GB300이 ...</title><link>https://www.threads.net/@choi.openai/post/DgaCYl0D73Z</link><description>고맙습니다.. 감사합니다..
-
-NVIDIA와 Cerebras가 AI 추론 가속을 위한 다년간의 협력을 발표했습니다.
-
-NVIDIA GB300이 프롬프트를 처리하고, Cerebras CS-3가 답변을 생성하는 방식인데요.
-
-경쟁 관계였던 두 기업이 각자의 하드웨어 강점을 결합하는 것입니다.
-
-올해 말 Cerebras Cloud에 적용되며, 내년에는 Vera Rubin과 CS-4, CS-5까지 확대할 계획이라고 합니다.
-
-진짜 개처물렸는데 이제 좀 올라가자..</description><pubDate>Tue, 01 Dec 2026 13:00:24 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgaCYl0D73Z</guid></item></channel></rss>
+인류가 침팬지 무리의 다툼을 보며 메모를 남기듯, 초지능은 인류의 지정학적 분쟁을 그저 흥미로운 생태 관찰 대상으로 바라볼 것이라는 통찰입니다.</description><pubDate>Wed, 02 Dec 2026 04:00:11 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgbpW1PivAL</guid></item><item><title>풀영상 :
+https://www.youtube.com/watch?v=-c2zvob2TN0</title><link>https://www.threads.net/@choi.openai/post/DgbpZVWimgi</link><description>풀영상 :
+https://www.youtube.com/watch?v=-c2zvob2TN0</description><pubDate>Wed, 02 Dec 2026 04:00:31 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgbpZVWimgi</guid></item></channel></rss>
