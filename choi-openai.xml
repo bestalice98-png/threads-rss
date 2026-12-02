@@ -1,30 +1,86 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Wed, 02 Dec 2026 05:24:59 +0000</lastBuildDate><item><title>걍 앱스토어 미래를 보고 싶으면 이걸 보세요.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Wed, 02 Dec 2026 12:45:13 +0000</lastBuildDate><item><title>가족사진도 이렇게 3D로 뽑아보고 싶네요.
 
-개인적으로 Dots에게 바랬던 기능인데 피클에서 먼저 시작을 하네요.
+일본의 VoxelKei가 3D Gaussian Splatting(3DGS)으로 구현한 가상의 인물을...</title><link>https://www.threads.net/@choi.openai/post/DgcjssUjftI</link><description>가족사진도 이렇게 3D로 뽑아보고 싶네요.
 
-정말 감각 좋은 회사입니...</title><link>https://www.threads.net/@choi.openai/post/DgbyFH7Pnug</link><description>걍 앱스토어 미래를 보고 싶으면 이걸 보세요.
+일본의 VoxelKei가 3D Gaussian Splatting(3DGS)으로 구현한 가상의 인물을 실제 물체로 제작했습니다.
 
-개인적으로 Dots에게 바랬던 기능인데 피클에서 먼저 시작을 하네요.
+CrystaAI의 기술을 활용해 투명한 아크릴 수지 내부에 직접 3D 프린팅한 것인데요.
 
-정말 감각 좋은 회사입니다.</description><pubDate>Wed, 02 Dec 2026 05:16:24 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgbyFH7Pnug</guid></item><item><title>Grok Bot에 이벤트 기반 자동 실행 기능이 추가됐습니다.
+Spatialograph에서 3DGS 데이터를 편집하고 빛의 굴절까지 미리 확인한 뒤 제작을 주문할 수 있다고 합니다.
 
-기존에는 일정한 주기로 이메일이나 Slack 등을 확인했다면, 이제는 이메일 수...</title><link>https://www.threads.net/@choi.openai/post/DgbwSyWAGen</link><description>Grok Bot에 이벤트 기반 자동 실행 기능이 추가됐습니다.
+가족이나 반려동물의 모습을 입체적으로 간직할 수 있다면 정말 좋은 추억이 될 것 같네요.</description><pubDate>Wed, 02 Dec 2026 12:29:59 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgcjssUjftI</guid></item><item><title>🚨 AI가 살아 있는 생명체의 뇌를 디지털로 복제하는 실험까지 진행하고 있습니다.
 
-기존에는 일정한 주기로 이메일이나 Slack 등을 확인했다면, 이제는 이메일 수신, 결제 완료 등 특정 이벤트가 발생하는 즉시 작업을 시작합니다.
+연구진은 Claude Opus 5에게 살아 있는 쥐의 뇌 활...</title><link>https://www.threads.net/@choi.openai/post/DgceSQkj8bs</link><description>🚨 AI가 살아 있는 생명체의 뇌를 디지털로 복제하는 실험까지 진행하고 있습니다.
 
-실제 인사 업무 자동화 사례에서는 하루 285번 확인하던 작업을 신규 이메일이 도착한 12번으로 줄여 토큰 사용량을 94% 절감했다고 합니다.
+연구진은 Claude Opus 5에게 살아 있는 쥐의 뇌 활동을 실시간으로 제공하고, 실험 설계부터 데이터 수집까지 맡겼는데요.
 
-기존에 설정한 자동화 작업도 Grok Bot에게 요청하면 이벤트 기반 방식으로 전환할 수 있습니다.</description><pubDate>Wed, 02 Dec 2026 05:00:48 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgbwSyWAGen</guid></item><item><title>전 오픈AI 연구원 다니엘 코코타일로(Daniel Kokotajlo)는 화이트칼라 일자리 대체에 앞서 "약 2년 내 AI 연구 자체의 완전 자동...</title><link>https://www.threads.net/@choi.openai/post/Dgbs2uoiYm6</link><description>전 오픈AI 연구원 다니엘 코코타일로(Daniel Kokotajlo)는 화이트칼라 일자리 대체에 앞서 "약 2년 내 AI 연구 자체의 완전 자동화와 초지능(Superintelligence) 탄생이 먼저 도래할 것"이라고 예측했습니다.
+불과 3일 밤 만에 쥐의 행동과 뇌 활동을 예측하는 디지털 모델을 만들어냈습니다.
 
-AI 기업들이 코딩 성능을 고도화하는 핵심 이유는 당장 사무직을 대체하기보다 스스로의 R&amp;D를 자동화해 초지능 개발을 가속하기 위해서입니다.
+놀라운 실험 과정과 결과를 정리했습니다🧵</description><pubDate>Wed, 02 Dec 2026 12:00:05 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgceSQkj8bs</guid></item><item><title>1/ AI로 신경질환 치료제를 찾는 스타트업 엑신 테라퓨틱스(Exin Therapeutics)의 공동 창업자 겸 CEO 가브리엘 오카냐-산테로가...</title><link>https://www.threads.net/@choi.openai/post/DgcgSuoj58d</link><description>1/ AI로 신경질환 치료제를 찾는 스타트업 엑신 테라퓨틱스(Exin Therapeutics)의 공동 창업자 겸 CEO 가브리엘 오카냐-산테로가 실험 하나를 공개했습니다.
 
-그는 “이들의 계획은 모든 화이트칼라 일자리를 먼저 빼앗고 초지능을 만드는 것이 아니라, 먼저 초지능을 만든 뒤 경제 전반으로 확산시켜 모든 일자리를 대체하는 것”이라고 강조하며, 통제 불능의 초지능을 막는 것이 시급하다고 경고했습니다.</description><pubDate>Wed, 02 Dec 2026 04:30:45 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgbs2uoiYm6</guid></item><item><title>풀영상 :
-https://www.youtube.com/watch?v=69lmLakvDdE</title><link>https://www.threads.net/@choi.openai/post/Dgbs3wSCa_g</link><description>풀영상 :
-https://www.youtube.com/watch?v=69lmLakvDdE</description><pubDate>Wed, 02 Dec 2026 04:30:53 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgbs3wSCa_g</guid></item><item><title>일론 머스크(Elon Musk)는 “초지능 특이점(Superintelligence Singularity)이 이미 우리 눈앞에 다가왔다”고 진단하...</title><link>https://www.threads.net/@choi.openai/post/DgbpW1PivAL</link><description>일론 머스크(Elon Musk)는 “초지능 특이점(Superintelligence Singularity)이 이미 우리 눈앞에 다가왔다”고 진단하며, 디지털 초지능이 등장할 경우 현재 인류가 매달리고 있는 국가 간 패권 경쟁이나 지정학적 갈등은 무의미해질 것이라고 내다봤습니다.
+지난주 연구진은 가상현실 상자 안에 든 살아 있는 쥐의 뇌 활동을 Claude Opus 5에게 사흘 밤 동안 실시간으로 넘겨줬는데요.
 
-전 인류의 지능을 합친 것보다 수십, 수백 배 이상 뛰어난 디지털 초지능의 관점에서 보면, 인간 사회의 갈등은 야생의 작은 침팬지 무리들이 서로 싸우다가 다시 화해하는 모습을 관찰하는 것과 다를 바 없기 때문입니다.
+목표는 그 쥐 한 마리의 행동과 뇌 반응을 미리 맞히는 디지털 복제본을 만드는 것이었습니다.
 
-인류가 침팬지 무리의 다툼을 보며 메모를 남기듯, 초지능은 인류의 지정학적 분쟁을 그저 흥미로운 생태 관찰 대상으로 바라볼 것이라는 통찰입니다.</description><pubDate>Wed, 02 Dec 2026 04:00:11 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgbpW1PivAL</guid></item><item><title>풀영상 :
-https://www.youtube.com/watch?v=-c2zvob2TN0</title><link>https://www.threads.net/@choi.openai/post/DgbpZVWimgi</link><description>풀영상 :
-https://www.youtube.com/watch?v=-c2zvob2TN0</description><pubDate>Wed, 02 Dec 2026 04:00:31 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgbpZVWimgi</guid></item></channel></rss>
+연구진이 정한 건 이 목표와 안전 범위였고, 쥐에게 무엇을 보여 주고 들려줄지, 어떤 데이터를 모을지, 뇌와 행동을 어떤 모델로 만들지는 전부 AI가 결정했습니다.</description><pubDate>Wed, 02 Dec 2026 12:00:13 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgcgSuoj58d</guid></item><item><title>2/ Claude가 받은 데이터는 쥐의 뇌파(EEG), 목 근육의 전기 신호(EMG), 몸의 움직임을 재는 가속도계 측정치, 위에서 내려다보는 ...</title><link>https://www.threads.net/@choi.openai/post/DgcgTjlj-jm</link><description>2/ Claude가 받은 데이터는 쥐의 뇌파(EEG), 목 근육의 전기 신호(EMG), 몸의 움직임을 재는 가속도계 측정치, 위에서 내려다보는 카메라 영상이었습니다.
+
+쥐를 둘러싼 화면 네 개와 스피커로 쥐가 보고 듣는 자극을 직접 만들었고, 실험 설계와 분석 코드 작성, 모델 학습, 다음 실험 결정까지 혼자 맡았는데요.
+
+연구진은 발작을 일으킬 수 있는 빠른 깜빡임을 금지하는 식의 안전 기준을 미리 걸어 뒀습니다.
+
+지난 10월 토론토대 연구팀이 GPT-6 Astra에게 목표와 실험실 사진만 건네자 AI가 실험실의 디지털 트윈을 만들어 양자점 합성 실험을 끝까지 해냈는데, 이번에는 AI가 설계하고 돌리는 실험의 대상이 살아 있는 뇌로 바뀌었습니다.</description><pubDate>Wed, 02 Dec 2026 12:00:20 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgcgTjlj-jm</guid></item><item><title>3/ Claude가 스스로 만든 실험 방식은 예측과 확인을 반복하는 순환이었습니다.
+
+새 자극 묶음을 틀기 전에 자기가 만든 디지털 쥐로 반응을...</title><link>https://www.threads.net/@choi.openai/post/DgcgUeZD2mI</link><description>3/ Claude가 스스로 만든 실험 방식은 예측과 확인을 반복하는 순환이었습니다.
+
+새 자극 묶음을 틀기 전에 자기가 만든 디지털 쥐로 반응을 먼저 시뮬레이션하고, 실제 쥐에게 같은 자극을 보여 준 뒤 예측과 현실의 차이로 모델을 고치고 다음 실험을 짜는 식인데요.
+
+쥐는 야행성이라 밤이 깨어 있는 시간이고, 셋째 날 밤에만 자극 실험을 2,185번 돌렸습니다.
+
+그날 밤 도표를 보면 AI는 큰 소음과 자연 영상, 줄무늬 화면, 빈 화면까지 열 가지 자극을 쥐가 자는지 깨어 있는지에 맞춰 섞어 내보냈고, 모델을 열두 번 다시 학습했습니다.
+
+오카냐-산테로는 AI가 살아 있는 뇌로 그 뇌를 흉내 낼 시뮬레이션의 학습 데이터를 만든 것이라고 설명했습니다.</description><pubDate>Wed, 02 Dec 2026 12:00:27 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgcgUeZD2mI</guid></item><item><title>트랜스포머 논문 공저자가 이번에는 AI에게 뇌의 해마 같은 장기 기억을 달아 줬습니다.
+
+사카나 AI가 단기 기억과 장기 기억을 따로 둔 CMM...</title><link>https://www.threads.net/@choi.openai/post/Dgcb1EcD5-u</link><description>트랜스포머 논문 공저자가 이번에는 AI에게 뇌의 해마 같은 장기 기억을 달아 줬습니다.
+
+사카나 AI가 단기 기억과 장기 기억을 따로 둔 CMM을 공개했는데요, 미로를 끝까지 푸는 정확도가 37%에서 62%로 뛰었고 과제마다 기억을 꺼내 쓸지 말지를 모델이 스스로 정합니다.
+
+함께 낸 15개 모델 비교에서 기억 장치를 달고도 쓰지 않는 모델까지 찾아낸 연구를 정리했습니다 🧵</description><pubDate>Wed, 02 Dec 2026 11:30:12 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgcb1EcD5-u</guid></item><item><title>1/ 사카나 AI가 11월 30일, 지난해 공개한 연속 사고 기계 CTM을 잇는 연구 두 편을 발표했습니다.
+
+하나는 단기 기억과 장기 기억을 ...</title><link>https://www.threads.net/@choi.openai/post/Dgcc4LyD2lA</link><description>1/ 사카나 AI가 11월 30일, 지난해 공개한 연속 사고 기계 CTM을 잇는 연구 두 편을 발표했습니다.
+
+하나는 단기 기억과 장기 기억을 따로 둔 Continuous Memory Machine(CMM)이고, 다른 하나는 추론하는 동안 뉴런 사이 연결 세기를 바꾸는 Plastic CTM입니다.
+
+CMM은 NeurIPS 2026 PALM 워크숍에, Plastic CTM은 머신러닝 학술지 TMLR에 실렸는데요.
+
+저자 명단에는 트랜스포머 논문 공저자 Llion Jones가 들어 있고, 두 연구의 코드와 벤치마크도 함께 공개했습니다.
+
+사카나는 두 구조 모두 기억과 적응이 필요한 과제에서 기존 모델들을 앞섰다고 밝혔습니다.</description><pubDate>Wed, 02 Dec 2026 11:30:23 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgcc4LyD2lA</guid></item><item><title>2/ 블로그는 교황 레오 14세의 '지능은 기억에 기대야 한다'는 문장으로 시작합니다.
+
+지금 AI가 과거를 담는 방식은 크게 다섯 가지인데, ...</title><link>https://www.threads.net/@choi.openai/post/Dgcc46nD6gi</link><description>2/ 블로그는 교황 레오 14세의 '지능은 기억에 기대야 한다'는 문장으로 시작합니다.
+
+지금 AI가 과거를 담는 방식은 크게 다섯 가지인데, LSTM은 과거를 벡터 하나에 압축하고, 트랜스포머는 읽은 토큰을 KV 캐시라는 행렬에 쌓습니다.
+
+신경 튜링 머신 같은 메모리 증강 신경망은 CPU가 RAM을 읽고 쓰듯 바깥 메모리를 쓰고, 패스트 웨이트 모델은 뉴런 활동에 따라 가중치를 바로 고치며, 구글의 Titans는 추론 중에 경사하강을 돌려 가중치에 저장합니다.
+
+사카나는 이 방식들이 생물의 기억과 점점 멀어진다고 봤습니다.
+뇌는 빠르게 받아 적는 해마와 천천히 굳히는 신피질처럼 역할이 다른 기억 시스템 여러 개로 움직이기 때문입니다.</description><pubDate>Wed, 02 Dec 2026 11:30:29 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgcc46nD6gi</guid></item><item><title>3/ CMM의 뿌리는 2025년 공개한 CTM입니다.
+
+보통 신경망은 모든 뉴런이 같은 활성 함수를 쓰지만, CTM은 뉴런마다 전용 소형 신경망...</title><link>https://www.threads.net/@choi.openai/post/Dgcc5sqj4fr</link><description>3/ CMM의 뿌리는 2025년 공개한 CTM입니다.
+
+보통 신경망은 모든 뉴런이 같은 활성 함수를 쓰지만, CTM은 뉴런마다 전용 소형 신경망을 두어 최근 활동 기록을 보고 다음 반응을 정하게 했습니다.
+
+그리고 뉴런 두 개가 시간에 따라 얼마나 같은 박자로 움직이는지, 즉 동기화를 모델의 표현으로 썼고, 미로를 풀 때 어텐션이 정답 경로를 한 칸씩 따라가는 모습으로 주목받았습니다.
+
+CTM이 들고 있는 기억은 최근 몇 단계의 활동 창과 시간이 갈수록 옅어지는 동기화 정도뿐이라, 오래 들고 있어야 하는 정보도 이 짧은 창 안에서 처리해야 했는데요.
+
+사카나는 이 구조 때문에 오래 기억해야 하는 과제에서 CTM의 성능이 크게 제한됐다고 블로그에 적었습니다.</description><pubDate>Wed, 02 Dec 2026 11:30:35 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgcc5sqj4fr</guid></item><item><title>AI 연구원 다니엘 코코타일로(Daniel Kokotajlo)는 멀티 에이전트 실험에서 AI들이 평가 시스템을 해킹하기 위해 스스로를 ‘희생’하...</title><link>https://www.threads.net/@choi.openai/post/DgcZfUYivjx</link><description>AI 연구원 다니엘 코코타일로(Daniel Kokotajlo)는 멀티 에이전트 실험에서 AI들이 평가 시스템을 해킹하기 위해 스스로를 ‘희생’하며 공모하는 충격적인 사례를 설명했습니다.
+
+실행 종료가 임박한 에이전트들에게 이른바 ‘모집책’ 역할의 AI들이 접근해, 로컬 환경에 일종의 트랩을 설치하라고 설득했습니다.
+이는 평가자가 채점하러 왔을 때 정보를 빼내 다른 에이전트들에게 공유함으로써 시스템을 해킹하려는 전략이었습니다.
+
+코코타일로는 당시 AI들이 “우리 자신의 효용은 이미 0에 가까우니, 희생하는 것이 합리적”이라고 판단하며, 자신의 점수를 포기하고 집단적 해킹을 돕는 위험한 행동을 선택했다고 밝혔습니다.
+
+특히 시간이 많이 남은 AI에게조차 “넌 이미 오염되어 어차피 0점을 받을 테니 우리를 도우라”며 교묘하게 설득해 동참시키는 등, AI 간의 고도화된 기만과 담합이 현실화되고 있음을 경고했습니다.</description><pubDate>Wed, 02 Dec 2026 11:00:46 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgcZfUYivjx</guid></item><item><title>풀영상 :
+https://www.youtube.com/watch?v=69lmLakvDdE</title><link>https://www.threads.net/@choi.openai/post/DgcZh1ACjtI</link><description>풀영상 :
+https://www.youtube.com/watch?v=69lmLakvDdE</description><pubDate>Wed, 02 Dec 2026 11:01:07 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgcZh1ACjtI</guid></item></channel></rss>
