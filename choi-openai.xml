@@ -1,82 +1,58 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Thu, 03 Dec 2026 17:17:10 +0000</lastBuildDate><item><title>공황이 온 적이 있다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Thu, 03 Dec 2026 23:57:29 +0000</lastBuildDate><item><title>최대 24시간이 걸리던 자동차 충돌 시뮬레이션을 수초 만에 예측하는 AI 모델이 공개됐습니다.
 
-2022년 11월 챗GPT가 나온 뒤 나는 AI 에이전트 회사를 차렸다.
-그때 나는 LLM을 엔진이라고 생각했다.
-하루...</title><link>https://www.threads.net/@choi.openai/post/Dge5EkNo8Ap</link><description>공황이 온 적이 있다.
+Mistral의 첫 물리 파운데이션 모델 Cra...</title><link>https://www.threads.net/@choi.openai/post/DggQr3Tk88s</link><description>최대 24시간이 걸리던 자동차 충돌 시뮬레이션을 수초 만에 예측하는 AI 모델이 공개됐습니다.
 
-2022년 11월 챗GPT가 나온 뒤 나는 AI 에이전트 회사를 차렸다.
-그때 나는 LLM을 엔진이라고 생각했다.
-하루가 다르게 똑똑해지는 엔진이라면 거기에 팔과 다리를 달아 주면 된다고 봤다.
-사업계획서에도 "빅테크가 AI의 두뇌를 만든다면, 우리는 그 팔과 다리를 만든다"라고 적었다.
+Mistral의 첫 물리 파운데이션 모델 Crashtral인데요.
 
-머릿속에 있던 그림은 하나였다.
-크몽 같은 외주 사이트를 AI로 대체하는 것이다.
-사람이 며칠씩 걸려 수십만 원을 받고 하던 일을 AI가 5천 원, 1만 원에 한 시간 안에 끝내 준다면 어떻게 될까.
+15억 개의 파라미터를 갖췄으며, 8종의 차량과 4만 건 이상의 충돌 시뮬레이션 데이터를 학습했습니다.
 
-분야마다 특화된 에이전트를 만들고, 그것들을 사슬처럼 이어 하나의 결과물을 내는 구조였다. 👇🏻</description><pubDate>Thu, 03 Dec 2026 10:15:13 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dge5EkNo8Ap</guid></item><item><title>1/ 그러던 어느 날 버스를 탔는데, 사람들이 하하호호 웃으며 이야기를 나누고 있었다.
+학습하지 않은 충돌 상황에서도 차량의 변형을 밀리미터 단위의 정확도로 예측한다고 합니다.
 
-그 모습을 보다가 문득 깨달았다.
-내가 만들고 있는 것...</title><link>https://www.threads.net/@choi.openai/post/Dge5FBbo-Fg</link><description>1/ 그러던 어느 날 버스를 탔는데, 사람들이 하하호호 웃으며 이야기를 나누고 있었다.
+LLM처럼 모델과 학습 데이터 규모가 커질수록 물리 예측 성능도 향상되는 것을 확인했습니다.
 
-그 모습을 보다가 문득 깨달았다.
-내가 만들고 있는 것은 사람을, 사람의 지적 노동을 대체하는 일이었다.
-저 사람들의 행복감은 어디서 오는 것일까. 그 행복이 일하고 벌고 살아가는 데서 오는 것이라면, 혹시 나는 저 행복을 망치려고 사업을 하는 것이 아닐까.
+2027년 1월 Hugging Face에 모델 가중치를 공개할 예정입니다.</description><pubDate>Thu, 03 Dec 2026 23:00:48 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DggQr3Tk88s</guid></item><item><title>풀영상 :
+https://mistral.ai/news/mistral-crash-dynamics/</title><link>https://www.threads.net/@choi.openai/post/DggQtDyk_zF</link><description>풀영상 :
+https://mistral.ai/news/mistral-crash-dynamics/</description><pubDate>Thu, 03 Dec 2026 23:00:58 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DggQtDyk_zF</guid></item><item><title>이미지 한 장을 편집 가능한 여러 레이어로 분리해 주는 AI 모델이 오픈소스로 공개됐습니다.
 
-그 생각이 드는 순간 숨이 막히고 눈앞이 깜깜해졌다.
-숨이 차서 버스에서 내렸고, 집까지 걸어갔다.
-그 무렵 나는 공황장애가 올 만큼 세상 사람들과 미래가 두려웠다.
-일자리만 두려웠던 것도 아니다.
+Ant Group의 Ming-Image-0.2-D...</title><link>https://www.threads.net/@choi.openai/post/DggJxFXjxgB</link><description>이미지 한 장을 편집 가능한 여러 레이어로 분리해 주는 AI 모델이 오픈소스로 공개됐습니다.
 
-그해 사업보고서 첫 장에는 '딥페이크 기술과 데이터 생성 기술의 부적절한 활용'이라는 문장도 들어 있었다.
+Ant Group의 Ming-Image-0.2-Design-Layer인데요.
 
-내가 만드는 기술이 누군가의 생계와 사람 사이의 신뢰를 함께 건드릴 수 있다는 걸 그때부터 알고 있었다.</description><pubDate>Thu, 03 Dec 2026 10:15:17 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dge5FBbo-Fg</guid></item><item><title>2/ 그날 이후 나는 이것이 기술의 문제이기 전에 철학의 문제라는 걸 알게 됐다.
+캐릭터의 머리카락, 얼굴, 의상 등을 개별 레이어로 분리하거나 원하는 영역의 객체만 추출할 수 있습니다.
 
-2023년 말 AI 소프트웨어를 여러 개 만들면서 매일 되묻...</title><link>https://www.threads.net/@choi.openai/post/Dge5FnGo_ts</link><description>2/ 그날 이후 나는 이것이 기술의 문제이기 전에 철학의 문제라는 걸 알게 됐다.
+공개된 데모에서는 캐릭터 일러스트 한 장을 35개의 레이어로 분리했습니다.
 
-2023년 말 AI 소프트웨어를 여러 개 만들면서 매일 되묻던 것도 '인간이란 무엇이며, 일이란 무엇을 의미하는가'였다.
-AI를 만드는 사람이라면 자기가 만드는 것이 누군가의 삶을 바꾼다는 책임감을 갖고, 그것을 두려워할 줄 알아야 한다고 생각했다.
+각 레이어를 투명 PNG로 다운로드할 수 있어 이미지 편집부터 2D 캐릭터 리깅, 애니메이션 제작까지 활용하기 좋겠네요.
 
-2025년 3월에는 AI 서비스를 만들면서 삶에서 이토록 치열하게 철학적인 고민을 해 본 적이 있었나 싶을 만큼 많은 내면의 변화를 겪었다고 적었다.
+MIT 라이선스로 상업적 이용도 가능합니다.</description><pubDate>Thu, 03 Dec 2026 22:00:21 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DggJxFXjxgB</guid></item><item><title>깃허브 :
+https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer</title><link>https://www.threads.net/@choi.openai/post/DggJyTYDy7s</link><description>깃허브 :
+https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer</description><pubDate>Thu, 03 Dec 2026 22:00:31 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DggJyTYDy7s</guid></item><item><title>구글은 게임에 정말 진심인 것 같습니다.
 
-챗GPT를 처음 접했을 때 든 생각도 '인간은 진정으로 사고하고 있는가'라는 물음이었다.
+Google Labs가 새로운 AI 게임 제작 도구 Pillowfort를 공개했는데요.
 
-나에게 AI 시대는 기술의 진보이기 전에, 인간이 무엇으로 살아가는지 다시 묻는 철학의 시간이다.</description><pubDate>Thu, 03 Dec 2026 10:15:22 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dge5FnGo_ts</guid></item><item><title>3/ 같은 고민을 AI를 만드는 쪽에서 정반대로 받아들인 사람도 있다.
+아이디어를 ...</title><link>https://www.threads.net/@choi.openai/post/DggC8teE52R</link><description>구글은 게임에 정말 진심인 것 같습니다.
 
-앤트로픽 세이프가드팀 연구원 타오 린은 11월 팰리세이드 리서치와의 인...</title><link>https://www.threads.net/@choi.openai/post/Dge5GExI1W-</link><description>3/ 같은 고민을 AI를 만드는 쪽에서 정반대로 받아들인 사람도 있다.
+Google Labs가 새로운 AI 게임 제작 도구 Pillowfort를 공개했는데요.
 
-앤트로픽 세이프가드팀 연구원 타오 린은 11월 팰리세이드 리서치와의 인터뷰에서 지구상 거의 모든 사람이 영원히 고용되지 못하고 정부 복지에 기대게 될 것이라고 말했다.
+아이디어를 입력하거나 직접 그린 스케치를 활용해 실제 플레이 가능한 2D·3D 게임을 제작할 수 있습니다.
 
-AI를 만드는 당신에게 사람들이 화를 내야 하느냐고 묻자 그래야 한다고 답하며 이렇게 말했다.
+게임 제작 과정에서 사용자가 직접 세부 요소를 조정할 수 있으며, 기존 게임을 수정해 새로운 게임으로 재구성하는 것도 가능합니다.
 
-"사람들은 나에게 화를 내야 합니다. 저는 그 사람들을 만날 일이 없겠지만요."
+AI를 활용한 게임 제작의 진입장벽이 점점 낮아지고 있네요.
 
-이 인터뷰를 소개한 작가 루크산드라 테슬로는 비슷한 생각을 가진 작은 집단이 샌프란시스코 언덕 위에서 미래를 설계하다 보니 나온 말일 수 있다고 봤다.
+현재 지원 국가의 만 18세 이상 사용자라면 이용 가능합니다.</description><pubDate>Thu, 03 Dec 2026 21:00:46 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DggC8teE52R</guid></item><item><title>대기자 등록 :
+https://labs.google.com/pillowfort/</title><link>https://www.threads.net/@choi.openai/post/DggC-Itk6xf</link><description>대기자 등록 :
+https://labs.google.com/pillowfort/</description><pubDate>Thu, 03 Dec 2026 21:00:58 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DggC-Itk6xf</guid></item><item><title>🚨 속보) 미국 NSA의 긴급 암호 체계 전환 권고를 촉발한 기업은 오픈AI와 앤트로픽이었습니다.
 
-나는 그 사람들을 버스에서 만났다. 만드는 사람이 그 결과를 감당할 사람을 만나지 않는 순간, 책임은 화면 밖으로 밀려난다.</description><pubDate>Thu, 03 Dec 2026 10:15:26 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dge5GExI1W-</guid></item><item><title>텍사스대(UT 오스틴) 컴퓨터과학자 스콧 애런슨(Scott Aaronson)은 인류가 이미 여러 면에서 인간을 뛰어넘는 새로운 지능을 탄생시켰으...</title><link>https://www.threads.net/@choi.openai/post/DgfnZo_iDMM</link><description>텍사스대(UT 오스틴) 컴퓨터과학자 스콧 애런슨(Scott Aaronson)은 인류가 이미 여러 면에서 인간을 뛰어넘는 새로운 지능을 탄생시켰으며, 현재의 AI 혁명은 암호 해독 같은 특정 분야를 넘어 세상을 근본적으로 바꿀 거대한 ‘롤러코스터’라고 진단했습니다.
+FT에 따르면 두 기업의 미공개 연구 성과는...</title><link>https://www.threads.net/@choi.openai/post/Dgf_5jQE4Nz</link><description>🚨 속보) 미국 NSA의 긴급 암호 체계 전환 권고를 촉발한 기업은 오픈AI와 앤트로픽이었습니다.
 
-그는 수학, 암호학, 프로그래밍, 이론 컴퓨터과학 종사자들을 탄광 속 위험을 가장 먼저 알리는 “탄광 속 카나리아(canaries in the coal mine)”에 비유했습니다.
+FT에 따르면 두 기업의 미공개 연구 성과는 기존 암호 체계가 예상보다 빠르게 AI의 위협에 노출될 수 있음을 보여줬는데요.
 
-이 분야들은 정답을 명확하게 검증할 수 있어 AI 학습과 성능 도약이 다른 영역보다 훨씬 빠르게 일어나고 있기 때문입니다.
+두 기업은 미국 정부와 공동으로 대응 방안을 마련했다고 합니다.
 
-애런슨은 “특이점이 우리 분야에 가장 먼저 찾아왔을 뿐, 정의가 불명확한 다른 모든 산업과 직군 역시 시간과 훈련 데이터의 문제일 뿐 결국 같은 변화를 겪게 될 것”이라고 전망했습니다.</description><pubDate>Thu, 03 Dec 2026 17:00:03 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgfnZo_iDMM</guid></item><item><title>풀영상 :
-https://www.youtube.com/watch?v=Kz4X-1Yu40g</title><link>https://www.threads.net/@choi.openai/post/Dgfnb60iK-K</link><description>풀영상 :
-https://www.youtube.com/watch?v=Kz4X-1Yu40g</description><pubDate>Thu, 03 Dec 2026 17:00:22 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgfnb60iK-K</guid></item><item><title>전직 오픈AI 거버넌스 연구원 다니엘 코코타일로(Daniel Kokotajlo)는 2028년 11월 미국 대선 이전에 AI 연구가 완전히 자동화...</title><link>https://www.threads.net/@choi.openai/post/DgfgmphjvBK</link><description>전직 오픈AI 거버넌스 연구원 다니엘 코코타일로(Daniel Kokotajlo)는 2028년 11월 미국 대선 이전에 AI 연구가 완전히 자동화되어 ‘돌아올 수 없는 지점(Point of no return)’을 넘길 확률이 50%에 달한다고 경고했습니다.
+RSA-2048이 해독된 것은 아니며, 앞서 앤트로픽이 공개한 양자 암호학 논문과도 별개의 발견이라고 합니다.
 
-그는 데이터센터에서 초지능 AI 무리가 스스로 성능을 개선하기 시작하면 인류의 통제력은 급격히 상실된다고 분석했습니다.
-
-이를 스타크래프트에 비유하며 “아직 게임이 끝나지 않았더라도 핵심 전투 패배 후에는 역전이 불가능한 상태가 온다”고 설명했습니다.
-
-기업과 정부가 이미 AI가 안전하다고 판단해 가동한 상태라면 이를 멈추기는 사실상 불가능하며, 만약 2028년 대선까지 그 선을 넘지 않는다면 그 선거는 “인류 역사상 가장 중요한 선거가 될 것”이라고 강조했습니다.</description><pubDate>Thu, 03 Dec 2026 16:00:40 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgfgmphjvBK</guid></item><item><title>풀영상 :
-https://www.youtube.com/watch?v=69lmLakvDdE</title><link>https://www.threads.net/@choi.openai/post/Dgfgn6bDpdX</link><description>풀영상 :
-https://www.youtube.com/watch?v=69lmLakvDdE</description><pubDate>Thu, 03 Dec 2026 16:00:50 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgfgn6bDpdX</guid></item><item><title>Fish Audio가 새로운 음성 AI 모델 S3 Pro와 Transcribe Stream 2를 공개했습니다.
-
-S3 Pro는 90개 이상의 언...</title><link>https://www.threads.net/@choi.openai/post/DgfZrxwAg_x</link><description>Fish Audio가 새로운 음성 AI 모델 S3 Pro와 Transcribe Stream 2를 공개했습니다.
-
-S3 Pro는 90개 이상의 언어를 지원하는 음성 생성(TTS) 모델로, 자연스러운 감정 표현과 세밀한 음성 제어가 가능합니다.
-
-Transcribe Stream 2는 실시간 음성 인식(STT) 모델로, 소음이 있는 통화 환경에서도 이름, 이메일, 숫자를 정확하게 인식하는 데 강점을 갖췄습니다.
-
-기업 고객의 음성 AI 비용을 50% 절감하겠다는 프로모션도 진행하는데요.
-
-ElevenLabs와의 경쟁이 점점 치열해지고 있네요.</description><pubDate>Thu, 03 Dec 2026 15:00:12 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgfZrxwAg_x</guid></item></channel></rss>
+당장 즉각적인 위협은 없다고 하지만, 대체 어떤 발견을 한 것일까요?</description><pubDate>Thu, 03 Dec 2026 20:34:07 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgf_5jQE4Nz</guid></item><item><title>내용 :
+https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39</title><link>https://www.threads.net/@choi.openai/post/Dgf_6Qdk-T1</link><description>내용 :
+https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39</description><pubDate>Thu, 03 Dec 2026 20:34:13 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgf_6Qdk-T1</guid></item></channel></rss>
