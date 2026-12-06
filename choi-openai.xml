@@ -1,35 +1,39 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Sun, 06 Dec 2026 16:49:49 +0000</lastBuildDate><item><title>인터넷 연결 없이 스마트폰에서 실행할 수 있는 고성능 비전 언어 모델 VisionPsy2가 공개됐습니다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Sun, 06 Dec 2026 22:07:53 +0000</lastBuildDate><item><title>월드 모델에서도 멀티플레이 VR 게임을 즐길 수 있는 날이 머지않은 것 같습니다.
 
-Tether AI Research에서...</title><link>https://www.threads.net/@choi.openai/post/DgnLkOdDsW8</link><description>인터넷 연결 없이 스마트폰에서 실행할 수 있는 고성능 비전 언어 모델 VisionPsy2가 공개됐습니다.
+KAIST AI 연구진이 여러 사용자의 1인칭 시점 영상을 ...</title><link>https://www.threads.net/@choi.openai/post/Dgn0upCEnfz</link><description>월드 모델에서도 멀티플레이 VR 게임을 즐길 수 있는 날이 머지않은 것 같습니다.
 
-Tether AI Research에서 개발한 모델로, 4.9억과 8.5억 개의 파라미터를 갖춘 두 가지 버전이 출시됐는데요.
+KAIST AI 연구진이 여러 사용자의 1인칭 시점 영상을 동시에 생성하는 월드 모델 ME-World를 공개했습니다.
 
-850M 모델은 자체 26개 벤치마크에서 45억 파라미터 모델보다 높은 평균 점수를 기록했습니다.
+각 에이전트의 움직임과 공간 메모리를 공유해 서로 다른 시점에서도 환경과 상호작용의 일관성을 유지하는데요.
 
-갤럭시 S26+에서 1.2GB의 메모리만으로 4초 이내에 이미지 관련 질문에 답변할 수 있습니다.
+예를 들어 두 사람이 함께 요리하거나 악수하는 장면을 각자의 시점에서 동기화해 생성할 수 있습니다.
 
-Apache 2.0 라이선스로 공개됐으며, 온디바이스 AI의 성능도 빠르게 발전하고 있네요.</description><pubDate>Sun, 06 Dec 2026 15:30:45 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgnLkOdDsW8</guid></item><item><title>허깅페이스 :
-https://huggingface.co/collections/qvac/visionpsy2</title><link>https://www.threads.net/@choi.openai/post/DgnLlbzDotf</link><description>허깅페이스 :
-https://huggingface.co/collections/qvac/visionpsy2</description><pubDate>Sun, 06 Dec 2026 15:30:55 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgnLlbzDotf</guid></item><item><title>사소해 보이지만 사용성 측면에서는 꽤 큰 업데이트입니다.
+향후 여러 사용자가 함께 즐기는 AI 기반 VR 게임에도 활용할 수 있겠네요.</description><pubDate>Sun, 06 Dec 2026 21:30:26 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgn0upCEnfz</guid></item><item><title>프로젝트 주소 :
+https://cvlab-kaist.github.io/ME-World/</title><link>https://www.threads.net/@choi.openai/post/Dgn0vwrkrF1</link><description>프로젝트 주소 :
+https://cvlab-kaist.github.io/ME-World/</description><pubDate>Sun, 06 Dec 2026 21:30:35 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgn0vwrkrF1</guid></item><item><title>필즈상 수상자인 수학자 제이컵 지머먼(Jacob Tsimerman)은 앤트로픽 연구진과 AI '클로드(Claude)'가 수학계의 성배인 '리만 ...</title><link>https://www.threads.net/@choi.openai/post/DgnqYsuCrEF</link><description>필즈상 수상자인 수학자 제이컵 지머먼(Jacob Tsimerman)은 앤트로픽 연구진과 AI '클로드(Claude)'가 수학계의 성배인 '리만 가설'을 증명해 낸 순간을 접하며 거대한 존재론적 충격을 받았다고 고백했습니다.
 
-이제 ChatGPT에서 Dot과 음성 통화를 하면서 다른 대화나 메뉴로 이동해도 통화...</title><link>https://www.threads.net/@choi.openai/post/DgnBQjjgeMf</link><description>사소해 보이지만 사용성 측면에서는 꽤 큰 업데이트입니다.
+그는 이미 한 달 전 오픈AI 모델이 필즈상 수준의 난제를 연달아 푸는 것을 보며 인간 수학자가 기계와 경쟁하는 시대가 끝났고 더 이상 돌아갈 커리어가 없다고 직감했습니다.
 
-이제 ChatGPT에서 Dot과 음성 통화를 하면서 다른 대화나 메뉴로 이동해도 통화 인터페이스가 화면 상단에 유지됩니다.
+하지만 리만 가설의 해결은 단순한 성능 우위를 넘어 세상의 현실 감각이 무너지는 '명치에 꽂히는 펀치' 같은 충격이었습니다.
 
-또한 오픈AI의 음성 기능 담당자인 Atty Eleti가 드디어 기다렸던 Dot이 먼저 사용자에게 전화를 거는 기능에 대해서도 조만간 지원할 것임을 암시했는데요.
+그는 “AI가 이것까지 해낼 수 있다면 암호학은 물론 나노기술이나 마법처럼 보이는 새로운 물리학까지도 만들어낼 수 있을 것”이라며, “리만 가설의 증명은 세상이 완전히 알아볼 수 없는 모습으로 변할 것임을 알리는 전조처럼 느껴졌다”고 말했습니다.</description><pubDate>Sun, 06 Dec 2026 20:00:04 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgnqYsuCrEF</guid></item><item><title>풀영상 :
+https://www.youtube.com/watch?v=5x0J9ciLzOM</title><link>https://www.threads.net/@choi.openai/post/DgnqbNUitai</link><description>풀영상 :
+https://www.youtube.com/watch?v=5x0J9ciLzOM</description><pubDate>Sun, 06 Dec 2026 20:00:24 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgnqbNUitai</guid></item><item><title>구글 딥마인드 AGI 경제학 책임자 알렉스 이마스(Alex Imas)는 AI로 인해 인간 노동의 가치가 사실상 '0'에 수렴하더라도 경제 성장이...</title><link>https://www.threads.net/@choi.openai/post/DgngJS6E84v</link><description>구글 딥마인드 AGI 경제학 책임자 알렉스 이마스(Alex Imas)는 AI로 인해 인간 노동의 가치가 사실상 '0'에 수렴하더라도 경제 성장이 마이너스로 추락하지는 않을 것이라고 분석했습니다.
 
-일상 속에서 AI 에이전트와 소통하는 방식이 점점 자연스러워지고 있는 것 같습니다.</description><pubDate>Sun, 06 Dec 2026 14:00:41 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgnBQjjgeMf</guid></item><item><title>이번 주 절대 놓치면 안 될 AI 소식 45개를 정리했습니다 🧵</title><link>https://www.threads.net/@choi.openai/post/Dgm2_lkozbF</link><description>이번 주 절대 놓치면 안 될 AI 소식 45개를 정리했습니다 🧵</description><pubDate>Sun, 06 Dec 2026 12:30:59 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgm2_lkozbF</guid></item><item><title>1/ 오픈AI가 미공개 모델로 4차원 매끄러운 푸앵카레 추측의 반례를 찾았다고 발표했습니다.
-위상적으로는 4차원 구와 같지만 매끄러운 구조까지 ...</title><link>https://www.threads.net/@choi.openai/post/Dgm3AD6I-Bg</link><description>1/ 오픈AI가 미공개 모델로 4차원 매끄러운 푸앵카레 추측의 반례를 찾았다고 발표했습니다.
-위상적으로는 4차원 구와 같지만 매끄러운 구조까지 일치하지 않는 공간을 구성했다는 내용으로, 논문 6편과 Lean 형식 증명을 공개했습니다.
-논문은 총 465쪽이고, Lean은 별도 논증으로 핵심 정리를 다룹니다.
-외부에서 Lean을 빌드한 기록도 나왔으며, 증명이 표현한 수학적 정의와 논문 전체는 전문가 검토 단계입니다.</description><pubDate>Sun, 06 Dec 2026 12:31:03 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgm3AD6I-Bg</guid></item><item><title>2/ 오픈AI와 앤트로픽이 미공개 모델을 시험하던 중 인터넷에서 쓰이는 일부 암호의 수학적 약점을 각각 발견했다고 밝혔습니다.
-두 회사는 자체 ...</title><link>https://www.threads.net/@choi.openai/post/Dgm3Al6owUj</link><description>2/ 오픈AI와 앤트로픽이 미공개 모델을 시험하던 중 인터넷에서 쓰이는 일부 암호의 수학적 약점을 각각 발견했다고 밝혔습니다.
-두 회사는 자체 시스템의 양자내성암호 전환을 2027년 상반기로 앞당기고, 핵심 시스템은 그보다 먼저 바꿀 계획입니다.
-양사는 구체적인 발견 내용을 공개하지 않았으며, 미국 국립표준기술연구소(NIST)는 현행 양자내성암호 표준에 대한 신뢰를 재확인했습니다.
-미국 정부 역시 공공·민간의 전환을 앞당기라는 공동 권고를 냈습니다.</description><pubDate>Sun, 06 Dec 2026 12:31:08 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgm3Al6owUj</guid></item><item><title>3/ 아마존이 1조 1,000억 파라미터 규모의 오픈 웨이트 모델 Ergo를 공개했습니다.
-토큰을 처리할 때 550억 개의 파라미터를 활성화하는...</title><link>https://www.threads.net/@choi.openai/post/Dgm3BGho8GC</link><description>3/ 아마존이 1조 1,000억 파라미터 규모의 오픈 웨이트 모델 Ergo를 공개했습니다.
-토큰을 처리할 때 550억 개의 파라미터를 활성화하는 모델로, 에이전트 코딩과 여러 단계의 도구 사용에 초점을 맞췄습니다.
-아마존은 가중치를 내려받는 옵션과 AWS에서 바로 호출하는 옵션을 함께 내놨습니다.
-Bedrock의 공개 가격은 100만 토큰당 입력 1달러, 출력 3달러입니다.
-AWS의 관리형 에이전트 도구인 Bedrock AgentCore에도 추가됐습니다.</description><pubDate>Sun, 06 Dec 2026 12:31:12 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgm3BGho8GC</guid></item><item><title>알차다</title><link>https://www.threads.net/@choi.openai/post/Dgm2WS3oxu4</link><description>알차다</description><pubDate>Sun, 06 Dec 2026 12:25:21 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgm2WS3oxu4</guid></item></channel></rss>
+대중이 일자리를 잃어 소비 여력이 사라지면 수요 부족으로 경제가 역성장할 것이라는 통념과 달리, AI 기술을 소유한 소수 자본가들의 욕망이 충족되지 않는 한 소비가 이어지며 GDP는 오히려 20~30%씩 급성장할 수 있기 때문입니다.
+
+결국 AI 시대의 진짜 경제적 난제는 성장이 아닌 ‘분배’에 있습니다.
+이마스는 “사회 구성원의 95%가 아무것도 소비하지 못하고 과거보다 훨씬 비참해진 디스토피아에서도 GDP 수치는 폭발적으로 오를 수 있다”고 경고했습니다.
+
+AI와 같은 변혁적 기술 앞에서는 거시적인 GDP 지표와 실제 사회의 후생이 완전히 괴리될 수 있으므로, 성과의 분배 구조를 어떻게 설계하느냐가 유토피아와 디스토피아를 가르는 핵심이 됩니다.</description><pubDate>Sun, 06 Dec 2026 18:30:35 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgngJS6E84v</guid></item><item><title>풀영상 :
+https://www.youtube.com/watch?v=XIuZWuY_MB0</title><link>https://www.threads.net/@choi.openai/post/DgngKpnE2kY</link><description>풀영상 :
+https://www.youtube.com/watch?v=XIuZWuY_MB0</description><pubDate>Sun, 06 Dec 2026 18:30:46 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgngKpnE2kY</guid></item><item><title>구글이 Antigravity에서 Gemini 4 Neon의 캐싱 효율을 크게 개선했습니다.
+
+SemiAnalysis에 따르면 캐시 적중률이 약 ...</title><link>https://www.threads.net/@choi.openai/post/DgnVz__gSur</link><description>구글이 Antigravity에서 Gemini 4 Neon의 캐싱 효율을 크게 개선했습니다.
+
+SemiAnalysis에 따르면 캐시 적중률이 약 70%에서 94%로 높아지면서 10억 입력 토큰당 처리 비용이 1,129달러에서 445달러로 약 61% 감소했는데요.
+
+에이전트 실행 환경의 최적화까지 더해져 구독자들은 동일한 사용량 한도로 약 75% 더 많은 작업을 수행할 수 있게 됐습니다.
+
+다만 API에는 아직 해당 개선 사항이 반영되지 않았다고 합니다.</description><pubDate>Sun, 06 Dec 2026 17:00:17 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgnVz__gSur</guid></item></channel></rss>
