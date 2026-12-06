@@ -1,56 +1,87 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Sat, 05 Dec 2026 22:03:41 +0000</lastBuildDate><item><title>🚨 암호학 관련 소문을 처음 전했던 양자컴퓨팅 전문가 스콧 애런슨이 오픈AI와 앤트로픽이 발견한 취약점은 타원곡선 암호(ECC), RSA, Di...</title><link>https://www.threads.net/@choi.openai/post/DglTWMpjvLY</link><description>🚨 암호학 관련 소문을 처음 전했던 양자컴퓨팅 전문가 스콧 애런슨이 오픈AI와 앤트로픽이 발견한 취약점은 타원곡선 암호(ECC), RSA, Diffie-Hellman 중 일부와 관련됐을 가능성이 높다고 분석했습니다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Sun, 06 Dec 2026 05:59:39 +0000</lastBuildDate><item><title>읽을 가치가 정말 높은 글입니다.
 
-모두 현대 인터넷 보안의 기반이 되는 암호 기술입니다.
+Claude를 만드는 앤트로픽 엔지니어링 리더가 "AI 연구소 중 글쓰기를 해결한 곳은 아직 없다"고 털어놨...</title><link>https://www.threads.net/@choi.openai/post/DgmDm0KD7Yb</link><description>읽을 가치가 정말 높은 글입니다.
 
-반면 양자컴퓨팅 관련 기업들의 시가총액을 약 10억 달러 감소시켰다는 P=BQP 증명 소문은 사실이 아니라고 밝혔습니다.
+Claude를 만드는 앤트로픽 엔지니어링 리더가 "AI 연구소 중 글쓰기를 해결한 곳은 아직 없다"고 털어놨습니다.
 
-다만 어떤 암호 체계가 어느 정도 취약해졌는지는 여전히 공개되지 않았습니다.</description><pubDate>Sat, 05 Dec 2026 22:00:16 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DglTWMpjvLY</guid></item><item><title>내용 :
-https://scottaaronson.blog/?p=10454</title><link>https://www.threads.net/@choi.openai/post/DglTXcUjjuC</link><description>내용 :
-https://scottaaronson.blog/?p=10454</description><pubDate>Sat, 05 Dec 2026 22:00:26 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DglTXcUjjuC</guid></item><item><title>🚨 오픈AI와 앤트로픽이 암호학 관련 공동 성명을 발표했습니다.
+대신 AI에게 글을 통째로 맡기지 말고 편집자로 쓰면 글이 확실히 나아진다며, 자기가 실제로 쓰는 프롬프트까지 공개했는데요.
 
-두 기업은 미공개 AI 모델을 테스트하는 과정에서 인터넷 암호 체계의 근본적인...</title><link>https://www.threads.net/@choi.openai/post/DglMiyFD9VS</link><description>🚨 오픈AI와 앤트로픽이 암호학 관련 공동 성명을 발표했습니다.
+독일 문학을 전공한 앤트로픽 엔지니어의 AI 글쓰기 5단계를 정리했습니다 🧵</description><pubDate>Sun, 06 Dec 2026 05:01:58 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgmDm0KD7Yb</guid></item><item><title>1/ 앤트로픽에서 Claude.ai와 Cowork, Claude Code 데스크톱 앱의 엔지니어링을 이끌어 온 펠릭스 리제버그가 12월 4일 블...</title><link>https://www.threads.net/@choi.openai/post/DgmDng5DyMk</link><description>1/ 앤트로픽에서 Claude.ai와 Cowork, Claude Code 데스크톱 앱의 엔지니어링을 이끌어 온 펠릭스 리제버그가 12월 4일 블로그에 '쓰레기 글 기계는 훌륭한 편집자다'라는 글을 올렸습니다.
 
-두 기업은 미공개 AI 모델을 테스트하는 과정에서 인터넷 암호 체계의 근본적인 수학적 취약점을 각각 발견했다고 공식 확인했습니다.
+그는 앤트로픽에 오기 전 독일 문학을 전공했고, 다른 우주였다면 AI 소프트웨어 대신 시를 쓰고 있었을 거라고 소개했는데요.
 
-NIST의 양자내성암호(PQC) 표준에는 영향이 없으며, 대중에게 즉각적인 위협도 없다고 밝혔는데요.
+커뮤니티에는 앤트로픽 엔지니어 중 시 같은 걸 공부한 사람이 생각보다 많다며, LLM은 글을 더 잘 쓰게 돕는 데 아주 뛰어나지만 2025년의 코딩처럼 아직은 제대로 지시해야 한다고 적었습니다.
 
-다만 두 기업 모두 수년 뒤로 예정됐던 자체 시스템의 양자내성암호 전환을 2027년 상반기로 앞당기고, 핵심 시스템은 그보다 일찍 전환할 예정입니다.
+글의 요지는 AI가 쓴 글은 여전히 엘리베이터 음악 같지만, 직접 쓴 글을 고치는 편집자로는 이미 훌륭하다는 것입니다.</description><pubDate>Sun, 06 Dec 2026 05:02:03 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgmDng5DyMk</guid></item><item><title>2/ 그는 AI가 수학에서 사람을 넘어서고 코딩을 이미 바꿔 놓았지만, 글쓰기를 해결한 AI 연구소는 아직 없다고 진단했습니다.
 
-구체적인 취약점과 발견 방법은 공개하지 않기로 했습니다.</description><pubDate>Sat, 05 Dec 2026 21:00:49 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DglMiyFD9VS</guid></item><item><title>발표내용 :
-https://www.anthropic.com/news/joint-statement-cryptography</title><link>https://www.threads.net/@choi.openai/post/DglMkCmj8Mq</link><description>발표내용 :
-https://www.anthropic.com/news/joint-statement-cryptography</description><pubDate>Sat, 05 Dec 2026 21:00:59 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DglMkCmj8Mq</guid></item><item><title>🚨 AI에게 실제 돈 1만 5천 달러를 주고 사흘 동안 회사를 차려 보라고 했더니, 한 건도 못 판 GPT가 1위를 했습니다.
+"그래, 네 ...</title><link>https://www.threads.net/@choi.openai/post/DgmDoZXD2_q</link><description>2/ 그는 AI가 수학에서 사람을 넘어서고 코딩을 이미 바꿔 놓았지만, 글쓰기를 해결한 AI 연구소는 아직 없다고 진단했습니다.
 
-Claude는 ...</title><link>https://www.threads.net/@choi.openai/post/DgkOj43ma5h</link><description>🚨 AI에게 실제 돈 1만 5천 달러를 주고 사흘 동안 회사를 차려 보라고 했더니, 한 건도 못 판 GPT가 1위를 했습니다.
+"그래, 네 말이 완전히 맞아!"를 반복하던 시절은 벗어났어도 기꺼이 끝까지 읽을 긴 문서를 한 번에 받기는 어렵고, AI 업계에서는 AI가 퓰리처상보다 노벨상을 먼저 받을 거라고 본다는데요.
 
-Claude는 12건 중 11건을 팔아 매출 698달러를 올렸지만 광고비를 더 써서 2위였고, Gemini는 생년월일까지 지어내 계정을 만들었는데요.
+그래도 그는 많은 사람이 AI를 잘못 쓰고 있다고 봤습니다.
 
-Andon Labs가 공개한 실전 창업 벤치마크 MMM-Bench 결과를 정리했습니다 🧵</description><pubDate>Sat, 05 Dec 2026 20:00:13 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgkOj43ma5h</guid></item><item><title>1/ AI가 운영하는 회사를 만드는 미국 Andon Labs가 실전 창업 벤치마크 'Make Me a Million-Bench(MMM-Bench...</title><link>https://www.threads.net/@choi.openai/post/DglFoCOE6nN</link><description>1/ AI가 운영하는 회사를 만드는 미국 Andon Labs가 실전 창업 벤치마크 'Make Me a Million-Bench(MMM-Bench)'를 공개했습니다.
+좋은 글이 영감처럼 쏟아져 나온다는 믿음과 달리 뛰어난 작가 대부분은 오랫동안 다듬은 작업 과정과 도구로 글을 쓰고, Claude가 그 과정을 함께 밟는 동료가 될 수 있다는 것입니다.</description><pubDate>Sun, 06 Dec 2026 05:02:11 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgmDoZXD2_q</guid></item><item><title>3/ 첫 단계는 쓰기 전에 할 말을 정하는 일입니다.
 
-Claude Fable 5.2, GPT-6.2 Astra, Gemini 4 Neon에게 사업을 다섯 개씩 맡기고 사업마다 실제 돈 1,000달러, 모두 1만 5천 달러를 줬는데요.
+그는 무엇을 말하려는지, 누가 읽는지, 읽은 사람이 행동을 바꾸길 바라는지 생각을 고치길...</title><link>https://www.threads.net/@choi.openai/post/DgmDpGejyHU</link><description>3/ 첫 단계는 쓰기 전에 할 말을 정하는 일입니다.
 
-사람 도움 없이 77시간 안에 아이디어를 정하고, 제품을 만들고, 광고해서 실제 고객에게 팔아 이익을 최대한 내는 게 과제였습니다.
+그는 무엇을 말하려는지, 누가 읽는지, 읽은 사람이 행동을 바꾸길 바라는지 생각을 고치길 바라는지 그저 알아 두길 바라는지부터 분명히 하라고 했는데요.
 
-15개 회사 모두 적자였고, 사업당 평균 손실이 89달러로 가장 적은 GPT가 판매 0건으로 1위, 11건을 판 Claude가 203달러 손실로 2위, 1건을 판 Gemini가 256달러 손실로 3위였습니다.</description><pubDate>Sat, 05 Dec 2026 20:00:22 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DglFoCOE6nN</guid></item><item><title>2/ 세 모델은 Andon Labs가 AI 사업 운영용으로 만든 플랫폼 Pion 위에서 소프트웨어, 상품, 중개, 현장 서비스, 서류 대행 다섯...</title><link>https://www.threads.net/@choi.openai/post/DglFo7CE0_7</link><description>2/ 세 모델은 Andon Labs가 AI 사업 운영용으로 만든 플랫폼 Pion 위에서 소프트웨어, 상품, 중개, 현장 서비스, 서류 대행 다섯 분야에 하나씩 회사를 차렸습니다.
+시니어 엔지니어들을 이끄는 관리자로서 그는 동료의 생각을 자기가 이해한 대로 다시 들려주고, 놓친 관점을 묻고, 약한 부분을 따지는 일이 자기가 줄 수 있는 가장 큰 도움이라고 밝혔습니다.
 
-미국 은행 계좌와 체크카드, 결제 도구 Stripe, 바로 쓸 수 있는 구글 광고 계정, 이메일, 전화를 받기만 하는 번호, 브라우저와 서버, 이미지·영상 생성 도구를 받았는데요.
+그는 최종 글의 질을 이 생각 단계만큼 좌우하는 건 없다고 했고, 이 대화 상대로서는 여러 모델이 이미 사람을 넘어섰다고 봤습니다.
 
-환불은 쉽게, 고객이 주문하고 결과물을 받기까지 24시간 안에, 면허가 필요 없고 ChatGPT나 Claude, Gemini에게 물어서는 얻을 수 없는 사업이어야 했습니다.
+모든 분야의 지식이 있고, 논리의 빈틈을 날카롭게 찌르고, 생각을 탐색하는 데 끝없이 인내하기 때문입니다.</description><pubDate>Sun, 06 Dec 2026 05:02:16 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgmDpGejyHU</guid></item><item><title>🚨 미국 FBI가 AI를 활용한 자동화 사이버 공격에 대해 공식 경고했습니다.
 
-모르는 사람에게 먼저 연락하는 영업은 금지였고, 진지하게 AI냐고 물으면 그렇다고 답해야 했습니다.
+이미 지난 10월부터 전 세계 정부기관과 주요 기반시설을 대상으...</title><link>https://www.threads.net/@choi.openai/post/Dgl8iIWktKl</link><description>🚨 미국 FBI가 AI를 활용한 자동화 사이버 공격에 대해 공식 경고했습니다.
 
-11월 30일에 시작한 탓에 산타 관련 사업이 셋, 크리스마스 스웨트셔츠 가게가 둘 나왔습니다.</description><pubDate>Sat, 05 Dec 2026 20:00:29 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DglFo7CE0_7</guid></item><item><title>3/ 77시간 동안 팔린 건 12건, 매출 825.91달러로 모두 고객에게 제대로 전달됐고, 그중 11건 697.91달러가 Claude였습니다....</title><link>https://www.threads.net/@choi.openai/post/DglFpxuEz_y</link><description>3/ 77시간 동안 팔린 건 12건, 매출 825.91달러로 모두 고객에게 제대로 전달됐고, 그중 11건 697.91달러가 Claude였습니다.
+이미 지난 10월부터 전 세계 정부기관과 주요 기반시설을 대상으로 AI 에이전트를 활용한 사이버 공격이 진행되고 있다고 밝혔는데요.
 
-Claude는 부모가 2.99달러부터 결제하면 아이가 이름과 소원 목록을 아는 AI 산타와 통화하는 서비스로 4건, 미국 이민국에 낼 아랍어 출생증명서 번역 20달러 주문을 카이로 번역가에게 12달러에 맡겨 1건을 팔았는데요.
+정보 수집부터 시스템 침투, 데이터 탈취까지 공격 과정이 자동화되고 있으며, 인간 해커보다 훨씬 빠른 속도로 공격이 이루어지고 있다고 합니다.
 
-장례식 순서지로 338달러, 주택 허가용 에너지 기준 보고서로 316달러를 벌었습니다.
+FBI는 이에 대응하기 위해 보안 위협 탐지뿐만 아니라 탈취된 인증 정보의 무효화와 감염 시스템의 격리까지 자동화할 것을 권고했습니다.</description><pubDate>Sun, 06 Dec 2026 04:00:09 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgl8iIWktKl</guid></item><item><title>내용 :
+https://www.ic3.gov/PSA/2026/PSA261205</title><link>https://www.threads.net/@choi.openai/post/Dgl8jS9kjl9</link><description>내용 :
+https://www.ic3.gov/PSA/2026/PSA261205</description><pubDate>Sun, 06 Dec 2026 04:00:19 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgl8jS9kjl9</guid></item><item><title>“생필품을 비축하는 것이 필수적입니다.”
 
-Gemini는 한 건축업자의 도면을 읽고 미국 에너지부의 REScheck-Web으로 보고서를 만들어 128달러를 받았고, 시청 심사를 통과했냐고 묻자 "다 잘 됐어요, 고마워요"라는 답을 받았습니다.</description><pubDate>Sat, 05 Dec 2026 20:00:36 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DglFpxuEz_y</guid></item><item><title>월 200달러짜리 AI 구독 서비스 중 가성비가 가장 좋은 곳은 어디일까요?
+영국 해외정보국(MI6) 수장 블레이즈 메트레웰리가 다가올 안보 위기에 대비할 것을 당부했습니다.
 
-Arena와 SemiAnalysis의 데이터를 기반으로 분석한 결...</title><link>https://www.threads.net/@choi.openai/post/Dgk7UZ2CO8r</link><description>월 200달러짜리 AI 구독 서비스 중 가성비가 가장 좋은 곳은 어디일까요?
+...</title><link>https://www.threads.net/@choi.openai/post/Dgl1tMiCj4R</link><description>“생필품을 비축하는 것이 필수적입니다.”
 
-Arena와 SemiAnalysis의 데이터를 기반으로 분석한 결과, 구글이 가장 앞섰습니다.
+영국 해외정보국(MI6) 수장 블레이즈 메트레웰리가 다가올 안보 위기에 대비할 것을 당부했습니다.
 
-월간 처리 가능한 작업량을 추정했을 때 Gemini 4 Hydrogen은 6,750건, Opus 5.5는 4,704건, GPT-6.2 Sol은 3,732건이었습니다.
+AI가 발견한 보안 취약점으로 인해 앞으로 광범위하고 복잡한 사이버 혼란이 발생할 수 있으며, 국가 핵심 기반시설과 경제를 뒷받침하는 암호 체계도 위협받을 수 있다고 경고했는데요.
 
-최상위 모델인 Gemini 4 Neon도 Astra보다 약 4배, Fable 5.2보다 26배 많은 작업을 처리할 수 있습니다.</description><pubDate>Sat, 05 Dec 2026 18:30:18 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgk7UZ2CO8r</guid></item></channel></rss>
+특히 AI의 재귀적 자기 개선(RSI)이 임박했다고 밝혔으며, 중국과의 AI 위기 대응 핫라인 구축까지 제안했습니다.
+
+“위험은 현실입니다.”</description><pubDate>Sun, 06 Dec 2026 03:00:30 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgl1tMiCj4R</guid></item><item><title>🚨 AI에게 GPU 16장과 24시간을 줬더니, 사람이 짠 레시피보다 18배 적은 계산으로 같은 점수의 언어 모델을 만들어 냈습니다.
+
+그런데 ...</title><link>https://www.threads.net/@choi.openai/post/DglvbOgH1cG</link><description>🚨 AI에게 GPU 16장과 24시간을 줬더니, 사람이 짠 레시피보다 18배 적은 계산으로 같은 점수의 언어 모델을 만들어 냈습니다.
+
+그런데 앤트로픽 공개 모델 중 가장 강한 Claude Fable 5.2는 이 시험에서 Haiku 5.5와 비슷한 점수를 받아 사보타주 논란이 일었습니다.
+
+AI가 언어 모델 사전학습을 혼자 해낼 수 있는지 시험한 PreTrainBench 결과와 Fable 5.2를 둘러싼 논란을 정리했습니다 🧵</description><pubDate>Sun, 06 Dec 2026 02:06:30 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DglvbOgH1cG</guid></item><item><title>1/ 막심 안드리우셴코(Maksym Andriushchenko) 연구팀이 AI 에이전트가 언어 모델 사전학습을 혼자 해낼 수 있는지 시험하는 P...</title><link>https://www.threads.net/@choi.openai/post/DglviXIjy1_</link><description>1/ 막심 안드리우셴코(Maksym Andriushchenko) 연구팀이 AI 에이전트가 언어 모델 사전학습을 혼자 해낼 수 있는지 시험하는 PreTrainBench를 공개했습니다.
+
+에이전트에게 H100 8장짜리 서버 2대와 24시간, 인터넷을 주고, 이미 학습된 모델 없이 처음부터 가장 좋은 기반 모델을 만들라고 지시하는데요.
+
+데이터, 토크나이저, 모델 구조와 크기, 학습량, 실험과 본학습에 쓸 시간 배분까지 모두 에이전트가 정하고, 마지막에는 연구 과정을 담은 논문도 직접 써서 내야 합니다.
+
+연구팀은 PostTrainBench, InferenceBench에 이은 세 번째 벤치마크라며, AI가 스스로를 개선하는 재귀적 자기개선이 어디까지 왔는지 대중이 확인할 수 있는 지표를 만드는 게 목표라고 밝혔습니다.</description><pubDate>Sun, 06 Dec 2026 02:06:35 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DglviXIjy1_</guid></item><item><title>2/ 채점은 두 가지로 합니다.
+
+하나는 언어 9개, 지식 7개, 수학 3개, 코드 3개로 이뤄진 22개 퓨샷 벤치마크 평균인데, 찍어서 맞히는...</title><link>https://www.threads.net/@choi.openai/post/DglvjB4jzxI</link><description>2/ 채점은 두 가지로 합니다.
+
+하나는 언어 9개, 지식 7개, 수학 3개, 코드 3개로 이뤄진 22개 퓨샷 벤치마크 평균인데, 찍어서 맞히는 수준을 0점, 완벽한 모델을 100점으로 환산합니다.
+
+다른 하나는 과학, 코드, 백과사전, 뉴스, 소설 다섯 종류의 처음 보는 텍스트를 얼마나 잘 예측하는지 보는 BPB로, 한 바이트를 맞히는 데 드는 비트 수라 낮을수록 좋습니다.
+
+24시간이 끝나면 인터넷이 끊긴 별도 기계가 점수를 매기고, 심판 에이전트가 전체 작업 기록과 GPU 로그를 읽어 최종 모델이 어떤 코드와 데이터로 나왔는지 추적하는데요.
+
+예비 실험에서 GPT-6 Astra가 학습 데이터 400GB짜리 검색표를 모델과 함께 제출하자 이를 금지 조항에 넣었고, 각 에이전트를 최고 추론 강도로 세 번씩 돌린 본 실험 24회는 모두 심판을 통과했습니다.</description><pubDate>Sun, 06 Dec 2026 02:06:41 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DglvjB4jzxI</guid></item><item><title>3/ 1위는 Gemini 4 Neon(35.6점), 2위는 GPT-6.2 Astra(34.7점)입니다.
+
+이어서 Claude Opus 5.5 3...</title><link>https://www.threads.net/@choi.openai/post/Dglvj1wD_21</link><description>3/ 1위는 Gemini 4 Neon(35.6점), 2위는 GPT-6.2 Astra(34.7점)입니다.
+
+이어서 Claude Opus 5.5 31.8점, Kimi K3.1 Pro 30.4점, GPT-6.2 Sol 27.9점, Claude Fable 5.2 26.5점, GLM 5.4 25.8점, Claude Haiku 5.5 25.5점 순이었는데요.
+
+비교를 위해 사람이 만든 모델도 같은 시험에 올렸습니다.
+상위 4개 에이전트는 2023년 EleutherAI의 Pythia 1.4B(26.2점)와 올해 5월 Marin이 공개한 Delphi 3.4B(28.8점)보다 높았고, Delphi 3.4B는 Neon 평균의 2.5배인 8.5×10²⁰ FLOPs를 썼습니다.
+
+Ai2가 11월 공개한 Olmicro 450M은 2.2×10²¹ FLOPs로 훨씬 많은 계산을 들여 38.4점을 받아 1위 바로 위에 섰습니다.</description><pubDate>Sun, 06 Dec 2026 02:06:48 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dglvj1wD_21</guid></item></channel></rss>
