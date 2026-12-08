@@ -1,71 +1,77 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Tue, 08 Dec 2026 09:59:00 +0000</lastBuildDate><item><title>🚨 일주일 넘게 떠돌던 'AI 암호 해독' 소문의 실제 표적은 타원곡선 암호였습니다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Tue, 08 Dec 2026 20:02:13 +0000</lastBuildDate><item><title>구글의 업데이트 하나에 몇 개의 스타트업이 사라지는 건지 모르겠네요..
 
-뉴욕타임스는 앤트로픽이 10월, 오픈AI가 11월에 양자...</title><link>https://www.threads.net/@choi.openai/post/DgrooJ4o-ii</link><description>🚨 일주일 넘게 떠돌던 'AI 암호 해독' 소문의 실제 표적은 타원곡선 암호였습니다.
+Gemini Notebook에 만화 생성 기능이 추가됐습니다.
 
-뉴욕타임스는 앤트로픽이 10월, 오픈AI가 11월에 양자컴퓨터 없이도 통하는 약점을 각각 찾았다고 보도했는데요.
+Nan...</title><link>https://www.threads.net/@choi.openai/post/DgswpSuAT8z</link><description>구글의 업데이트 하나에 몇 개의 스타트업이 사라지는 건지 모르겠네요..
 
-타원곡선이 무엇인지부터 지금의 위협과 그동안 돈 소문의 정체까지 정리했습니다 🧵</description><pubDate>Tue, 08 Dec 2026 09:01:39 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgrooJ4o-ii</guid></item><item><title>1/ 뉴욕타임스가 앤트로픽과 오픈AI가 각각 찾은 암호 약점이 타원곡선 암호(ECC)에 있다고 보도했습니다.
+Gemini Notebook에 만화 생성 기능이 추가됐습니다.
 
-사정을 아는 사람들을 인용해 앤트...</title><link>https://www.threads.net/@choi.openai/post/DgropEto4ps</link><description>1/ 뉴욕타임스가 앤트로픽과 오픈AI가 각각 찾은 암호 약점이 타원곡선 암호(ECC)에 있다고 보도했습니다.
+Nano Banana 3를 활용해 노트와 아이디어를 여러 컷의 만화로 제작할 수 있는데요.
 
-사정을 아는 사람들을 인용해 앤트로픽이 10월에 먼저 찾았고, 오픈AI가 11월에 거의 같은 결과를 재현했다고 전했는데요.
+그림체, 언어, 형식, 분량을 설정하고 생성된 만화를 수정하는 것도 가능합니다.
 
-이 약점은 실제 공격으로 이어질 수 있고 양자컴퓨터 없이도 통하며, 널리 쓰이는 표준 가운데 상대적으로 약한 버전이 영향을 받는다고 했습니다.
+논문이나 어려운 학습 자료를 만화로 만들어 공부하기에도 좋겠네요.
 
-정부가 걱정하는 건 중국 같은 국가가 막대한 컴퓨팅 자원을 들여 같은 약점을 찾아내고, 타원곡선으로 보호된 데이터와 통신을 뚫는 상황입니다.
+오늘부터 Pro 및 Ultra 사용자에게 순차적으로 제공되며, 추후 무료 사용자에게도 제공될 예정입니다.</description><pubDate>Tue, 08 Dec 2026 19:30:57 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgswpSuAT8z</guid></item><item><title>지식이 저렴해질수록 본질에 가까워진다.
 
-두 회사는 논평 요청에 12월 5일 낸 공동성명으로 답을 대신했습니다.</description><pubDate>Tue, 08 Dec 2026 09:01:47 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgropEto4ps</guid></item><item><title>2/ 타원곡선은 y² = x³ + ax + b 꼴의 식을 만족하는 점들을 이은 곡선입니다.
+누구나 코드를 작성할 수 있게 되면 무엇을 만들 것인지가 중요해지고, 누구나 글을 잘 쓸 수 있게 되면...</title><link>https://www.threads.net/@choi.openai/post/DgstG3qE1wJ</link><description>지식이 저렴해질수록 본질에 가까워진다.
 
-비트코인이 쓰는 secp256k1은 a에 0, b에...</title><link>https://www.threads.net/@choi.openai/post/DgroqHOI-xf</link><description>2/ 타원곡선은 y² = x³ + ax + b 꼴의 식을 만족하는 점들을 이은 곡선입니다.
+누구나 코드를 작성할 수 있게 되면 무엇을 만들 것인지가 중요해지고, 누구나 글을 잘 쓸 수 있게 되면 어떤 생각을 가지고 있는지가 중요해진다.
 
-비트코인이 쓰는 secp256k1은 a에 0, b에 7을 넣은 y² = x³ + 7인데요.
+그리고 무엇을 만들고 왜 만들 것인지에 대한 질문을 계속 거슬러 올라가다 보면 결국 인간은 무엇을 위해 살아가는가에 도달한다.
 
-이 곡선 위의 두 점을 직선으로 이으면 곡선과 꼭 한 점에서 더 만나고, 그 점을 x축 반대편으로 뒤집으면 새 점이 나옵니다.
+서로 사랑하고, 타인을 존중하고, 주변 사람들에게 좋은 영향을 주고, 행복하게 살아가라는 너무나도 당연한 이야기들.
 
-클라우드플레어는 이 규칙을 당구에 빗대, 출발점에서 이 샷을 비밀 횟수 k번 반복한 도착점이 공개키이고 k가 개인키라고 설명했습니다.
+어쩌면 인류가 수천 년 동안 반복해 온 가장 기초적인 가르침들이 기술이 발전할수록 오히려 더 중요해지는 것이 아닐까 싶다.
 
-도착점은 누구에게 보여 줘도 되지만, 샷을 몇 번 쳤는지는 개인키를 가진 사람만 알 수 있습니다.
+속담과 고전에는 옛 선조들의 지혜가 담겨있다.</description><pubDate>Tue, 08 Dec 2026 19:00:03 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgstG3qE1wJ</guid></item><item><title>🚨 앤트로픽이 Claude의 암호학 연구 능력에 대한 제한을 강화했습니다.
 
-실제 암호에서는 좌표를 아주 큰 소수로 나눈 나머지로만 계산해서, 매끈한 곡선이 화면 가득 흩어진 점 무늬로 바뀝니다.</description><pubDate>Tue, 08 Dec 2026 09:01:55 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgroqHOI-xf</guid></item><item><title>3/ 공개키만 보고 k를 거꾸로 찾는 문제를 타원곡선 이산로그 문제라고 부릅니다.
+Opus 5.5, Fable 5.2, Mythos 5.2에 적용되며...</title><link>https://www.threads.net/@choi.openai/post/DgspyIyAht_</link><description>🚨 앤트로픽이 Claude의 암호학 연구 능력에 대한 제한을 강화했습니다.
 
-클라우드플레어는 30년 가까이 수학자들이 매달려도 하나씩 대...</title><link>https://www.threads.net/@choi.openai/post/DgrorHNI0-g</link><description>3/ 공개키만 보고 k를 거꾸로 찾는 문제를 타원곡선 이산로그 문제라고 부릅니다.
+Opus 5.5, Fable 5.2, Mythos 5.2에 적용되며, 널리 사용되는 암호 체계의 해독 방법 개발뿐만 아니라 암호의 안전성을 뒷받침하는 수학적 문제를 해결하는 것도 금지됩니다.
 
-클라우드플레어는 30년 가까이 수학자들이 매달려도 하나씩 대입해 보는 단순한 방법보다 크게 나은 알고리즘을 찾지 못했다고 적었는데요.
+양자내성암호(PQC) 역시 제한 대상에 포함됩니다.
 
-같은 228비트 키를 깨는 데 RSA는 찻숟가락 물을 끓일 에너지면 되지만, 타원곡선은 지구의 물을 전부 끓일 에너지가 든다는 비교까지 나왔습니다.
+앤트로픽은 정상적인 정수론 및 계산복잡도 이론 연구까지 차단될 가능성이 있다고 밝혔는데요.
 
-256비트 키로 3,072비트 RSA와 비슷한 보안을 내고 서명 속도도 20배 넘게 빨라서, NSA는 2005년 RSA에서 타원곡선으로 옮기라고 권했습니다.
+다만 기존 암호화 코드의 취약점 발견이나 수정 등 방어 목적의 작업은 계속 허용됩니다.</description><pubDate>Tue, 08 Dec 2026 18:31:00 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgspyIyAht_</guid></item><item><title>발표내용 :
+https://claude.com/ko/changelog/cyber-safeguards-cryptanalysis</title><link>https://www.threads.net/@choi.openai/post/Dgsp0-0ghhR</link><description>발표내용 :
+https://claude.com/ko/changelog/cyber-safeguards-cryptanalysis</description><pubDate>Tue, 08 Dec 2026 18:31:23 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgsp0-0ghhR</guid></item><item><title>🚨 속보) 구글, 나노바나나 3 출시.</title><link>https://www.threads.net/@choi.openai/post/Dgsh1ZDjQ4G</link><description>🚨 속보) 구글, 나노바나나 3 출시.</description><pubDate>Tue, 08 Dec 2026 17:26:06 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgsh1ZDjQ4G</guid></item><item><title>1/ 구글 딥마인드가 12월 8일 이미지 생성·편집 모델 나노 바나나 3을 공개했습니다.
 
-지금 HTTPS 접속의 키 교환, 메신저, 서버 접속용 SSH, 비트코인과 이더리움 서명까지 이 곡선 위에서 돌아갑니다.</description><pubDate>Tue, 08 Dec 2026 09:02:04 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgrorHNI0-g</guid></item><item><title>이제 여러 팀원이 하나의 코딩 에이전트와 동시에 협업할 수 있습니다.
+구글은 지금까지 낸 이미지 모델 가운데 가장 뛰어나고...</title><link>https://www.threads.net/@choi.openai/post/DgsiQRxjcPd</link><description>1/ 구글 딥마인드가 12월 8일 이미지 생성·편집 모델 나노 바나나 3을 공개했습니다.
 
-Grok Build에 멀티플레이 기능이 기본 적용됐는데요.
+구글은 지금까지 낸 이미지 모델 가운데 가장 뛰어나고 가장 정밀한 모델이라고 소개했는데요.
 
-Slack,...</title><link>https://www.threads.net/@choi.openai/post/DgreNwwjRlq</link><description>이제 여러 팀원이 하나의 코딩 에이전트와 동시에 협업할 수 있습니다.
+한 번에 완성본을 뽑는 방식에서, 이미지를 만든 뒤 원하는 부분을 한 단계씩 고쳐 가는 편집 도구로 방향을 옮겼습니다.
 
-Grok Build에 멀티플레이 기능이 기본 적용됐는데요.
+한 요소를 계속 고쳐도 나머지 장면은 그대로 유지되도록 만들었다는 설명입니다.
 
-Slack, Microsoft Teams, Linear, Jira, GitHub에서 Build를 호출하면 팀원들이 작업 중인 에이전트에게 추가 지시를 내릴 수 있습니다.
+구글 클라우드는 같은 날 기업용 Gemini API에 정식 출시하면서, 기능과 품질은 올리고 가격은 나노 바나나 2.1과 같게 유지했다고 밝혔습니다.
 
-실시간으로 작업 진행 상황을 공유하고, 권한 승인이 필요하면 담당자에게 직접 요청합니다.
+Gemini 앱과 구글 검색, Flow, AI Studio에도 순차적으로 배포되고 있습니다.</description><pubDate>Tue, 08 Dec 2026 17:26:12 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgsiQRxjcPd</guid></item><item><title>2/ 가장 먼저 내세운 기능은 이미지 속 물체를 골라내는 기능입니다.
 
-개인 파일과 인증 정보는 공유되지 않으며, 커밋 기여도와 사용 비용도 각 사용자에게 귀속됩니다.</description><pubDate>Tue, 08 Dec 2026 07:30:40 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgreNwwjRlq</guid></item><item><title>일론 머스크(Elon Musk)는 현대 서구 사회가 표방하는 민주주의가 실질적으로는 거대 관료제에 의해 작동하는 '관료주의'에 가깝다고 진단했습...</title><link>https://www.threads.net/@choi.openai/post/DgrT8crD-t5</link><description>일론 머스크(Elon Musk)는 현대 서구 사회가 표방하는 민주주의가 실질적으로는 거대 관료제에 의해 작동하는 '관료주의'에 가깝다고 진단했습니다.
+손가락으로 누르거나 낙서하듯 칠하거나 프롬프트로 지정하면 그 물체만 따로...</title><link>https://www.threads.net/@choi.openai/post/DgsiQiWlPce</link><description>2/ 가장 먼저 내세운 기능은 이미지 속 물체를 골라내는 기능입니다.
 
-그는 미국과 유럽 등 현대 국가들이 진정한 의미의 민주주의와는 거리가 멀다고 지적했습니다.
-선거를 통해 상·하원 의원이나 정무직 인사가 교체되더라도 이는 얇은 겉치레일 뿐, 실제로 국가 시스템을 움직이는 거대한 연방 관료 조직은 거의 변하지 않고 유지되기 때문입니다.
+손가락으로 누르거나 낙서하듯 칠하거나 프롬프트로 지정하면 그 물체만 따로 분리되고, 지정한 영역 안만 고칠 수 있는데요.
 
-머스크는 “오늘날 대부분의 선진국 소위 민주주의는 어느 정도 환상에 불과하며, 실제로는 민주주의가 아닌 관료제”라고 짚었습니다.
+공식 영상에서는 카메라 사진의 배경을 지워 투명 PNG로 만들고, 마스크로 표시한 머그잔만 말차 잔으로 바꾸고, 시계 접사 사진을 8K로 키웁니다.
 
-나아가 선출된 권력 뒤에서 영구적인 정부처럼 작동하는 비대한 관료 시스템의 관성과 비효율을 꼬집으며, 기존 국가 운영 체제의 구조적 한계를 비판했습니다.</description><pubDate>Tue, 08 Dec 2026 06:00:56 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgrT8crD-t5</guid></item><item><title>풀영상 :
-https://www.youtube.com/watch?v=JtqP8AufO64</title><link>https://www.threads.net/@choi.openai/post/DgrT9n3D3rs</link><description>풀영상 :
-https://www.youtube.com/watch?v=JtqP8AufO64</description><pubDate>Tue, 08 Dec 2026 06:01:05 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgrT9n3D3rs</guid></item><item><title>이제 Codex가 코드 작성뿐만 아니라 변경 사항을 설명하는 데모 영상까지 제작해 줍니다.
+머그잔을 바꾸는 동안 책상의 나뭇결과 공책, 펜 위치는 그대로입니다.
 
-오픈AI가 Codex에 새로운 Capture 플러그...</title><link>https://www.threads.net/@choi.openai/post/DgrJjrBkXnb</link><description>이제 Codex가 코드 작성뿐만 아니라 변경 사항을 설명하는 데모 영상까지 제작해 줍니다.
+10월 2.1도 마스크 편집을 앞세웠는데, 3에서는 배경을 투명하게 뺀 RGBA 이미지를 바로 내보내고 경계를 딱 잘라 구분하는 하드 마스크까지 지원합니다.
 
-오픈AI가 Codex에 새로운 Capture 플러그인을 추가했는데요.
+누끼를 따로 따던 작업이 모델 안으로 들어온 셈입니다.</description><pubDate>Tue, 08 Dec 2026 17:26:20 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgsiQiWlPce</guid></item><item><title>3/ 두 번째는 레이어 분리입니다.
 
-개발 중인 앱이나 프로젝트의 실제 작동 화면을 녹화하고 편집해 공유할 수 있는 영상으로 만들어 줍니다.
+평평한 이미지 한 장을 배경과 개별 요소, 글자로 나눠 각각 옮기거나 지우거나 투명 배경 PNG로 내보낼 ...</title><link>https://www.threads.net/@choi.openai/post/DgsiQ9FjlsE</link><description>3/ 두 번째는 레이어 분리입니다.
 
-PR(Pull Request)을 제출할 때 변경된 기능을 영상으로 함께 전달할 수 있어 코드 리뷰나 팀원 간 협업에도 유용하겠네요.</description><pubDate>Tue, 08 Dec 2026 04:30:10 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgrJjrBkXnb</guid></item><item><title>플러그인 :
-https://chatgpt.com/plugins/plugin_connector_1p_278dbe8efe8881918f033811c...</title><link>https://www.threads.net/@choi.openai/post/DgrJk1FkZOB</link><description>플러그인 :
-https://chatgpt.com/plugins/plugin_connector_1p_278dbe8efe8881918f033811c3d6c37f?open_in_app</description><pubDate>Tue, 08 Dec 2026 04:30:19 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgrJk1FkZOB</guid></item></channel></rss>
+평평한 이미지 한 장을 배경과 개별 요소, 글자로 나눠 각각 옮기거나 지우거나 투명 배경 PNG로 내보낼 수 있는데요.
+
+구글 딥마인드에서 Gemini API를 맡고 있는 필립 슈미드는 한 이미지를 3개에서 6개 레이어로 나눈다고 설명했습니다.
+
+구글은 물체에 가려진 뒷부분까지 모델이 채워 넣는다고 밝혔습니다.
+영상 속 수채화도 선인장과 아치, 하늘이 각각 다른 레이어로 펼쳐집니다.
+
+포토샵에서 사람이 하나씩 오려 내고 빈 곳을 메우던 일을 모델이 한 번에 처리하는데요.
+
+이 레이어 분리는 뒤에서 볼 편집 평가에서 오픈AI 모델과 격차가 가장 큰 항목이기도 합니다.</description><pubDate>Tue, 08 Dec 2026 17:26:28 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgsiQ9FjlsE</guid></item></channel></rss>
