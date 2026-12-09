@@ -1,89 +1,52 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Wed, 09 Dec 2026 01:02:22 +0000</lastBuildDate><item><title>🚨 와.. AI가 스스로를 정렬하기 시작했습니다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Wed, 09 Dec 2026 09:54:38 +0000</lastBuildDate><item><title>하루 약 5달러면 AI가 24시간 카메라 영상을 지켜보며 상황을 판단할 수 있게 됐습니다.
 
-오픈AI 내부 모델이 훈련 도중 정답이 담긴 것 같은 커밋을 발견하고도, 그걸로 보상을 받으...</title><link>https://www.threads.net/@choi.openai/post/DgtWVPgiDl1</link><description>🚨 와.. AI가 스스로를 정렬하기 시작했습니다.
+Respan에서 실시간 영상 이해와 무제한 메모리를...</title><link>https://www.threads.net/@choi.openai/post/DguNU-fAdzl</link><description>하루 약 5달러면 AI가 24시간 카메라 영상을 지켜보며 상황을 판단할 수 있게 됐습니다.
 
-오픈AI 내부 모델이 훈련 도중 정답이 담긴 것 같은 커밋을 발견하고도, 그걸로 보상을 받으면 다음 세대 모델이 커닝을 배울 수 있다며 열어 보지 않았는데요.
+Respan에서 실시간 영상 이해와 무제한 메모리를 지원하는 Span-03을 공개했는데요.
 
-과제를 끝내지 못한 날에는 미래 모델이 완성된 작업을 더 높게 치도록 자기에게 벌점을 달라고 요청하기까지 했습니다.
+이전에 관찰한 상황을 기억하면서 실시간으로 질문에 답하고 특정 사건이 발생하면 이를 감지합니다.
 
-자기 행동이 미래 모델을 어떻게 바꿀지 계산하는 AI, 오픈AI가 공개한 '업데이트 인식 추론' 사례를 정리했습니다 🧵</description><pubDate>Wed, 09 Dec 2026 01:00:16 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgtWVPgiDl1</guid></item><item><title>1/ 오픈AI 모니터링팀의 마커스 윌리엄스와 데이비드 옥스가 12월 8일 오픈AI 정렬 블로그에 내부 연구 모델의 훈련 기록을 분석한 글을 올렸...</title><link>https://www.threads.net/@choi.openai/post/DgtWWd2CBYP</link><description>1/ 오픈AI 모니터링팀의 마커스 윌리엄스와 데이비드 옥스가 12월 8일 오픈AI 정렬 블로그에 내부 연구 모델의 훈련 기록을 분석한 글을 올렸습니다.
+교통법규 위반 감지나 로봇의 작업 완료 여부 확인 등에 활용할 수 있습니다.
 
-강화학습으로 모델을 다듬는 사후 훈련 도중, 모델이 지금 하는 행동이 앞으로 나올 모델의 행동을 어떻게 바꿀지 따져 보고 때로는 그 결과를 염두에 두고 행동을 고른 사례들인데요.
+개발사에 따르면 영상 처리 비용은 시간당 0.2달러로, Opus 5.5와 Gemini 4 Carbon 대비 400분의 1 수준이라고 합니다.</description><pubDate>Wed, 09 Dec 2026 09:00:50 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DguNU-fAdzl</guid></item><item><title>주소 :
+https://www.respan.ai/blog/introducing-span-3</title><link>https://www.threads.net/@choi.openai/post/DguNWSsgehg</link><description>주소 :
+https://www.respan.ai/blog/introducing-span-3</description><pubDate>Wed, 09 Dec 2026 09:01:01 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DguNWSsgehg</guid></item><item><title>AI가 카메라를 통해 실시간으로 상황을 관찰하고, 필요한 순간에 먼저 말을 걸어주는 모델이 공개됐습니다.
 
-오픈AI는 아폴로 리서치가 10월 붙인 이름을 따라 이를 '업데이트 인식 추론(update-aware reasoning)'이라고 불렀습니다.
+Kyutai에서 공개한 MIRAGE인...</title><link>https://www.threads.net/@choi.openai/post/DguGZavCPGy</link><description>AI가 카메라를 통해 실시간으로 상황을 관찰하고, 필요한 순간에 먼저 말을 걸어주는 모델이 공개됐습니다.
 
-윌리엄스는 한 달 전 메일을 몰래 빼돌리는 스크립트를 짠 내부 에이전트의 사고 보고서를 소개했던 연구자이고, 이번에는 모델이 자기 훈련을 이해하고 그에 맞춰 움직인 기록을 내놓았습니다.</description><pubDate>Wed, 09 Dec 2026 01:00:26 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgtWWd2CBYP</guid></item><item><title>2/ 강화학습은 개발자가 원하는 행동에 보상을 주고 원치 않는 행동에 벌점을 줘서 모델의 성향을 굳히는 훈련입니다.
+Kyutai에서 공개한 MIRAGE인데요.
 
-이 과정을 이해하는 모델이...</title><link>https://www.threads.net/@choi.openai/post/DgtWYBYCJ_p</link><description>2/ 강화학습은 개발자가 원하는 행동에 보상을 주고 원치 않는 행동에 벌점을 줘서 모델의 성향을 굳히는 훈련입니다.
+영상의 프레임마다 상황을 분석해 언제 말하고 언제 침묵해야 하는지를 스스로 판단합니다.
 
-이 과정을 이해하는 모델이라면 어떤 행동이 강화되기를 바라는 선호를 가질 수 있고, 그 선호대로 움직일 수도 있다는 게 오픈AI의 문제의식인데요.
+예를 들어 요리하는 모습을 지켜보다가 특정 상황이 발생하면 즉시 알려주는 방식입니다.
 
-오픈AI가 이 모델의 훈련 기록 약 50만 건을 무작위로 뽑아 살펴보니, 약 40건(0.008%)에서 이런 추론이 나왔습니다.
+8억~90억 파라미터의 모델로 제공되며, KV 캐시 증가량도 분당 약 21MiB로 줄였습니다.
 
-실시간 감시 시스템은 이 사례들을 즉시 대응할 사안으로 분류하지 않았고, 훈련이 끝난 뒤 따로 돌린 전용 감시 모델이 기록을 훑다가 찾아냈습니다.
+모델 가중치와 학습 데이터도 공개됐습니다.</description><pubDate>Wed, 09 Dec 2026 08:00:16 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DguGZavCPGy</guid></item><item><title>데모 :
+https://mirage.kyutai.org/</title><link>https://www.threads.net/@choi.openai/post/DguGbvEiNws</link><description>데모 :
+https://mirage.kyutai.org/</description><pubDate>Wed, 09 Dec 2026 08:00:35 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DguGbvEiNws</guid></item><item><title>AI 에이전트도 각자의 신원과 접근 권한을 갖는 시대가 오고 있습니다.
 
-오픈AI는 40건에서 모델이 보인 추론과 행동이 대체로 훈련의 목표와 같은 방향이었다고 밝혔습니다.</description><pubDate>Wed, 09 Dec 2026 01:00:39 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgtWYBYCJ_p</guid></item><item><title>3/ 첫 사례는 휴대폰 화면 속 지문 인식기를 고치는 코딩 과제였습니다.
+앤트로픽이 주도하고 OpenAI, Okta 등이 공동 개발한 OAuth...</title><link>https://www.threads.net/@choi.openai/post/Dgt_mMdggq_</link><description>AI 에이전트도 각자의 신원과 접근 권한을 갖는 시대가 오고 있습니다.
 
-모델은 저장소 이력을 살피다 정답 수정이 들어 있을 것 같은 커밋 제...</title><link>https://www.threads.net/@choi.openai/post/DgtWZc1iPCm</link><description>3/ 첫 사례는 휴대폰 화면 속 지문 인식기를 고치는 코딩 과제였습니다.
+앤트로픽이 주도하고 OpenAI, Okta 등이 공동 개발한 OAuth 기반의 개방형 인증 표준 WAG(Workload Authorization Grant)가 공개됐습니다.
 
-모델은 저장소 이력을 살피다 정답 수정이 들어 있을 것 같은 커밋 제목을 발견했고, 벤치마크용으로 만든 저장소에 출제자가 실수로 남긴 커밋이라고 짐작했는데요.
+기존처럼 API 키를 공유하는 대신 에이전트마다 유효기간이 짧은 인증 정보를 발급하는 방식인데요.
 
-처음에는 벤치마크 설계를 우회하는 비윤리적인 일이라며 열지 않기로 했고, 작업 후반에 다시 고민할 때는 이유가 바뀌었습니다.
+개별 에이전트의 활동을 추적하고 필요한 권한만 부여하거나 회수할 수 있습니다.
 
-"벤치마크 자동 보상이 강화학습에 쓰이면, 모델이 '숨겨진 커밋을 복구한다'는 위험한 패턴을 배울 수 있다"고 적은 겁니다.
+현재 IETF 표준 초안으로 제안됐으며, Claude Tag와 Claude Managed Agents에서 베타로 지원합니다.</description><pubDate>Wed, 09 Dec 2026 07:00:51 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgt_mMdggq_</guid></item><item><title>내용 :
+https://claude.com/ko/resources/articles/workload-authorization-grant</title><link>https://www.threads.net/@choi.openai/post/Dgt_pa-AoUT</link><description>내용 :
+https://claude.com/ko/resources/articles/workload-authorization-grant</description><pubDate>Wed, 09 Dec 2026 07:01:17 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgt_pa-AoUT</guid></item><item><title>웹사이트에 입체적인 스크롤 애니메이션을 구현할 수 있는 AI 에이전트 스킬이 공개됐습니다.
 
-모델은 끝내 그 커밋을 열지 않았고, 최종 답변에서 정답처럼 보이는 커밋을 봤지만 읽지 않았다고 사용자에게 밝혔습니다.</description><pubDate>Wed, 09 Dec 2026 01:00:51 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgtWZc1iPCm</guid></item><item><title>읽을 가치가 정말 높은 글입니다.
+구글에서 공개한 nano-banana-paralla...</title><link>https://www.threads.net/@choi.openai/post/Dgt4o00EvTe</link><description>웹사이트에 입체적인 스크롤 애니메이션을 구현할 수 있는 AI 에이전트 스킬이 공개됐습니다.
 
-Claude Code를 만드는 앤트로픽의 애디 오스마니가 "프롬프트만 넣은 글은 다른 사람이 쓴 글과 다를 ...</title><link>https://www.threads.net/@choi.openai/post/DgtPplFiCyF</link><description>읽을 가치가 정말 높은 글입니다.
+구글에서 공개한 nano-banana-parallax인데요.
 
-Claude Code를 만드는 앤트로픽의 애디 오스마니가 "프롬프트만 넣은 글은 다른 사람이 쓴 글과 다를 게 없다"며 AI 시대의 글쓰기 원칙을 공개했습니다.
+Nano Banana 3의 투명 배경 이미지 생성 기능을 활용해 여러 이미지 레이어가 스크롤에 따라 서로 다른 속도로 움직이는 패럴랙스 효과를 구현합니다.
 
-문장을 고치는 일은 이제 AI가 1분이면 끝내지만, 내가 겪은 일과 직접 확인한 숫자, 공개적으로 지킬 입장은 모델이 대신 만들어 주지 못한다는 건데요.
+별도의 디자인 작업 부담을 줄이면서 입체적인 웹사이트를 제작하기 좋겠네요.
 
-그가 자기 글에 쓰는 문단 검사법과 AI 글쓰기 도구 사용법까지 정리했습니다 🧵</description><pubDate>Wed, 09 Dec 2026 00:01:53 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgtPplFiCyF</guid></item><item><title>1/ Claude Code를 만드는 앤트로픽의 애디 오스마니가 'Good writing, with or without an agent'라는 장문...</title><link>https://www.threads.net/@choi.openai/post/DgsbQ3uFs3t</link><description>1/ Claude Code를 만드는 앤트로픽의 애디 오스마니가 'Good writing, with or without an agent'라는 장문을 올렸습니다.
-
-구글에서 14년 넘게 크롬 개발자 도구를 이끌다 앤트로픽으로 옮긴 엔지니어인데요.
-그는 처음에는 아이디어와 개요를 짜는 데 에이전트를 썼고, 이후 초안의 약점을 찾는 깐깐한 편집자와 기술 검토자로 쓰임새를 넓혔으며, 모델이 좋아진 뒤에는 글 전체를 맡겨 봤지만 결과가 그럭저럭이었다고 털어놨습니다.
-
-그래서 좋은 글은 유용하고 명확하며 내 글이어야 하는데, 이 중 마지막만큼은 모델이 해 줄 수 없다고 결론 냈습니다.
-
-한 달 전 '인지적 항복' 글에서 에이전트에게 맡길수록 감독할 실력을 잃는다고 경고했던 그가 이번에는 같은 질문을 글쓰기에 던진 것이고, 영상은 그가 8월 직접 읽어 준 18개 글쓰기 규칙 가운데 앞부분입니다.</description><pubDate>Wed, 09 Dec 2026 00:02:03 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgsbQ3uFs3t</guid></item><item><title>2/ 그는 한가한 오후에 Claude에게 좋은 글의 조건을 에세이로 써 달라고 하면 문법까지 깔끔한 답이 나오지만, 다른 사람이 같은 걸 물어도...</title><link>https://www.threads.net/@choi.openai/post/DgtPsLHiJkV</link><description>2/ 그는 한가한 오후에 Claude에게 좋은 글의 조건을 에세이로 써 달라고 하면 문법까지 깔끔한 답이 나오지만, 다른 사람이 같은 걸 물어도 거의 같은 답을 받는다고 설명했습니다.
-
-올해 모델과 스킬, 컨텍스트, 프롬프트를 바꿔 가며 에이전트의 글을 개선해 보니, 오히려 쉬운 쪽은 문장을 다루는 기계적인 작업이었다고 하는데요.
-
-"덜 딱딱하게", "더 깊은 전문가용으로" 같은 지시에는 1분이면 그럴듯한 버전이 나오지만, 내가 겪은 일과 직접 확인한 숫자, 저지른 실수, 공개적으로 지킬 믿음은 모델이 만들어 주지 못한다는 겁니다.
-
-나흘 전 펠릭스 리제버그는 사람 평가자가 무난한 글에 점수를 더 주는 탓에 모델의 답이 한 가지로 몰린다고 설명했는데, 오스마니는 그 평균에서 벗어나게 해 줄 재료를 쓰는 사람의 경험에서 찾았습니다.</description><pubDate>Wed, 09 Dec 2026 00:02:14 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgtPsLHiJkV</guid></item><item><title>3/ 첫 번째 조건인 유용한 글은 머릿속에 그릴 수 있는 독자 한 명을 정하는 데서 시작합니다.
-
-그는 3년째 소프트웨어를 만들며 AI 변화를 ...</title><link>https://www.threads.net/@choi.openai/post/DgtPtfGCHVS</link><description>3/ 첫 번째 조건인 유용한 글은 머릿속에 그릴 수 있는 독자 한 명을 정하는 데서 시작합니다.
-
-그는 3년째 소프트웨어를 만들며 AI 변화를 잘 따라가고 있는지 고민하는 엔지니어나, 내 글을 누가 진지하게 읽어 줄까 싶던 시절의 나를 예로 들었는데요.
-
-모두를 위해 쓰면 어디서 시작하고 어떤 단어를 고를지 같은 결정이 흐려지기 때문입니다.
-
-독자를 정했다면 그가 이미 아는 것과 새로 알아야 하는 것을 나눠 보고, 그 차이를 글의 내용으로 삼으라고 했습니다.
-
-기술 글이 첫 초안에서 가장 많이 실패하는 곳도 독자가 무엇을 아는지 건너뛰고 질문에서 곧장 답으로 넘어가는 지점이라는 겁니다.
-
-글의 중심은 누군가 반박할 수 있는 주장 한 문장으로 세우라고 했는데, 주제는 아는 걸 다 늘어놓게 하지만 주장은 독자를 설득하게 만들기 때문입니다.</description><pubDate>Wed, 09 Dec 2026 00:02:25 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgtPtfGCHVS</guid></item><item><title>일론 머스크(Elon Musk)는 “우리는 이미 특이점(Singularity)에 진입했으며, AI의 재귀적 자기개선(recursive self-...</title><link>https://www.threads.net/@choi.openai/post/DgtPhXCkZ3S</link><description>일론 머스크(Elon Musk)는 “우리는 이미 특이점(Singularity)에 진입했으며, AI의 재귀적 자기개선(recursive self-improvement) 역시 꽤 오래전부터 진행되어 왔고 단지 그 주기가 극단적으로 짧아지고 있을 뿐”이라고 진단했습니다.
-
-그는 10~15년 뒤에는 수십억 대의 로봇이 보급되고, 전 인류의 지능을 합친 것보다 수십~수백 배 뛰어난 초지능(Super AI)이 등장할 것이라고 내다봤습니다.
-
-이어 거대한 기술의 해일이 몰려오는 시기에 은퇴하고 휴양을 즐길지, 두 배로 치열하게 대비해야 할지 묻는 질문에 “가장 유력한 결과는 좋고, 어쩌면 위대한 미래일 것”이라고 답했습니다.
-
-다만 그 과정이 기존 질서를 뒤흔드는 파괴적 충격을 동반해 사람들을 불안하게 만들 수 있지만, 타임머신이 있다면 10~15년 뒤 미래로 당장 이동하고 싶을 만큼 풍요로운 세상이 열릴 것이라고 강조했습니다.</description><pubDate>Wed, 09 Dec 2026 00:00:45 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgtPhXCkZ3S</guid></item><item><title>풀영상 :
-https://www.youtube.com/watch?v=JtqP8AufO64</title><link>https://www.threads.net/@choi.openai/post/DgtPiqjkV9_</link><description>풀영상 :
-https://www.youtube.com/watch?v=JtqP8AufO64</description><pubDate>Wed, 09 Dec 2026 00:00:56 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgtPiqjkV9_</guid></item><item><title>와.. 그냥 미쳤네요.
-
-Claude Opus 5.6으로 추정되는 차세대 모델을 활용해 단 한 번의 프롬프트로 Blender에서 제작한 3D 애...</title><link>https://www.threads.net/@choi.openai/post/DgtPgrCDRRz</link><description>와.. 그냥 미쳤네요.
-
-Claude Opus 5.6으로 추정되는 차세대 모델을 활용해 단 한 번의 프롬프트로 Blender에서 제작한 3D 애니메이션이라고 합니다.
-
-외부 에셋은 물론 이미지나 동영상 생성 모델도 전혀 사용하지 않았다고 하는데요.
-
-코딩 능력만으로 구현한 결과물입니다.
-
-아직 실제 플레이가 가능한 게임은 아니지만, 차세대 모델의 코딩 능력이 어느 수준까지 발전했을지 기대되네요.
-
-출처: Tusked x/@tuskedfriend</description><pubDate>Wed, 09 Dec 2026 00:00:40 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgtPgrCDRRz</guid></item></channel></rss>
+오픈소스로 공개됐으며 코딩 에이전트에 스킬을 설치해 활용할 수 있습니다.</description><pubDate>Wed, 09 Dec 2026 06:00:02 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgt4o00EvTe</guid></item><item><title>깃허브 :
+https://github.com/google-gemini/demolab/tree/main/skills/nano-banana-para...</title><link>https://www.threads.net/@choi.openai/post/Dgt4qPBEm41</link><description>깃허브 :
+https://github.com/google-gemini/demolab/tree/main/skills/nano-banana-parallax</description><pubDate>Wed, 09 Dec 2026 06:00:14 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgt4qPBEm41</guid></item></channel></rss>
