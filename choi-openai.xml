@@ -1,88 +1,61 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Thu, 10 Dec 2026 05:20:44 +0000</lastBuildDate><item><title>구글이 Google Workspace에 본격적으로 AI 에이전트를 도입하기 시작했습니다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Thu, 10 Dec 2026 13:12:31 +0000</lastBuildDate><item><title>Canva가 새로운 AI 디자인 에이전트 Cora를 공개했습니다.
 
-Gemini Agent가 Gmail, Docs, Ch...</title><link>https://www.threads.net/@choi.openai/post/DgwWmczDpAZ</link><description>구글이 Google Workspace에 본격적으로 AI 에이전트를 도입하기 시작했습니다.
+한 번의 대화로 웹사이트, 고객 이메일, 프레젠테이션, 홍보물부터 한 달 분...</title><link>https://www.threads.net/@choi.openai/post/DgxGuJ8E0lk</link><description>Canva가 새로운 AI 디자인 에이전트 Cora를 공개했습니다.
 
-Gemini Agent가 Gmail, Docs, Chat, Calendar를 오가며 여러 단계의 업무를 수행하고 팀원들과 협업할 수 있는데요.
+한 번의 대화로 웹사이트, 고객 이메일, 프레젠테이션, 홍보물부터 한 달 분량의 SNS 콘텐츠까지 제작할 수 있는데요.
 
-특정 업무나 프로젝트에 특화된 에이전트를 만들고 팀원들과 공유할 수 있는 Minis도 공개했습니다.
+기존 디자인과 브랜드 가이드라인, 문체까지 반영하며 생성된 결과물은 모두 편집 및 공동 작업이 가능합니다.
 
-Gemini 4 Neon뿐만 아니라 Claude Opus 5.5도 활용할 수 있으며, OpenAI 모델도 추후 지원할 예정이라고 합니다.
+Slack, Salesforce, Notion 등 외부 서비스와도 연동됩니다.
 
-기업의 업무 환경을 선점하기 위한 AI 에이전트 경쟁이 더욱 치열해지겠네요.</description><pubDate>Thu, 10 Dec 2026 05:00:20 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgwWmczDpAZ</guid></item><item><title>상세내용 :
-https://workspace.google.com/blog/product-announcements/introducing-the-g...</title><link>https://www.threads.net/@choi.openai/post/DgwWn8EDshK</link><description>상세내용 :
-https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace</description><pubDate>Thu, 10 Dec 2026 05:00:33 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgwWn8EDshK</guid></item><item><title>와.. 이제 키오스크에서도 실제 사람을 마주하듯 AI와 대화할 수 있게 됐네요.
+Canva가 디자인 도구를 넘어 기업의 콘텐츠 제작 업무 전반을 담당하는 AI 플랫폼으로 발전하고 있네요.</description><pubDate>Thu, 10 Dec 2026 12:00:49 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgxGuJ8E0lk</guid></item><item><title>이제 AI가 관측 데이터만으로 물리 현상을 재현하는 시뮬레이터까지 만들어냅니다.
 
-Tavus가 첫 번째 하드웨어 제품인 PAL Portal을 공...</title><link>https://www.threads.net/@choi.openai/post/DgwPyKtjVMq</link><description>와.. 이제 키오스크에서도 실제 사람을 마주하듯 AI와 대화할 수 있게 됐네요.
+Sakana AI가 AutoSim을 오픈소스로 공개했는데요.
+...</title><link>https://www.threads.net/@choi.openai/post/Dgw_xaXDAyR</link><description>이제 AI가 관측 데이터만으로 물리 현상을 재현하는 시뮬레이터까지 만들어냅니다.
 
-Tavus가 첫 번째 하드웨어 제품인 PAL Portal을 공개했습니다.
+Sakana AI가 AutoSim을 오픈소스로 공개했는데요.
 
-AI가 눈앞에 서 있는 것처럼 구현했으며, 고성능 AI 모델과 센서를 활용해 시끄럽고 복잡한 환경에서도 자연스럽게 대화할 수 있다고 합니다.
+코딩 에이전트가 데이터를 분석해 수학적 방정식과 실행 가능한 시뮬레이션 코드를 생성합니다. 연구자가 직접 수식과 가정을 검토하고 수정할 수도 있습니다.
 
-앞으로 음식점에서 키오스크 화면을 여러 번 터치할 필요 없이 AI와 대화하며 주문하게 될지도 모르겠네요.
+연기 확산, 기름방울의 움직임 등을 포함한 20개 데이터셋 중 9개에서 장기 예측 성능 1위를 기록했습니다.
 
-호텔, 공항, 백화점 등에서도 활용도가 높을 것 같습니다.</description><pubDate>Thu, 10 Dec 2026 04:00:46 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgwPyKtjVMq</guid></item><item><title>내용 :
-https://www.tavus.io/kiosk</title><link>https://www.threads.net/@choi.openai/post/DgwPzd1DcgP</link><description>내용 :
-https://www.tavus.io/kiosk</description><pubDate>Thu, 10 Dec 2026 04:00:57 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgwPzd1DcgP</guid></item><item><title>🚨 와.. 메타가 사람의 뇌 활동 11만 3천 시간을 학습한 AI를 가중치까지 공개했습니다.
+AI가 과학적 가설을 세우고 검증하는 과정까지 자동화하고 있네요.</description><pubDate>Thu, 10 Dec 2026 11:00:06 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgw_xaXDAyR</guid></item><item><title>블로그 :
+https://pub.sakana.ai/autosim/</title><link>https://www.threads.net/@choi.openai/post/Dgw_yuujOtn</link><description>블로그 :
+https://pub.sakana.ai/autosim/</description><pubDate>Thu, 10 Dec 2026 11:00:17 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgw_yuujOtn</guid></item><item><title>제주도는 완전히 저평가되어 있다.
 
-뇌파, 뇌자도, 머릿속 전극, fMRI, 근적외선...</title><link>https://www.threads.net/@choi.openai/post/DgwMYT2iB0R</link><description>🚨 와.. 메타가 사람의 뇌 활동 11만 3천 시간을 학습한 AI를 가중치까지 공개했습니다.
+이번 제주 AI 컨퍼런스에 연사로 참여하면서 다양한 AI 활용 사례를 접하고 많은 분들과 이야기를 나누었는데...</title><link>https://www.threads.net/@choi.openai/post/Dgw47TVEUOc</link><description>제주도는 완전히 저평가되어 있다.
 
-뇌파, 뇌자도, 머릿속 전극, fMRI, 근적외선까지 서로 다른 측정 장비 다섯 가지를 모델 하나로 읽고, 비교한 60개 모델을 모든 장비에서 제쳤는데요.
+이번 제주 AI 컨퍼런스에 연사로 참여하면서 다양한 AI 활용 사례를 접하고 많은 분들과 이야기를 나누었는데요.
 
-타이핑 중인 문장과 보고 있는 이미지까지 읽어 낸 메타의 Universal Brain Model을 정리했습니다 🧵</description><pubDate>Thu, 10 Dec 2026 03:31:02 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgwMYT2iB0R</guid></item><item><title>1/ 메타 FAIR의 뇌·AI 연구팀을 이끄는 장-레미 킹이 12월 9일 Universal Brain Model을 공개했습니다.
+제주에는 이미 관광, 생태계, 문화, 상업, 자연까지 이미 많은 것이 갖춰져 있습니다.
+제주도민의 에고과 예술적 감각, 다양한 지역에서 모여든 사람들, 그리고 외국인 관광객까지 하나의 완성된 생태계를 보는 것 같았습니다.
 
-사람의 뇌 활...</title><link>https://www.threads.net/@choi.openai/post/DgwHXvTGO-Y</link><description>1/ 메타 FAIR의 뇌·AI 연구팀을 이끄는 장-레미 킹이 12월 9일 Universal Brain Model을 공개했습니다.
+AI를 통해 가장 큰 변화와 성장이 일어날 수 있는 영역은 결국 우리가 살아가는 삶 자체라고 생각하는데, 그런 의미에서 제주도는 AI와 인간의 삶이 어떻게 공존하고 발전할 수 있는지를 보여줄 수 있는 정말 매력적인 곳입니다.
 
-사람의 뇌 활동을 기록하는 장비 다섯 가지, 그러니까 뇌파(EEG), 뇌자도(MEG), 머릿속 전극(iEEG), fMRI, 근적외선 분광법(fNIRS)의 기록을 모델 하나가 모두 읽는 뇌 파운데이션 모델인데요.
+한국의 샌프란시스코, 어쩌면 그 이상의 무언가가 제주도에서 만들어질 수도 있겠다는 생각이 들었습니다.
 
-공개 연구 526건에서 3만 5천 명이 넘는 사람의 기록 11만 3천 시간을 모아 학습했고, 13년 동안 이어진 뇌 활동에 해당하는 분량입니다.
+AI 시대에 한국에서 새로운 르네상스가 시작된다면, 그 시작은 제주도일 것 같습니다.
 
-메타는 병원과 대학 등 협력 기관 11곳과 함께 코드와 모델 가중치, 평가용 벤치마크까지 공개했습니다.</description><pubDate>Thu, 10 Dec 2026 03:31:11 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgwHXvTGO-Y</guid></item><item><title>2/ 뇌과학이 그동안 모델 하나로 묶이지 못한 건 장비마다 보는 신호가 달라서입니다.
+제주도의 자연을 온전히 느끼면서, 정말 말 그대로 '바이브'하는 코딩을 해볼 수 있지 않을까요?</description><pubDate>Thu, 10 Dec 2026 10:00:17 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgw47TVEUOc</guid></item><item><title>이외에도 포스트 AGI 시대에는 엔터테인먼트, 부동산, 여가, 유흥, 휴식처럼 인간이 직접 경험하고 사람을 만나고 즐길 수 있는 것들의 가치가 ...</title><link>https://www.threads.net/@choi.openai/post/Dgw48RZEVaL</link><description>이외에도 포스트 AGI 시대에는 엔터테인먼트, 부동산, 여가, 유흥, 휴식처럼 인간이 직접 경험하고 사람을 만나고 즐길 수 있는 것들의 가치가 더욱 커질 것이라고 생각합니다.
 
-EEG는 두피에 붙인 전극으로 1초에 200번 전기 활동...</title><link>https://www.threads.net/@choi.openai/post/DgwMa2riCji</link><description>2/ 뇌과학이 그동안 모델 하나로 묶이지 못한 건 장비마다 보는 신호가 달라서입니다.
+제주에는 이 모든 것이 이미 존재합니다.
+지리적으로도 한반도 본토와 떨어져 있어 전쟁과 같은 지정학적 위험에서도 상대적으로 유리한 측면이 있을 수 있고요.
 
-EEG는 두피에 붙인 전극으로 1초에 200번 전기 활동을 기록하고, MEG는 뇌에서 나오는 미세한 자기장을 같은 속도로 기록하는데요.
+지능과 생산성이 풍부해지는 시대에는 결국 어디에서, 누구와, 어떤 경험을 하며 살아갈 것인가가 더욱 중요해질 것 같습니다.
 
-iEEG는 주로 뇌전증 치료를 위해 머릿속에 전극을 넣은 환자에게서 1초에 500번, fMRI는 혈류 변화를 1초에 한 번, fNIRS는 빛으로 혈중 헤모글로빈 변화를 1초에 5번 측정합니다.
+그런 관점에서 제주도는 포스트 AGI 시대에 가장 큰 잠재력을 가진 지역 중 하나가 아닐까 싶습니다.
 
-속도와 해상도가 이렇게 달라서 연구실마다 장비별로 데이터셋과 모델, 평가 방식을 따로 만들어 왔고, MEG와 fNIRS처럼 데이터가 적은 장비는 모델 성능도 뒤처졌습니다.</description><pubDate>Thu, 10 Dec 2026 03:31:23 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgwMa2riCji</guid></item><item><title>3/ 학습 데이터는 장비마다 양이 크게 다릅니다.
+이 글은 미래에 떡상할 겁니다.</description><pubDate>Thu, 10 Dec 2026 10:00:25 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgw48RZEVaL</guid></item><item><title>이제 AI 에이전트의 위험한 행동을 감시하고 통제하는 역할도 AI가 수행합니다.
 
-머릿속 전극 기록이 연구 207건에서 모은 6만 1,100시간으로 가장 많고, 뇌파가 연구 ...</title><link>https://www.threads.net/@choi.openai/post/DgwMcECCPmp</link><description>3/ 학습 데이터는 장비마다 양이 크게 다릅니다.
+앤트로픽이 Claude Managed Agents에 위험 감지...</title><link>https://www.threads.net/@choi.openai/post/DgwyGc0gErN</link><description>이제 AI 에이전트의 위험한 행동을 감시하고 통제하는 역할도 AI가 수행합니다.
 
-머릿속 전극 기록이 연구 207건에서 모은 6만 1,100시간으로 가장 많고, 뇌파가 연구 108건, 2만 2천 명에게서 얻은 4만 2,300시간으로 뒤를 이었는데요.
+앤트로픽이 Claude Managed Agents에 위험 감지 기능을 추가했는데요.
 
-fMRI는 6,500시간, MEG는 1,600시간, fNIRS는 1,500시간이라 가장 많은 장비와 가장 적은 장비의 차이가 40배에 이릅니다.
+Claude가 매일 에이전트의 작업 기록을 검토해 인증 정보 오용이나 기업 외부로의 데이터 유출 등 위험한 행동을 감지하고, 근거와 해결 방안을 제시합니다.
 
-그대로 섞으면 모델이 머릿속 전극과 뇌파만 배우게 되니, 메타는 장비별 비중을 기록 시간의 네제곱근에 맞춰 fNIRS 9%, MEG 15%, fMRI 17%처럼 데이터가 적은 장비도 학습에 충분히 들어가게 조정했습니다.</description><pubDate>Thu, 10 Dec 2026 03:31:32 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgwMcECCPmp</guid></item><item><title>🚨 오픈AI가 아직 공개하지 않은 내부 모델이 또 등장했습니다.
+위험도가 높으면 관리자에게 이메일을 보내고 에이전트의 작동을 자동으로 중단할 수도 있습니다.
 
-마쓰다 CX-5의 공기저항을 9.3% 줄인 AI 에이전트 16개가 모두 이 모...</title><link>https://www.threads.net/@choi.openai/post/DgwH2wYiRr9</link><description>🚨 오픈AI가 아직 공개하지 않은 내부 모델이 또 등장했습니다.
-
-마쓰다 CX-5의 공기저항을 9.3% 줄인 AI 에이전트 16개가 모두 이 모델로 움직였고, 처음 보는 엔지니어링 과제에서는 GPT-6.2 Astra보다 80%가량 높은 점수를 받았는데요.
-
-오픈AI와 마쓰다가 공개한 자동차 설계 실험과 차세대 모델의 단서를 정리했습니다 🧵</description><pubDate>Thu, 10 Dec 2026 03:03:25 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgwH2wYiRr9</guid></item><item><title>1/ 오픈AI가 12월 9일 마쓰다와 함께한 자동차 설계 연구 결과를 공개했습니다.
-
-오픈AI의 포워드 디플로이드 엔지니어(FDE)들이 마쓰다의...</title><link>https://www.threads.net/@choi.openai/post/DgwJO2xD8Be</link><description>1/ 오픈AI가 12월 9일 마쓰다와 함께한 자동차 설계 연구 결과를 공개했습니다.
-
-오픈AI의 포워드 디플로이드 엔지니어(FDE)들이 마쓰다의 공기역학·충돌 안전 팀과 함께 일하며, 마쓰다 엔지니어들이 이미 쓰는 설계·시뮬레이션 프로그램 안에서 Codex의 Astra가 부품을 직접 고치게 했는데요.
-
-3D 설계는 Siemens NX, 시뮬레이션에 넣을 모델을 잘게 나누는 작업은 HyperMesh, 공기 흐름 계산은 OpenFOAM처럼 엔지니어가 손으로 오가던 프로그램을 Astra가 차례로 조작했습니다.
-
-그렇게 나온 결과가 충돌 때 에너지를 두 배 가까이 흡수하는 부품과, 시뮬레이션에서 공기저항을 9.3% 줄인 CX-5 설계였습니다.</description><pubDate>Thu, 10 Dec 2026 03:03:31 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgwJO2xD8Be</guid></item><item><title>2/ 첫 과제는 범퍼 뒤에 붙어 충돌하면 찌그러지면서 충격 에너지를 흡수하는 부품인 크래시 캔이었습니다.
-
-오픈AI는 단순한 직사각형 블록에서 ...</title><link>https://www.threads.net/@choi.openai/post/DgwJPW9D2rF</link><description>2/ 첫 과제는 범퍼 뒤에 붙어 충돌하면 찌그러지면서 충격 에너지를 흡수하는 부품인 크래시 캔이었습니다.
-
-오픈AI는 단순한 직사각형 블록에서 시작해, 차체로 전달되는 최대 충격력은 정해진 한도 아래로 유지하면서 에너지는 최대한 많이 흡수하는 모양을 찾으라고 Astra에 맡겼는데요.
-
-먼저 마쓰다의 설계·시뮬레이션 지침을 Codex 스킬로 만들어 넣었고, Astra는 모양을 바꾸고 충돌 시뮬레이션을 돌린 뒤 부품이 어떻게 접혔는지 분석해 다음 모양을 정했습니다.
-
-수십 번 반복한 끝에 처음 블록보다 가벼우면서 최대 충격력은 같고, 흡수하는 에너지는 두 배 가까운 설계가 나왔습니다.</description><pubDate>Thu, 10 Dec 2026 03:03:36 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgwJPW9D2rF</guid></item><item><title>3/ 다음 과제는 공기저항을 줄이는 일이었고, 그릴과 보닛을 잇는 패널인 '페이스 어퍼'에서 시작했습니다.
-
-공기가 차 앞부분을 타고 넘어갈 때...</title><link>https://www.threads.net/@choi.openai/post/DgwJQGJjwqb</link><description>3/ 다음 과제는 공기저항을 줄이는 일이었고, 그릴과 보닛을 잇는 패널인 '페이스 어퍼'에서 시작했습니다.
-
-공기가 차 앞부분을 타고 넘어갈 때 표면에서 떨어져 나가면 소용돌이가 생기고 에너지를 잃어 공기저항이 커지는데요.
-
-Astra는 약 24시간 동안 패널 모양을 수십 가지로 바꿔 앞부분 공기 흐름을 계산했고, 양산 패널보다 에너지 손실 지표가 12.8% 낮은 모양을 찾았습니다.
-
-마쓰다의 아키히로 나카타 수석 엔지니어는 공기 흐름이 좋은 모양을 찾을 때마다 디자이너들이 꼭 그렇게 생겨야 하냐고 묻는데, Astra가 공기역학에 중요한 부분과 디자인을 바꿔도 되는 부분을 가려 준다고 말했습니다.
-
-11월 초 두 회사가 협력을 처음 발표할 때 소개해 드린 12.8% 결과가 이번에 전체 과정과 함께 공개됐습니다.</description><pubDate>Thu, 10 Dec 2026 03:03:42 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgwJQGJjwqb</guid></item></channel></rss>
+현재 자체 호스팅 환경을 사용하는 일부 기업에 비공개 베타로 제공됩니다.</description><pubDate>Thu, 10 Dec 2026 09:00:38 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgwyGc0gErN</guid></item><item><title>내용 :
+https://platform.claude.com/docs/en/managed-agents/self-hosted/risk-detecti...</title><link>https://www.threads.net/@choi.openai/post/DgwyHmsAOPv</link><description>내용 :
+https://platform.claude.com/docs/en/managed-agents/self-hosted/risk-detection</description><pubDate>Thu, 10 Dec 2026 09:00:48 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgwyHmsAOPv</guid></item></channel></rss>
