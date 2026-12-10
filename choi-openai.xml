@@ -1,38 +1,88 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Wed, 09 Dec 2026 23:06:13 +0000</lastBuildDate><item><title>🚨 속보) 메타, Muse 한국 정식 출시</title><link>https://www.threads.net/@choi.openai/post/Dgvn3SbFo40</link><description>🚨 속보) 메타, Muse 한국 정식 출시</description><pubDate>Wed, 09 Dec 2026 22:12:33 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgvn3SbFo40</guid></item><item><title>개인 AI 에이전트인 Muse을(를) 확인해보세요. 가입 후 48시간 이내에 설정에서 내 코드를 사용하면 우리 모두 Muse 토큰 10억개를 받...</title><link>https://www.threads.net/@choi.openai/post/DgvoSLQE4D4</link><description>개인 AI 에이전트인 Muse을(를) 확인해보세요. 가입 후 48시간 이내에 설정에서 내 코드를 사용하면 우리 모두 Muse 토큰 10억개를 받을 수 있습니다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Thu, 10 Dec 2026 05:20:44 +0000</lastBuildDate><item><title>구글이 Google Workspace에 본격적으로 AI 에이전트를 도입하기 시작했습니다.
 
-코드: E4QSM9
-https://muse.ai/join</description><pubDate>Wed, 09 Dec 2026 22:15:37 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgvoSLQE4D4</guid></item><item><title>일론 머스크(Elon Musk)는 최근 AI와 로보틱스를 둘러싼 파멸론적 시각을 경계하며, 초지능 시대가 가져올 '놀라운 풍요'의 긍정적 미래를...</title><link>https://www.threads.net/@choi.openai/post/Dgvfrq0ANAr</link><description>일론 머스크(Elon Musk)는 최근 AI와 로보틱스를 둘러싼 파멸론적 시각을 경계하며, 초지능 시대가 가져올 '놀라운 풍요'의 긍정적 미래를 그리는 것이 중요하다고 강조했습니다.
+Gemini Agent가 Gmail, Docs, Ch...</title><link>https://www.threads.net/@choi.openai/post/DgwWmczDpAZ</link><description>구글이 Google Workspace에 본격적으로 AI 에이전트를 도입하기 시작했습니다.
 
-그는 리만 가설을 해결할 수준의 초지능(Superintelligence)과 로봇 기술이 결합하면 단순한 기본소득이 아닌 누구나 원하는 것을 누릴 수 있는 '보편적 고소득' 시대가 열릴 것으로 내다봤습니다.
+Gemini Agent가 Gmail, Docs, Chat, Calendar를 오가며 여러 단계의 업무를 수행하고 팀원들과 협업할 수 있는데요.
 
-물론 위험 요소는 경계해야 하지만, 우리가 치열하게 노력한다면 제임스 카메론의 《터미네이터》가 아닌 진 로든베리의 《스타트렉》 같은 미래를 만들 수 있다고 짚었습니다.
+특정 업무나 프로젝트에 특화된 에이전트를 만들고 팀원들과 공유할 수 있는 Minis도 공개했습니다.
 
-그는 “사람들이 아침에 눈을 떴을 때 미래를 기대하고 설렐 수 있도록 긍정적인 청사진을 제시해야 한다”며, 오직 상상력만이 한계가 되는 풍요와 모험의 시대를 함께 만들어가자고 역설했습니다.</description><pubDate>Wed, 09 Dec 2026 21:00:27 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgvfrq0ANAr</guid></item><item><title>풀영상 :
-https://www.youtube.com/watch?v=c-z_LN1ZN5E</title><link>https://www.threads.net/@choi.openai/post/DgvfsySgEie</link><description>풀영상 :
-https://www.youtube.com/watch?v=c-z_LN1ZN5E</description><pubDate>Wed, 09 Dec 2026 21:00:37 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgvfsySgEie</guid></item><item><title>일론 머스크(Elon Musk)는 초지능과 로봇으로 노동 시장이 급변하는 시대에 가장 훌륭한 대비책으로 ‘광범위한 일반 교양 교육’을 꼽았습니다...</title><link>https://www.threads.net/@choi.openai/post/DgvVWd_gXBF</link><description>일론 머스크(Elon Musk)는 초지능과 로봇으로 노동 시장이 급변하는 시대에 가장 훌륭한 대비책으로 ‘광범위한 일반 교양 교육’을 꼽았습니다.
+Gemini 4 Neon뿐만 아니라 Claude Opus 5.5도 활용할 수 있으며, OpenAI 모델도 추후 지원할 예정이라고 합니다.
 
-특정 전공에만 매몰되지 않고 학교나 대학에서 최대한 다양한 분야의 수업을 들으며 폭넓은 지식 스펙트럼을 쌓아야 한다는 것입니다.
+기업의 업무 환경을 선점하기 위한 AI 에이전트 경쟁이 더욱 치열해지겠네요.</description><pubDate>Thu, 10 Dec 2026 05:00:20 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgwWmczDpAZ</guid></item><item><title>상세내용 :
+https://workspace.google.com/blog/product-announcements/introducing-the-g...</title><link>https://www.threads.net/@choi.openai/post/DgwWn8EDshK</link><description>상세내용 :
+https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace</description><pubDate>Thu, 10 Dec 2026 05:00:33 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgwWn8EDshK</guid></item><item><title>와.. 이제 키오스크에서도 실제 사람을 마주하듯 AI와 대화할 수 있게 됐네요.
 
-머스크는 앞으로 초지능과 로봇이 할 수 있는 일의 한계는 결국 “인간이 그것에 무엇을 시키고, 어떤 질문을 던질 수 있는가”에 달려 있다고 강조했습니다.
+Tavus가 첫 번째 하드웨어 제품인 PAL Portal을 공...</title><link>https://www.threads.net/@choi.openai/post/DgwPyKtjVMq</link><description>와.. 이제 키오스크에서도 실제 사람을 마주하듯 AI와 대화할 수 있게 됐네요.
 
-좁은 전문 지식은 AI가 대체하기 쉽지만, 무엇을 물어봐야 할지 자체를 알기 위해서는 폭넓은 지식에서 나오는 다양한 아이디어가 필수적이라는 분석입니다.
+Tavus가 첫 번째 하드웨어 제품인 PAL Portal을 공개했습니다.
 
-AI 시대 경쟁력의 핵심이 ‘답을 찾는 능력’에서 ‘제대로 된 질문을 던지기 위한 융합적 사고’로 이동하고 있음을 보여줍니다.</description><pubDate>Wed, 09 Dec 2026 19:30:11 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgvVWd_gXBF</guid></item><item><title>풀영상 :
-https://www.youtube.com/watch?v=c-z_LN1ZN5E</title><link>https://www.threads.net/@choi.openai/post/DgvVXtIgfaO</link><description>풀영상 :
-https://www.youtube.com/watch?v=c-z_LN1ZN5E</description><pubDate>Wed, 09 Dec 2026 19:30:21 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgvVXtIgfaO</guid></item><item><title>체스 AI라고 하면 Stockfish 같은 강력한 엔진을 떠올리게 되는데요.
-그런데 단 2MB 크기의 AI가 별도의 탐색 과정 없이 체스를 두는...</title><link>https://www.threads.net/@choi.openai/post/DgvLGFpChjN</link><description>체스 AI라고 하면 Stockfish 같은 강력한 엔진을 떠올리게 되는데요.
-그런데 단 2MB 크기의 AI가 별도의 탐색 과정 없이 체스를 두는 모델이 공개됐습니다.
+AI가 눈앞에 서 있는 것처럼 구현했으며, 고성능 AI 모델과 센서를 활용해 시끄럽고 복잡한 환경에서도 자연스럽게 대화할 수 있다고 합니다.
 
-Deven Joshi가 공개한 Pawn은 약 94만 개의 파라미터로 구성된 체스 모델입니다. 
-일반적인 체스 엔진처럼 수를 여러 단계 탐색하지 않고, 현재 보드 상태만 보고 한 번의 추론으로 다음 수를 결정합니다.
+앞으로 음식점에서 키오스크 화면을 여러 번 터치할 필요 없이 AI와 대화하며 주문하게 될지도 모르겠네요.
 
-DeepMind의 체스 퍼즐 1만 개 벤치마크에서 74.6%를 해결했으며, 900만 파라미터를 사용한 DeepMind의 탐색 없는 모델은 85.5%를 기록했습니다.
+호텔, 공항, 백화점 등에서도 활용도가 높을 것 같습니다.</description><pubDate>Thu, 10 Dec 2026 04:00:46 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgwPyKtjVMq</guid></item><item><title>내용 :
+https://www.tavus.io/kiosk</title><link>https://www.threads.net/@choi.openai/post/DgwPzd1DcgP</link><description>내용 :
+https://www.tavus.io/kiosk</description><pubDate>Thu, 10 Dec 2026 04:00:57 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgwPzd1DcgP</guid></item><item><title>🚨 와.. 메타가 사람의 뇌 활동 11만 3천 시간을 학습한 AI를 가중치까지 공개했습니다.
 
-Stockfish와의 대결에서는 약 2,109 Elo를 기록했지만, 이는 제한된 설정에서 측정한 수치로 실제 체스 실력과 동일하게 볼 수는 없습니다.
+뇌파, 뇌자도, 머릿속 전극, fMRI, 근적외선...</title><link>https://www.threads.net/@choi.openai/post/DgwMYT2iB0R</link><description>🚨 와.. 메타가 사람의 뇌 활동 11만 3천 시간을 학습한 AI를 가중치까지 공개했습니다.
 
-M4 Pro 맥북 한 대로 약 10시간 학습했다는 점도 눈여겨볼 만합니다.
+뇌파, 뇌자도, 머릿속 전극, fMRI, 근적외선까지 서로 다른 측정 장비 다섯 가지를 모델 하나로 읽고, 비교한 60개 모델을 모든 장비에서 제쳤는데요.
 
-GitHub와 Hugging Face에서 모델과 학습 코드를 확인할 수 있습니다.</description><pubDate>Wed, 09 Dec 2026 18:00:34 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgvLGFpChjN</guid></item><item><title>깃허브 :
-https://github.com/d3xvn/pawn</title><link>https://www.threads.net/@choi.openai/post/DgvLIf6Cmbb</link><description>깃허브 :
-https://github.com/d3xvn/pawn</description><pubDate>Wed, 09 Dec 2026 18:00:53 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgvLIf6Cmbb</guid></item></channel></rss>
+타이핑 중인 문장과 보고 있는 이미지까지 읽어 낸 메타의 Universal Brain Model을 정리했습니다 🧵</description><pubDate>Thu, 10 Dec 2026 03:31:02 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgwMYT2iB0R</guid></item><item><title>1/ 메타 FAIR의 뇌·AI 연구팀을 이끄는 장-레미 킹이 12월 9일 Universal Brain Model을 공개했습니다.
+
+사람의 뇌 활...</title><link>https://www.threads.net/@choi.openai/post/DgwHXvTGO-Y</link><description>1/ 메타 FAIR의 뇌·AI 연구팀을 이끄는 장-레미 킹이 12월 9일 Universal Brain Model을 공개했습니다.
+
+사람의 뇌 활동을 기록하는 장비 다섯 가지, 그러니까 뇌파(EEG), 뇌자도(MEG), 머릿속 전극(iEEG), fMRI, 근적외선 분광법(fNIRS)의 기록을 모델 하나가 모두 읽는 뇌 파운데이션 모델인데요.
+
+공개 연구 526건에서 3만 5천 명이 넘는 사람의 기록 11만 3천 시간을 모아 학습했고, 13년 동안 이어진 뇌 활동에 해당하는 분량입니다.
+
+메타는 병원과 대학 등 협력 기관 11곳과 함께 코드와 모델 가중치, 평가용 벤치마크까지 공개했습니다.</description><pubDate>Thu, 10 Dec 2026 03:31:11 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgwHXvTGO-Y</guid></item><item><title>2/ 뇌과학이 그동안 모델 하나로 묶이지 못한 건 장비마다 보는 신호가 달라서입니다.
+
+EEG는 두피에 붙인 전극으로 1초에 200번 전기 활동...</title><link>https://www.threads.net/@choi.openai/post/DgwMa2riCji</link><description>2/ 뇌과학이 그동안 모델 하나로 묶이지 못한 건 장비마다 보는 신호가 달라서입니다.
+
+EEG는 두피에 붙인 전극으로 1초에 200번 전기 활동을 기록하고, MEG는 뇌에서 나오는 미세한 자기장을 같은 속도로 기록하는데요.
+
+iEEG는 주로 뇌전증 치료를 위해 머릿속에 전극을 넣은 환자에게서 1초에 500번, fMRI는 혈류 변화를 1초에 한 번, fNIRS는 빛으로 혈중 헤모글로빈 변화를 1초에 5번 측정합니다.
+
+속도와 해상도가 이렇게 달라서 연구실마다 장비별로 데이터셋과 모델, 평가 방식을 따로 만들어 왔고, MEG와 fNIRS처럼 데이터가 적은 장비는 모델 성능도 뒤처졌습니다.</description><pubDate>Thu, 10 Dec 2026 03:31:23 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgwMa2riCji</guid></item><item><title>3/ 학습 데이터는 장비마다 양이 크게 다릅니다.
+
+머릿속 전극 기록이 연구 207건에서 모은 6만 1,100시간으로 가장 많고, 뇌파가 연구 ...</title><link>https://www.threads.net/@choi.openai/post/DgwMcECCPmp</link><description>3/ 학습 데이터는 장비마다 양이 크게 다릅니다.
+
+머릿속 전극 기록이 연구 207건에서 모은 6만 1,100시간으로 가장 많고, 뇌파가 연구 108건, 2만 2천 명에게서 얻은 4만 2,300시간으로 뒤를 이었는데요.
+
+fMRI는 6,500시간, MEG는 1,600시간, fNIRS는 1,500시간이라 가장 많은 장비와 가장 적은 장비의 차이가 40배에 이릅니다.
+
+그대로 섞으면 모델이 머릿속 전극과 뇌파만 배우게 되니, 메타는 장비별 비중을 기록 시간의 네제곱근에 맞춰 fNIRS 9%, MEG 15%, fMRI 17%처럼 데이터가 적은 장비도 학습에 충분히 들어가게 조정했습니다.</description><pubDate>Thu, 10 Dec 2026 03:31:32 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgwMcECCPmp</guid></item><item><title>🚨 오픈AI가 아직 공개하지 않은 내부 모델이 또 등장했습니다.
+
+마쓰다 CX-5의 공기저항을 9.3% 줄인 AI 에이전트 16개가 모두 이 모...</title><link>https://www.threads.net/@choi.openai/post/DgwH2wYiRr9</link><description>🚨 오픈AI가 아직 공개하지 않은 내부 모델이 또 등장했습니다.
+
+마쓰다 CX-5의 공기저항을 9.3% 줄인 AI 에이전트 16개가 모두 이 모델로 움직였고, 처음 보는 엔지니어링 과제에서는 GPT-6.2 Astra보다 80%가량 높은 점수를 받았는데요.
+
+오픈AI와 마쓰다가 공개한 자동차 설계 실험과 차세대 모델의 단서를 정리했습니다 🧵</description><pubDate>Thu, 10 Dec 2026 03:03:25 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgwH2wYiRr9</guid></item><item><title>1/ 오픈AI가 12월 9일 마쓰다와 함께한 자동차 설계 연구 결과를 공개했습니다.
+
+오픈AI의 포워드 디플로이드 엔지니어(FDE)들이 마쓰다의...</title><link>https://www.threads.net/@choi.openai/post/DgwJO2xD8Be</link><description>1/ 오픈AI가 12월 9일 마쓰다와 함께한 자동차 설계 연구 결과를 공개했습니다.
+
+오픈AI의 포워드 디플로이드 엔지니어(FDE)들이 마쓰다의 공기역학·충돌 안전 팀과 함께 일하며, 마쓰다 엔지니어들이 이미 쓰는 설계·시뮬레이션 프로그램 안에서 Codex의 Astra가 부품을 직접 고치게 했는데요.
+
+3D 설계는 Siemens NX, 시뮬레이션에 넣을 모델을 잘게 나누는 작업은 HyperMesh, 공기 흐름 계산은 OpenFOAM처럼 엔지니어가 손으로 오가던 프로그램을 Astra가 차례로 조작했습니다.
+
+그렇게 나온 결과가 충돌 때 에너지를 두 배 가까이 흡수하는 부품과, 시뮬레이션에서 공기저항을 9.3% 줄인 CX-5 설계였습니다.</description><pubDate>Thu, 10 Dec 2026 03:03:31 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgwJO2xD8Be</guid></item><item><title>2/ 첫 과제는 범퍼 뒤에 붙어 충돌하면 찌그러지면서 충격 에너지를 흡수하는 부품인 크래시 캔이었습니다.
+
+오픈AI는 단순한 직사각형 블록에서 ...</title><link>https://www.threads.net/@choi.openai/post/DgwJPW9D2rF</link><description>2/ 첫 과제는 범퍼 뒤에 붙어 충돌하면 찌그러지면서 충격 에너지를 흡수하는 부품인 크래시 캔이었습니다.
+
+오픈AI는 단순한 직사각형 블록에서 시작해, 차체로 전달되는 최대 충격력은 정해진 한도 아래로 유지하면서 에너지는 최대한 많이 흡수하는 모양을 찾으라고 Astra에 맡겼는데요.
+
+먼저 마쓰다의 설계·시뮬레이션 지침을 Codex 스킬로 만들어 넣었고, Astra는 모양을 바꾸고 충돌 시뮬레이션을 돌린 뒤 부품이 어떻게 접혔는지 분석해 다음 모양을 정했습니다.
+
+수십 번 반복한 끝에 처음 블록보다 가벼우면서 최대 충격력은 같고, 흡수하는 에너지는 두 배 가까운 설계가 나왔습니다.</description><pubDate>Thu, 10 Dec 2026 03:03:36 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgwJPW9D2rF</guid></item><item><title>3/ 다음 과제는 공기저항을 줄이는 일이었고, 그릴과 보닛을 잇는 패널인 '페이스 어퍼'에서 시작했습니다.
+
+공기가 차 앞부분을 타고 넘어갈 때...</title><link>https://www.threads.net/@choi.openai/post/DgwJQGJjwqb</link><description>3/ 다음 과제는 공기저항을 줄이는 일이었고, 그릴과 보닛을 잇는 패널인 '페이스 어퍼'에서 시작했습니다.
+
+공기가 차 앞부분을 타고 넘어갈 때 표면에서 떨어져 나가면 소용돌이가 생기고 에너지를 잃어 공기저항이 커지는데요.
+
+Astra는 약 24시간 동안 패널 모양을 수십 가지로 바꿔 앞부분 공기 흐름을 계산했고, 양산 패널보다 에너지 손실 지표가 12.8% 낮은 모양을 찾았습니다.
+
+마쓰다의 아키히로 나카타 수석 엔지니어는 공기 흐름이 좋은 모양을 찾을 때마다 디자이너들이 꼭 그렇게 생겨야 하냐고 묻는데, Astra가 공기역학에 중요한 부분과 디자인을 바꿔도 되는 부분을 가려 준다고 말했습니다.
+
+11월 초 두 회사가 협력을 처음 발표할 때 소개해 드린 12.8% 결과가 이번에 전체 과정과 함께 공개됐습니다.</description><pubDate>Thu, 10 Dec 2026 03:03:42 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgwJQGJjwqb</guid></item></channel></rss>
