@@ -1,86 +1,107 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Fri, 11 Dec 2026 01:07:55 +0000</lastBuildDate><item><title>이제는 AI에게 일일이 지시하는 시대도 끝나가고 있습니다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Fri, 11 Dec 2026 07:22:22 +0000</lastBuildDate><item><title>Ideogram이 9B 규모의 오픈웨이트 이미지 생성·편집 모델 Ideogram 4.6 Dev를 공개했습니다.
 
-앤트로픽이 24시간 알아서 일하는 AI 비서 'Claude Duet'을 한국에 정식...</title><link>https://www.threads.net/@choi.openai/post/Dgyf5gdEwBj</link><description>이제는 AI에게 일일이 지시하는 시대도 끝나가고 있습니다.
+자연어뿐만 아니라 JSON을 통...</title><link>https://www.threads.net/@choi.openai/post/DgzJMgNEW7x</link><description>Ideogram이 9B 규모의 오픈웨이트 이미지 생성·편집 모델 Ideogram 4.6 Dev를 공개했습니다.
 
-앤트로픽이 24시간 알아서 일하는 AI 비서 'Claude Duet'을 한국에 정식 출시했습니다.
+자연어뿐만 아니라 JSON을 통해 이미지의 레이아웃, 색상, 텍스트, 객체 배치 등을 세밀하게 제어할 수 있는데요.
 
-오픈AI의 Dots, 메타의 Muse, 피클까지 본격적인 AI 비서 경쟁이 시작됐는데요.
+최대 16MP 해상도의 이미지 생성과 파인튜닝을 지원합니다.
 
-각각 어떤 일을 대신해주고, 어떤 AI 비서를 쓰는 것이 좋을지 활용 사례와 함께 정리했습니다🧵</description><pubDate>Fri, 11 Dec 2026 01:00:04 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgyf5gdEwBj</guid></item><item><title>1/ 앤트로픽이 12월 10일(현지 시간) AI 비서 Claude Duet을 정식 출시했습니다.
+특히 Ideogram 4.6은 다단계 이미지 편집 벤치마크에서 나노 바나나 3를 제치고 1위를 기록했다고 합니다.
 
-10월부터 일부 나라에서 대기자만 받다가 이제...</title><link>https://www.threads.net/@choi.openai/post/DgyewTpmey_</link><description>1/ 앤트로픽이 12월 10일(현지 시간) AI 비서 Claude Duet을 정식 출시했습니다.
+모델 가중치가 공개되어 자체 서비스에 통합하거나 용도에 맞게 학습시킬 수 있습니다.</description><pubDate>Fri, 11 Dec 2026 07:00:55 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgzJMgNEW7x</guid></item><item><title>공식 페이지:
+https://ideogram.ai/models/4.6-dev</title><link>https://www.threads.net/@choi.openai/post/DgzJNkbkZ5s</link><description>공식 페이지:
+https://ideogram.ai/models/4.6-dev</description><pubDate>Fri, 11 Dec 2026 07:01:04 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgzJNkbkZ5s</guid></item><item><title>🚨 2년 뒤면 AI가 거의 모든 분야에서 최고 전문가를 크게 앞설 수 있다고 합니다.
 
-10월부터 일부 나라에서 대기자만 받다가 이제 한국을 포함한 150여 개국에 열렸는데요.
-Pro, Max, Ultra, Team 구독자라면 아이폰과 안드로이드, 맥, 웹에서 추가 요금 없이 쓸 수 있습니다.
+지금 속도를 늦추지 않으면 2028년 말까지 그렇게 될 ...</title><link>https://www.threads.net/@choi.openai/post/DgzFqpAk56l</link><description>🚨 2년 뒤면 AI가 거의 모든 분야에서 최고 전문가를 크게 앞설 수 있다고 합니다.
 
-Claude 앱은 내가 물어야 답을 합니다.
-Duet은 메일과 캘린더, 슬랙을 살피다가 할 일을 찾으면 먼저 연락하고, 앱을 꺼 둔 동안에도 자기 클라우드 컴퓨터에서 일을 계속합니다.
+지금 속도를 늦추지 않으면 2028년 말까지 그렇게 될 가능성이 절반을 넘는다고 앤트로픽 경제학자들이 발표했는데요.
 
-앤트로픽은 1월 8일까지 매주 500달러어치 크레딧도 주기로 했습니다.</description><pubDate>Fri, 11 Dec 2026 01:00:10 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgyewTpmey_</guid></item><item><title>2/ Duet을 쓰면 하루가 아침 브리핑으로 시작합니다.
+219가지 경우를 계산한 그래프가 2028년에 수직으로 솟는 이유와, 같은 날 앤트로픽이 위험 등급을 바꾼 배경까지 정리했습니다 🧵</description><pubDate>Fri, 11 Dec 2026 06:30:05 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgzFqpAk56l</guid></item><item><title>1/ 앤트로픽이 Model 7을 공개하면서 경제학자 6명이 쓴 45쪽짜리 논문도 함께 내놨습니다.
 
-밤사이 온 연락과 그날 챙길 일, 회의에서 만날 사람과 지난번에 나눈 이야기까지 정리...</title><link>https://www.threads.net/@choi.openai/post/Dgyf6-yk78G</link><description>2/ Duet을 쓰면 하루가 아침 브리핑으로 시작합니다.
+AI가 다음 AI를 만드는 '재귀적 자기개선...</title><link>https://www.threads.net/@choi.openai/post/DgzFrQPk2Zw</link><description>1/ 앤트로픽이 Model 7을 공개하면서 경제학자 6명이 쓴 45쪽짜리 논문도 함께 내놨습니다.
 
-밤사이 온 연락과 그날 챙길 일, 회의에서 만날 사람과 지난번에 나눈 이야기까지 정리해 주는데요.
-공항에 가야 할 시간에 회의가 잡혀 있으면 미리 알려 주고, 일정을 옮길지 물어봅니다.
+AI가 다음 AI를 만드는 '재귀적 자기개선'을 경제 성장 이론으로 계산한 논문인데요.
 
-낮에도 몇 시간마다 메일과 슬랙을 확인합니다.
-내 이름이 나오지 않은 대화에서 급한 일을 찾아 주고, 팀장에게 보내기로 한 보고를 깜빡하면 초안까지 써 둡니다.
+스탠퍼드대 찰스 존스와 버지니아대 안톤 코리넥처럼 경제 성장을 연구해 온 교수들이 대학을 휴직하고 앤트로픽에 들어가 함께 썼습니다.
 
-이미지는 Duet이 주간 보고를 미리 써 놓은 화면입니다.
+이들이 예상한 2028년의 AI는 코딩과 수학, 의학, 신소재, 반도체 설계, 로봇공학에서 최고 전문가를 크게 앞섭니다.
 
-읽어 보고 '보내기'만 누르면 됩니다.</description><pubDate>Fri, 11 Dec 2026 01:00:16 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgyf6-yk78G</guid></item><item><title>3/ 처음 쓴다면 메일과 캘린더부터 연결해 보세요.
+재미있는 콘텐츠를 만들고, 사업과 재산 관리를 조언하고, 누구에게나 뛰어난 개인 교사가 되어 줍니다.
 
-Claude에 연결해 둔 앱과 메모리, 스킬은 Duet에서도 그대로 쓸 수 있습니다.
-앤트...</title><link>https://www.threads.net/@choi.openai/post/Dgyf7tIk5uz</link><description>3/ 처음 쓴다면 메일과 캘린더부터 연결해 보세요.
+나쁜 사람 손에 들어가면 사이버 공격과 생물무기에 쓰일 수 있다는 경고도 함께 실렸습니다.</description><pubDate>Fri, 11 Dec 2026 06:30:10 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgzFrQPk2Zw</guid></item><item><title>2/ 제가 가장 놀란 건 저자 명단에 찰스 존스가 있다는 점입니다.
 
-Claude에 연결해 둔 앱과 메모리, 스킬은 Duet에서도 그대로 쓸 수 있습니다.
-앤트로픽이 예로 든 지시문을 우리말로 옮기면 이렇습니다.
+존스는 2020년 '아이디어는 점점 찾기 어려워지는가'라는 논문으로 유명한...</title><link>https://www.threads.net/@choi.openai/post/DgzFsOOEzQ-</link><description>2/ 제가 가장 놀란 건 저자 명단에 찰스 존스가 있다는 점입니다.
 
-"메일함에서 안 읽어도 되는 건 정리해 줘."
-"2시 미팅 전에 이 회사를 조사해서 요약해 줘."
-"미납된 청구서를 찾아서 독촉 메일 초안을 써 줘."
-"매주 금요일 3시에 이번 주 내가 하기로 약속한 일을 모아 줘."
+존스는 2020년 '아이디어는 점점 찾기 어려워지는가'라는 논문으로 유명한 경제학자인데요.
 
-자주 맡기는 일은 "앞으로 이건 묻지 말고 해 줘"라고 한 번만 정해 두면 되는데요.
-결제나 삭제 같은 중요한 일은 따로 확인을 받습니다.</description><pubDate>Fri, 11 Dec 2026 01:00:22 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgyf7tIk5uz</guid></item><item><title>이제 버튜버용 캐릭터 제작 비용도 크게 낮아질 것 같네요.
+반도체 성능을 두 배로 올리는 데 필요한 연구자가 1970년대 초보다 18배나 늘었다는 사실을 밝혔습니다.
 
-나노 바나나 3를 활용해 캐릭터 일러스트 한 장을 움직이는 Live2D 아바타로 구...</title><link>https://www.threads.net/@choi.openai/post/DgyZCbjiB-y</link><description>이제 버튜버용 캐릭터 제작 비용도 크게 낮아질 것 같네요.
+올해 1월에는 이번 논문을 함께 쓴 크리스토퍼 토네티와 AI가 못하는 '약한 고리'가 폭발적인 성장을 늦춘다는 논문도 썼습니다.
 
-나노 바나나 3를 활용해 캐릭터 일러스트 한 장을 움직이는 Live2D 아바타로 구현하는 프로젝트가 공개됐습니다.
+그런 두 사람이 이번에는 '데이터센터 안의 천재들의 나라'가 많은 저자의 처음 예상보다 훨씬 빨리 올 수 있다고 적었습니다.
 
-일러스트를 47개의 세부 파츠로 분리하고, 눈은 7개 레이어, 입은 5개 레이어로 구성하는데요.
+성장 폭발을 의심하던 학자들까지 2028년을 이야기하기 시작한 겁니다.</description><pubDate>Fri, 11 Dec 2026 06:30:18 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgzFsOOEzQ-</guid></item><item><title>3/ 표지 그래프는 직선으로만 올라가도 엄청난 속도입니다.
 
-실시간 얼굴 추적과 물리 연산을 지원해 표정 변화와 머리카락의 움직임까지 구현할 수 있습니다.
+점수가 로그 단위라서, 해마다 똑같이 15점씩 올라도 AI의 연구 능력은 1년에 1...</title><link>https://www.threads.net/@choi.openai/post/DgzFtAJk4Lv</link><description>3/ 표지 그래프는 직선으로만 올라가도 엄청난 속도입니다.
 
-버튜버뿐만 아니라 인디 게임 개발자들에게도 유용할 것 같습니다.
+점수가 로그 단위라서, 해마다 똑같이 15점씩 올라도 AI의 연구 능력은 1년에 13배씩 커지는데요.
 
-전체 제작 과정이 AI 에이전트용 스킬과 함께 오픈소스로 공개됐습니다.</description><pubDate>Fri, 11 Dec 2026 00:00:07 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgyZCbjiB-y</guid></item><item><title>깃허브 :
-https://github.com/Misakago/langcore-live2d-studio/</title><link>https://www.threads.net/@choi.openai/post/DgyZEo2CJWB</link><description>깃허브 :
-https://github.com/Misakago/langcore-live2d-studio/</description><pubDate>Fri, 11 Dec 2026 00:00:25 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgyZEo2CJWB</guid></item><item><title>나노 바나나 3의 활용법은 정말 끝이 없네요.
+회색 점선 두 개는 2025년과 2026년의 속도를 그대로 이은 선입니다.
 
-fal의 개발자 Shikhar가 손으로 그린 스케치를 3D 지형으로 변환하는 TerraBanan...</title><link>https://www.threads.net/@choi.openai/post/DgySQ88gF65</link><description>나노 바나나 3의 활용법은 정말 끝이 없네요.
+올해 속도로만 가도 2028년 말에 254점, 2030년 6월에는 300점이 됩니다.
 
-fal의 개발자 Shikhar가 손으로 그린 스케치를 3D 지형으로 변환하는 TerraBanana를 공개했습니다.
+저자들은 조건을 바꿔 가며 108가지씩 두 번, AI의 약점을 넣은 3가지까지 모두 219가지를 계산했습니다.
 
-Nano Banana 3로 생성한 깊이 정보와 표면 방향 정보를 활용해 지형의 높낮이를 구현하고, 경사도와 높이, 침식 상태에 따라 자연스럽게 텍스처를 입히는 방식인데요.
+앞으로 2년 동안은 219가지 모두 올해보다 빠르게 올라갑니다.
 
-브라우저에서 바로 실행할 수 있으며, 게임이나 가상 공간의 지형을 제작할 때 유용할 것 같습니다.
+로그 그래프에서 선이 위로 휜다는 건 속도 자체가 계속 빨라진다는 신호입니다.</description><pubDate>Fri, 11 Dec 2026 06:30:25 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgzFtAJk4Lv</guid></item><item><title>🚨 구글이 시끄러운 곳에서도 말을 알아듣는 음성 인식 모델 Gemini Transcribe 1 시리즈를 공개했습니다.
 
-소스 코드도 GitHub에 공개되어 있습니다.</description><pubDate>Thu, 10 Dec 2026 23:00:56 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgySQ88gF65</guid></item><item><title>깃허브 :
-https://github.com/xikhar/terrabanana</title><link>https://www.threads.net/@choi.openai/post/DgySSB1gOqU</link><description>깃허브 :
-https://github.com/xikhar/terrabanana</description><pubDate>Thu, 10 Dec 2026 23:01:05 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgySSB1gOqU</guid></item><item><title>와.. 나노 바나나 3로 여기까지 구현할 수 있군요.
+옆에서 다른 사람이 떠들...</title><link>https://www.threads.net/@choi.openai/post/DgzCXp9E4cR</link><description>🚨 구글이 시끄러운 곳에서도 말을 알아듣는 음성 인식 모델 Gemini Transcribe 1 시리즈를 공개했습니다.
 
-fal의 개발자 Shikhar가 이미지 한 장을 상호작용 가능한 3D 공간으로 변환하는 ...</title><link>https://www.threads.net/@choi.openai/post/DgyLX8EAVjI</link><description>와.. 나노 바나나 3로 여기까지 구현할 수 있군요.
+옆에서 다른 사람이 떠들 때 오픈AI 모델은 100단어 중 30개를 틀렸지만 구글은 12개에 그쳤고, 8시간짜리 녹음을 글로 옮기는 비용도 1.5달러면 되는데요.
 
-fal의 개발자 Shikhar가 이미지 한 장을 상호작용 가능한 3D 공간으로 변환하는 PlayBanana3를 공개했습니다.
+발표내용을 정리했습니다 🧵</description><pubDate>Fri, 11 Dec 2026 06:01:17 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgzCXp9E4cR</guid></item><item><title>1/ 구글이 음성을 글로 옮기는 모델 두 개를 공개했습니다.
 
-나노 바나나 3의 깊이 맵, 법선 맵, 객체 분할 기능을 활용해 3D 공간을 구성하는데요.
+8월에 나온 Gemini 3.5 Transcribe의 후속작인데요.
+Gemini ...</title><link>https://www.threads.net/@choi.openai/post/DgynWOhCbK7</link><description>1/ 구글이 음성을 글로 옮기는 모델 두 개를 공개했습니다.
 
-카메라 시점을 움직이거나 조명의 방향과 색상을 실시간으로 변경할 수 있으며, 공간에 페인트볼을 던지는 등의 상호작용도 가능합니다.
+8월에 나온 Gemini 3.5 Transcribe의 후속작인데요.
+Gemini Transcribe Live 1은 전화 상담이나 음성 비서처럼 말하는 즉시 받아써야 하는 곳에 쓰고, Gemini Transcribe 1은 회의나 강의 녹음을 통째로 넣어 글로 바꿀 때 씁니다.
 
-이미지 생성 AI의 활용 범위가 3D 콘텐츠 제작까지 넓어지고 있네요.
+시연 영상에서는 잡음 섞인 항공사 전화를 Live 1이 실시간으로 받아쓰면서 예약 번호 K4M82R, 바뀐 편명 724, 좌석 4C를 왼쪽 칸에 하나씩 채웁니다.
 
-브라우저에서 직접 체험할 수 있습니다.</description><pubDate>Thu, 10 Dec 2026 22:00:43 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgyLX8EAVjI</guid></item><item><title>깃허브 :
-https://github.com/xikhar/playbanana3</title><link>https://www.threads.net/@choi.openai/post/DgyLZYnge1O</link><description>깃허브 :
-https://github.com/xikhar/playbanana3</description><pubDate>Thu, 10 Dec 2026 22:00:55 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgyLZYnge1O</guid></item></channel></rss>
+상담 AI는 이 글자를 읽고 예약을 바꾸기 때문에, 첫 단계인 받아쓰기가 틀리면 뒤에 아무리 똑똑한 모델이 있어도 엉뚱한 자리를 잡게 됩니다.</description><pubDate>Fri, 11 Dec 2026 06:01:23 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgynWOhCbK7</guid></item><item><title>2/ 이번 모델이 경쟁사를 가장 크게 앞선 건 옆에서 다른 사람이 떠들 때입니다.
+
+구글은 한국어를 포함해 12개 언어·지역의 짧은 질문에 소음...</title><link>https://www.threads.net/@choi.openai/post/DgzCZI1EzJe</link><description>2/ 이번 모델이 경쟁사를 가장 크게 앞선 건 옆에서 다른 사람이 떠들 때입니다.
+
+구글은 한국어를 포함해 12개 언어·지역의 짧은 질문에 소음을 섞어 8개 모델을 비교했는데요.
+
+조용할 때는 100단어 중 Live 1이 10.3개, xAI Grok 2.0이 10.5개를 틀려 거의 같았습니다.
+
+하지만 주변 말소리를 섞자 Grok 2.0은 20.1개, 오픈AI와 일레븐랩스는 30.5개까지 늘었고 Live 1은 11.9개에 그쳤습니다.
+
+여러 목소리가 겹쳐도 누구의 말을 적어야 하는지 잘 골라낸 셈인데요.
+10월에 정리한 스타링크 콜센터는 AI가 하루 2만 통을 받아 70%를 사람 없이 끝내는데, 이런 곳에서는 소음 속 한 단어 차이가 상담원에게 다시 넘어가는 전화 수를 바꿀 수 있습니다.</description><pubDate>Fri, 11 Dec 2026 06:01:29 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgzCZI1EzJe</guid></item><item><title>3/ 외부 평가기관 Artificial Analysis 순위에서도 크게 올라섰습니다.
+
+실시간 받아쓰기 오류율은 전작 4.0%에서 2.6%로 내...</title><link>https://www.threads.net/@choi.openai/post/DgzCZ90ExUt</link><description>3/ 외부 평가기관 Artificial Analysis 순위에서도 크게 올라섰습니다.
+
+실시간 받아쓰기 오류율은 전작 4.0%에서 2.6%로 내려와 3위가 됐고, 녹음 파일은 2.6%에서 2.2%로 낮아졌는데요.
+
+실시간 1위 줌이 2.4%, 2위 마이크로소프트가 2.5%라 1위와의 차이는 1,000단어에 2개입니다.
+
+9월 초 메타 Muse Voice Transcribe가 3.1%로 1위에 올랐을 때 이 기록이 몇 달 안에 바뀔 수 있다고 썼는데, 석 달 만에 2%대 모델만 다섯 개가 됐습니다.
+
+이 정도 차이는 쓰는 사람이 체감하기 어렵다 보니, 회사들의 경쟁도 소음과 고유명사, 가격 쪽으로 옮겨 가고 있습니다.</description><pubDate>Fri, 11 Dec 2026 06:01:36 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DgzCZ90ExUt</guid></item><item><title>나노 바나나 3로 동영상 생성 모델 없이도 입체적인 영상을 만들 수 있게 됐습니다.
+
+정적인 이미지 한 장을 60FPS의 2.5D 시차(Para...</title><link>https://www.threads.net/@choi.openai/post/Dgy7ZF7ifn_</link><description>나노 바나나 3로 동영상 생성 모델 없이도 입체적인 영상을 만들 수 있게 됐습니다.
+
+정적인 이미지 한 장을 60FPS의 2.5D 시차(Parallax) 영상으로 변환하는 오픈소스 스킬이 공개됐는데요.
+
+이미지를 투명 레이어로 분리하고 각 레이어에 깊이감을 부여해 입체적인 움직임을 구현합니다.
+
+매 프레임을 새로 생성하는 방식이 아니기 때문에 캐릭터의 얼굴과 기존 그림체를 유지할 수 있다는 것이 장점입니다.
+
+구글 Antigravity에 스킬을 설치해 바로 활용할 수 있습니다.</description><pubDate>Fri, 11 Dec 2026 05:00:19 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgy7ZF7ifn_</guid></item><item><title>깃허브 :
+https://github.com/maobao-ai/banana3-25d-parallax</title><link>https://www.threads.net/@choi.openai/post/Dgy7aZyiQl_</link><description>깃허브 :
+https://github.com/maobao-ai/banana3-25d-parallax</description><pubDate>Fri, 11 Dec 2026 05:00:29 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dgy7aZyiQl_</guid></item></channel></rss>
