@@ -1,84 +1,20 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Sun, 13 Dec 2026 11:53:03 +0000</lastBuildDate><item><title>"거대 AI 기업 안에서 일하지 않아도 시대를 가르는 돌파구를 만들 수 있다."
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Sun, 13 Dec 2026 23:30:23 +0000</lastBuildDate><item><title>AI 에이전트가 Blender를 효율적으로 제어할 수 있도록 설계된 Baku가 공개되었습니다.
 
-스탠퍼드 수학자가 GPT-6.2 Astra와 함께 쌍둥이 소수...</title><link>https://www.threads.net/@choi.openai/post/Dg4q2YfI5wI</link><description>"거대 AI 기업 안에서 일하지 않아도 시대를 가르는 돌파구를 만들 수 있다."
+AI 에이전트가 Python 대신 Psychos...</title><link>https://www.threads.net/@choi.openai/post/Dg59LCMDRJg</link><description>AI 에이전트가 Blender를 효율적으로 제어할 수 있도록 설계된 Baku가 공개되었습니다.
 
-스탠퍼드 수학자가 GPT-6.2 Astra와 함께 쌍둥이 소수 추측과 골드바흐 추측의 다항식판을 6쪽으로 증명하자 인지과학자 요샤 바흐가 남긴 반응입니다.
+AI 에이전트가 Python 대신 Psychoscript라는 전용 언어를 사용해 GUI 없이 Blender를 제어하는 방식인데요.
 
-스탠퍼드 수학자 리히트만의 새 증명을 정리했습니다 🧵</description><pubDate>Sun, 13 Dec 2026 10:31:12 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg4q2YfI5wI</guid></item><item><title>1/ 스탠퍼드대 수학과 세게 조교수 재러드 리히트만이 12월 12일 깃허브에 6쪽짜리 논문을 올렸습니다.
+Blender를 실행 상태로 유지하면서 작업 상태를 저장하고, 원하는 시점으로 정확하게 되돌릴 수 있어 반복적인 수정 작업에 용이합니다.
 
-제목은 'Fq[T]에서 쌍둥이 소수 ...</title><link>https://www.threads.net/@choi.openai/post/Dg4q3SFI8qr</link><description>1/ 스탠퍼드대 수학과 세게 조교수 재러드 리히트만이 12월 12일 깃허브에 6쪽짜리 논문을 올렸습니다.
+첨부된 영상 역시 Baku를 활용해 제작했다고 합니다.</description><pubDate>Sun, 13 Dec 2026 22:30:33 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg59LCMDRJg</guid></item><item><title>주소 :
+https://anoma.ly</title><link>https://www.threads.net/@choi.openai/post/Dg59MVQjT5Z</link><description>주소 :
+https://anoma.ly</description><pubDate>Sun, 13 Dec 2026 22:30:44 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg59MVQjT5Z</guid></item><item><title>앤트로픽 CEO 다리오 아모데이(Dario Amodei)는 AI 기술의 등장은 불가피하지만, 일자리 대체 같은 부작용까지 정해진 결말은 아니라고...</title><link>https://www.threads.net/@choi.openai/post/Dg5eR5egfvn</link><description>앤트로픽 CEO 다리오 아모데이(Dario Amodei)는 AI 기술의 등장은 불가피하지만, 일자리 대체 같은 부작용까지 정해진 결말은 아니라고 강조했습니다.
 
-제목은 'Fq[T]에서 쌍둥이 소수 추측과 골드바흐 추측의 짧은 증명'으로, 유한체 위 다항식의 세계에서 두 추측이 성립한다는 걸 보였는데요.
+노동시장은 탄력적이지만 완벽히 탄력적이지는 않기 때문에, 충격의 크기는 기술 자체보다 사회가 적응할 시간에 좌우된다는 진단입니다.
 
-이 결과는 윌 소윈과 마크 슈스터만이 먼저 증명했고, 리히트만은 전혀 다른 짧은 길로 같은 결론에 도달했습니다.
+최전선 개발 속도를 조절하면 사람들이 변화에 대응할 여유가 생겨 전환이 훨씬 완만해질 수 있다고 설명했습니다.
 
-논문 첫 쪽에는 이 글이 GPT 6.0~6.2 Astra와 여러 차례 토론하며 만들어졌다고 적혀 있습니다.
-
-리히트만은 다음 날 올린 소개 글에 "아름다운 시대에 살게 되기를"이라는 문장을 붙였습니다.</description><pubDate>Sun, 13 Dec 2026 10:31:20 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg4q3SFI8qr</guid></item><item><title>2/ 쌍둥이 소수는 3과 5, 11과 13처럼 차이가 2인 소수 쌍입니다.
-
-이런 쌍이 끝없이 이어진다는 추측은 1849년 지금의 형태로 정리됐...</title><link>https://www.threads.net/@choi.openai/post/Dg4q4NPI7cn</link><description>2/ 쌍둥이 소수는 3과 5, 11과 13처럼 차이가 2인 소수 쌍입니다.
-
-이런 쌍이 끝없이 이어진다는 추측은 1849년 지금의 형태로 정리됐고, 골드바흐 추측은 1742년부터 2보다 큰 짝수는 모두 두 소수의 합이라고 주장해 왔는데요.
-
-다항식의 세계에서는 더 쪼갤 수 없는 다항식이 소수 역할을 합니다.
-
-3으로 나눈 나머지만 쓰는 세계에서 x²+x+2와 x²+2x+2는 둘 다 쪼개지지 않고 차이가 x로 일정해 쌍둥이 다항식이 됩니다.
-
-리히트만의 정리는 이런 쌍이 무한히 많다는 데서 그치지 않고, 차수마다 몇 쌍이 있는지 개수까지 정확히 셉니다.</description><pubDate>Sun, 13 Dec 2026 10:31:27 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg4q4NPI7cn</guid></item><item><title>3/ 수학자들이 다항식판 문제에 매달리는 건 정수 난제의 실마리가 이쪽에서 먼저 나오기 때문입니다.
-
-슈스터만은 퀀타 매거진 인터뷰에서 정수와 ...</title><link>https://www.threads.net/@choi.openai/post/Dg4q5C2I8X3</link><description>3/ 수학자들이 다항식판 문제에 매달리는 건 정수 난제의 실마리가 이쪽에서 먼저 나오기 때문입니다.
-
-슈스터만은 퀀타 매거진 인터뷰에서 정수와 다항식이 오래전부터 닮아 있어서, 아주 어려운 정수 문제를 좀 더 다루기 쉬운 다항식 문제로 바꿀 수 있다고 설명했는데요.
-
-1940년대 앙드레 베유가 곡선 위의 리만 가설을 이 방식으로 풀었고, 1974년 피에르 들리뉴가 이를 모든 차원으로 넓혀 1978년 필즈상을 받았습니다.
-
-유한체에서는 기하학 도구를 수의 문제에 직접 쓸 수 있습니다.
-
-그래서 정수판 쌍둥이 소수 추측을 연구하는 수학자들도 다항식판에서 나온 새 증명 방법을 가장 먼저 살펴봅니다.</description><pubDate>Sun, 13 Dec 2026 10:31:34 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg4q5C2I8X3</guid></item><item><title>미라 무라티의 Thinking Machines Lab이 Inkling 2 Mini Base를 공개했습니다.
-
-26.4B 규모의 MoE 모델로, ...</title><link>https://www.threads.net/@choi.openai/post/Dg4qtv1DQoW</link><description>미라 무라티의 Thinking Machines Lab이 Inkling 2 Mini Base를 공개했습니다.
-
-26.4B 규모의 MoE 모델로, 토큰당 3.4B 파라미터가 활성화되는데요.
-
-일반적인 챗봇과 달리 지도 미세조정(SFT)이나 강화학습(RL)을 거치기 이전의 모델로, AI의 성격과 행동, 정렬(Alignment)이 학습 과정에서 어떻게 형성되는지 연구하기 위해 공개되었습니다.
-
-Apache 2.0 라이선스로 가중치가 공개되었으며, Hugging Face와 Tinker를 통해 이용할 수 있습니다.</description><pubDate>Sun, 13 Dec 2026 10:30:01 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg4qtv1DQoW</guid></item><item><title>발표내용 :
-https://thinkingmachines.ai/news/inkling-2-mini-base/</title><link>https://www.threads.net/@choi.openai/post/Dg4qvAsjR5F</link><description>발표내용 :
-https://thinkingmachines.ai/news/inkling-2-mini-base/</description><pubDate>Sun, 13 Dec 2026 10:30:12 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg4qvAsjR5F</guid></item><item><title>GPT-6.3 Astra는 아직 제대로 된 활용법조차 다 발견되지 않은 것 같습니다.
-
-게임과 영상 제작을 넘어 로보틱스, 물리학, 수학, 하드...</title><link>https://www.threads.net/@choi.openai/post/Dg4gbh3o0Pq</link><description>GPT-6.3 Astra는 아직 제대로 된 활용법조차 다 발견되지 않은 것 같습니다.
-
-게임과 영상 제작을 넘어 로보틱스, 물리학, 수학, 하드웨어 엔지니어링 분야에서도 놀라운 결과물들이 쏟아지고 있습니다.
-
-새롭게 등장한 활용 사례들을 추가로 정리했습니다🧵</description><pubDate>Sun, 13 Dec 2026 09:00:09 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg4gbh3o0Pq</guid></item><item><title>1/ 오픈AI의 GPT-6.3 Astra와 Three.js를 활용해 약 4시간 만에 애니메이션풍 3D 오픈월드 게임을 제작했습니다.
-
-캐릭터 모...</title><link>https://www.threads.net/@choi.openai/post/Dg4ZGeijKd2</link><description>1/ 오픈AI의 GPT-6.3 Astra와 Three.js를 활용해 약 4시간 만에 애니메이션풍 3D 오픈월드 게임을 제작했습니다.
-
-캐릭터 모델링은 Astra로, 컷인 연출은 Seedance로 구현했으며, 240FPS의 성능과 스마트폰에서도 실행 가능한 게임 환경을 구현했습니다.
-
-x@EternalLink3D</description><pubDate>Sun, 13 Dec 2026 09:00:15 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg4ZGeijKd2</guid></item><item><title>2/ 오픈AI의 GPT-6.3 Astra를 활용해 마이클 잭슨의 'Beat It' 기타 솔로를 물리 기반 시뮬레이션으로 재현했습니다.
-
-12,0...</title><link>https://www.threads.net/@choi.openai/post/Dg4ZK18jvuT</link><description>2/ 오픈AI의 GPT-6.3 Astra를 활용해 마이클 잭슨의 'Beat It' 기타 솔로를 물리 기반 시뮬레이션으로 재현했습니다.
-
-12,049번의 테스트를 통해 원곡의 기타 음색과 손가락 움직임을 추론했으며, Rust와 WebAssembly를 활용해 브라우저에서 기타 연주와 음색 조절을 실시간으로 구현했습니다.
-
-https://natamai.com/guitar
-
-x@mnat</description><pubDate>Sun, 13 Dec 2026 09:00:23 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg4ZK18jvuT</guid></item><item><title>3/ 오픈AI의 GPT-6.3 Astra에 실제 손의 움직임을 촬영한 영상을 제공해 3D 모델과 애니메이션을 제작했습니다.
-
-Blender 없이...</title><link>https://www.threads.net/@choi.openai/post/Dg4bwldoN9b</link><description>3/ 오픈AI의 GPT-6.3 Astra에 실제 손의 움직임을 촬영한 영상을 제공해 3D 모델과 애니메이션을 제작했습니다.
-
-Blender 없이 코드만으로 손의 복잡한 형태와 손가락 움직임을 재현했으며, Three.js를 활용해 브라우저에서 직접 조작할 수 있도록 구현했습니다.
-
-https://hand-lyart.vercel.app
-
-x@korodesign</description><pubDate>Sun, 13 Dec 2026 09:00:34 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg4bwldoN9b</guid></item><item><title>앤트로픽 CEO 다리오 아모데이(Dario Amodei)는 미국이 강력한 AI 개발에서 중국을 앞서야 하는 이유로 ‘협상 조건을 정할 주도권’을...</title><link>https://www.threads.net/@choi.openai/post/Dg4WIATEabH</link><description>앤트로픽 CEO 다리오 아모데이(Dario Amodei)는 미국이 강력한 AI 개발에서 중국을 앞서야 하는 이유로 ‘협상 조건을 정할 주도권’을 꼽았습니다.
-
-궁극적으로는 모두가 AI의 혜택을 누려야 하지만, 민주주의 국가가 선두에 서야만 세계 지배나 자국민 탄압에 쓰이지 않도록 협력의 규칙을 세우고 필요시 권위주의 정권의 접근을 차단할 수 있다는 설명입니다.
-
-그는 차단 방식 같은 구체적 결정은 기업이 아닌 민주적으로 선출된 정부 대표자들의 몫이라며, 자신의 역할은 독재 체제에 맞서는 민주 사회에 협상력을 높여줄 도구를 제공하는 것이라고 선을 그었습니다.
-
-중국 공산당(CCP)을 제거하려는 것이냐는 질문에는 이를 부인하며, 홍콩이나 위구르 사례처럼 권위주의 정권의 인권 침해가 강력한 AI와 결합하는 최악의 상황을 막기 위해 “민주주의 국가가 우위를 점해 기술 사용의 조건을 정할 수 있어야 한다”고 강조했습니다.</description><pubDate>Sun, 13 Dec 2026 07:30:07 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg4WIATEabH</guid></item><item><title>풀영상 :
-https://www.youtube.com/watch?v=owfR2IAV-dk</title><link>https://www.threads.net/@choi.openai/post/Dg4WJMVkcf4</link><description>풀영상 :
-https://www.youtube.com/watch?v=owfR2IAV-dk</description><pubDate>Sun, 13 Dec 2026 07:30:16 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg4WJMVkcf4</guid></item></channel></rss>
+그는 “우리의 목표는 사람들을 실업자로 만드는 것이 아니라, 가능한 위험을 경고하고 그 위험을 최소화하거나 피하는 방식으로 기술을 만드는 것”이라고 밝혔습니다.</description><pubDate>Sun, 13 Dec 2026 18:00:36 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg5eR5egfvn</guid></item><item><title>풀영상 :
+https://www.youtube.com/watch?v=owfR2IAV-dk</title><link>https://www.threads.net/@choi.openai/post/Dg5eTW6ASUT</link><description>풀영상 :
+https://www.youtube.com/watch?v=owfR2IAV-dk</description><pubDate>Sun, 13 Dec 2026 18:00:48 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg5eTW6ASUT</guid></item><item><title>Astra가 만들어준 원피스 정상결전</title><link>https://www.threads.net/@choi.openai/post/Dg5JpIniMkW</link><description>Astra가 만들어준 원피스 정상결전</description><pubDate>Sun, 13 Dec 2026 15:00:17 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg5JpIniMkW</guid></item><item><title>와.. 이거 진짜 Astra가 만든겁니다..</title><link>https://www.threads.net/@choi.openai/post/Dg4_XGIiI5F</link><description>와.. 이거 진짜 Astra가 만든겁니다..</description><pubDate>Sun, 13 Dec 2026 13:30:26 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg4_XGIiI5F</guid></item><item><title>아.. 3개월전 이랬는데.. :</title><link>https://www.threads.net/@choi.openai/post/Dg5IxEzIy14</link><description>아.. 3개월전 이랬는데.. :</description><pubDate>Sun, 13 Dec 2026 14:52:37 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg5IxEzIy14</guid></item></channel></rss>
