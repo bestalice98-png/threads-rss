@@ -1,58 +1,37 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Sat, 12 Dec 2026 23:43:12 +0000</lastBuildDate><item><title>살아오면서 참 많이 들었던 말 중 하나가
-“원래 그렇게 했어요.”라는 말이다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Sun, 13 Dec 2026 05:45:11 +0000</lastBuildDate><item><title>이번엔 Astra보고 부산을 만들어보라고 했습니다.</title><link>https://www.threads.net/@choi.openai/post/Dg4G6_NjqkA</link><description>이번엔 Astra보고 부산을 만들어보라고 했습니다.</description><pubDate>Sun, 13 Dec 2026 05:17:47 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg4G6_NjqkA</guid></item><item><title>ACE Music이 고성능 음악 생성 모델 ACE Music v1 Flash를 공개했습니다.
 
-돌이켜보면 ‘원래’라는 두 글자에 얼마나 많은 고정관념이 담겨 ...</title><link>https://www.threads.net/@choi.openai/post/Dg3d0tWE-c0</link><description>살아오면서 참 많이 들었던 말 중 하나가
-“원래 그렇게 했어요.”라는 말이다.
+한 달 전 Artificial Analysis 음...</title><link>https://www.threads.net/@choi.openai/post/Dg4BiHgDdnJ</link><description>ACE Music이 고성능 음악 생성 모델 ACE Music v1 Flash를 공개했습니다.
 
-돌이켜보면 ‘원래’라는 두 글자에 얼마나 많은 고정관념이 담겨 있었고, 얼마나 많은 상상력이 제한되어 왔나 싶다.
+한 달 전 Artificial Analysis 음악 생성 벤치마크에서 1위를 기록한 ACE Music v1의 경량화 모델인데요.
 
-우리는 오랜 시간 기존의 시스템에 적응하기 위해 스스로를 단련하고 훈련해 왔다.
+8GB VRAM이면 로컬에서 구동할 수 있으며, RTX 5090 기준 4.4초 만에 첫 오디오를 출력하고 24초 만에 음악 한 곡을 생성할 수 있다고 합니다.
 
-그런데 이제는 그토록 열심히 적응해 온 시스템 자체가 필요 없어지고 있으니, 많은 사람이 혼란스러워하고 갈피를 잡지 못하는 것도 당연한 것 같다.
+모델 가중치도 공개되어 개인 컴퓨터에서 음악을 생성할 수 있습니다.</description><pubDate>Sun, 13 Dec 2026 04:30:10 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg4BiHgDdnJ</guid></item><item><title>주소 :
+https://github.com/ACE-Music/ACE-Music-V1-Flash</title><link>https://www.threads.net/@choi.openai/post/Dg4BjpWjXRo</link><description>주소 :
+https://github.com/ACE-Music/ACE-Music-V1-Flash</description><pubDate>Sun, 13 Dec 2026 04:30:23 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg4BjpWjXRo</guid></item><item><title>구글 딥마인드 CEO 데미스 하사비스(Demis Hassabis)는 2010년 인공지능 개발에 뛰어들던 초기 시절을 회고하며, 범용인공지능(AG...</title><link>https://www.threads.net/@choi.openai/post/Dg33O-TCqk2</link><description>구글 딥마인드 CEO 데미스 하사비스(Demis Hassabis)는 2010년 인공지능 개발에 뛰어들던 초기 시절을 회고하며, 범용인공지능(AGI)을 향한 20년 장기 로드맵이 여전히 궤도 위에서 순항 중이라고 밝혔습니다.
 
-AI 모델을 다루면서도 비슷한 생각을 하게 된다.
+당시 산업계에서는 AI 연구가 거의 이루어지지 않았고, 극소수 학자만이 사전 프로그래밍을 넘어 스스로 학습하고 일반화하는 기계를 탐구했습니다.
+하사비스는 인간의 뇌 작동 원리에서 얻은 통찰과 GPU 등 가속기 하드웨어의 급격한 발전에 주목해, 신경망과 강화학습의 한계를 시험하는 '아폴로 프로젝트' 같은 대담한 도전을 시작했습니다.
 
-우리가 제공하는 컨텍스트와 기존의 코드베이스가 얼마나 모델의 발산적 사고를 제한하는지, 더 좋은 결과를 얻기 위해 작성한 지침이 오히려 더 나은 가능성을 차단하는 것을 경험하다 보면, 때로는 제약 없이 상상하고 사고할 수 있는 여지를 주는 것이 얼마나 중요한지 느끼게 된다.
+그는 “인간 뇌의 모든 인지 능력을 갖춘 범용인공지능(AGI)에 도달하는 것을 20년 프로젝트로 구상했는데, 믿기 어렵게도 거의 20년이 흐른 지금도 여전히 그 계획대로 나아가고 있다”며, 초기의 비전이 현실화되고 있음을 강조했습니다.</description><pubDate>Sun, 13 Dec 2026 03:00:11 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg33O-TCqk2</guid></item><item><title>풀영상 :
+https://www.youtube.com/watch?v=G7MF3xXwti8</title><link>https://www.threads.net/@choi.openai/post/Dg33Rohipl8</link><description>풀영상 :
+https://www.youtube.com/watch?v=G7MF3xXwti8</description><pubDate>Sun, 13 Dec 2026 03:00:32 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg33Rohipl8</guid></item><item><title>앞으로는 모두가 크리에이터가 될 것입니다.
 
-어쩌면 우리 역시 스스로에게 너무 많은 지침과 컨텍스트를 부여하며 살아온 것은 아닐까.
+채용시장에서는 영향력 있는 엔지니어와 연구원을 선호하는 것부터 시작해, 결국에는 크리에이터 자체를 ...</title><link>https://www.threads.net/@choi.openai/post/Dg3zyzVgb-_</link><description>앞으로는 모두가 크리에이터가 될 것입니다.
 
-‘원래’가 사라지는 시대.</description><pubDate>Sat, 12 Dec 2026 23:18:08 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg3d0tWE-c0</guid></item><item><title>기존의 질서에 누구보다 잘 적응하는 것보다 아직 존재하지 않는 질서를 상상하는 것이 더 중요해지고 있다.
+채용시장에서는 영향력 있는 엔지니어와 연구원을 선호하는 것부터 시작해, 결국에는 크리에이터 자체를 채용하는 시대가 올 것이라고 봅니다.
 
-이제는 시대를 앞서가기 위해서가 아니...</title><link>https://www.threads.net/@choi.openai/post/Dg3d0slE4zl</link><description>기존의 질서에 누구보다 잘 적응하는 것보다 아직 존재하지 않는 질서를 상상하는 것이 더 중요해지고 있다.
+우리 제품을 직접 도그푸딩하고, 그 과정에서 재미있는 콘텐츠를 만들어 사람들에게 알릴 수 있는 사람들 말이죠.
 
-이제는 시대를 앞서가기 위해서가 아니라, 시대의 흐름을 겨우 따라가기 위해서라도 더 큰 상상력과 야망, 그리고 비전을 가져야 하는 것 같다.</description><pubDate>Sat, 12 Dec 2026 23:18:08 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg3d0slE4zl</guid></item><item><title>빌 게이츠(Bill Gates)는 약 1년 전부터 AI가 인간의 코딩을 상당 부분 대체할 수준에 도달했으며, “전성기 시절의 나보다 코드를 더 ...</title><link>https://www.threads.net/@choi.openai/post/Dg3YYWDE9Ye</link><description>빌 게이츠(Bill Gates)는 약 1년 전부터 AI가 인간의 코딩을 상당 부분 대체할 수준에 도달했으며, “전성기 시절의 나보다 코드를 더 잘 짠다”고 평가했습니다.
+AI가 제품의 기획부터 개발까지 대부분을 해결해 주는 시대가 오면, 기업 간 경쟁은 결국 마케팅의 영역으로 옮겨갈 것입니다.
 
-회계 결산이나 전화 고객 지원 등 다른 직군에서는 아직 전면 도입이 상식이 되지 않았지만, 토큰 비용이 인건비의 10% 미만으로 떨어지고 품질과 속도 우위가 입증되면 대규모 대체가 빠르게 확산될 전망입니다.
+무엇을 만드느냐만큼 어떻게 알리느냐가 중요해지고, 그 영역은 제품을 진심으로 사랑하고 자신만의 방식으로 전달할 수 있는 크리에이터들이 가져갈 것이라고 생각합니다.
 
-그는 예상이 두 배 빗나가 화이트칼라는 4년, 블루칼라는 6년이 걸리더라도 세상은 완전히 달라질 것이라며, “과거 어떤 기술과도 비교가 무의미하며, 굳이 견주자면 호모 사피엔스의 진화와 다른 종의 관계 정도뿐”이라고 강조했습니다.</description><pubDate>Sat, 12 Dec 2026 22:30:35 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg3YYWDE9Ye</guid></item><item><title>풀영상 :
-https://www.youtube.com/watch?v=AMhMZsPBm-g</title><link>https://www.threads.net/@choi.openai/post/Dg3YZ9hk5Tg</link><description>풀영상 :
-https://www.youtube.com/watch?v=AMhMZsPBm-g</description><pubDate>Sat, 12 Dec 2026 22:30:48 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg3YZ9hk5Tg</guid></item><item><title>이제 RAM 2GB의 저가형 스마트폰에서도 인터넷 연결 없이 실시간 음성 인식과 번역이 가능합니다.
+결국 퍼스널 브랜딩을 넘어 자신만의 세계관과 정체성을 구축하는 페르소나 브랜딩까지 해야 하는 시점이 올 겁니다.
 
-VoxNexus가 영어 24M, 중국어 2...</title><link>https://www.threads.net/@choi.openai/post/Dg3OB6pE4Rc</link><description>이제 RAM 2GB의 저가형 스마트폰에서도 인터넷 연결 없이 실시간 음성 인식과 번역이 가능합니다.
+지금부터라도 크리에이터가 되세요.
 
-VoxNexus가 영어 24M, 중국어 28M 규모의 음성 인식 모델과 631M 규모의 번역 모델을 공개했습니다.
+무엇이든 생산하고, 기록하고, 사람들에게 전달해 보세요.
 
-영어 음성 인식 모델은 약 34배 큰 Whisper large-v3-turbo보다 낮은 단어 오류율을 기록했는데요.
-
-번역 모델은 346MiB 용량으로 33개 언어 및 표기 변형을 지원합니다.
-
-서버 비용과 개인정보 유출 부담을 줄일 수 있어 스마트폰이나 스마트 글래스에 활용하기 좋겠네요.</description><pubDate>Sat, 12 Dec 2026 21:00:08 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg3OB6pE4Rc</guid></item><item><title>공식 발표:
-
-https://voxnexus.ai/blog/on-device-open-weight-models</title><link>https://www.threads.net/@choi.openai/post/Dg3OD0vk-pV</link><description>공식 발표:
-
-https://voxnexus.ai/blog/on-device-open-weight-models</description><pubDate>Sat, 12 Dec 2026 21:00:24 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg3OD0vk-pV</guid></item><item><title>단 0.8B 규모의 AI 모델로 컴퓨터를 직접 조작할 수 있게 됐습니다.
-
-Steelman Labs가 마우스 조작에 특화된 Dexter-1을 공...</title><link>https://www.threads.net/@choi.openai/post/Dg3DxUDDmjz</link><description>단 0.8B 규모의 AI 모델로 컴퓨터를 직접 조작할 수 있게 됐습니다.
-
-Steelman Labs가 마우스 조작에 특화된 Dexter-1을 공개했는데요.
-
-화면 이미지와 명령을 입력받아 텍스트 대신 마우스의 다음 행동을 예측합니다.
-
-GPT-6.2 Sol이 작업 계획을 세우고 Dexter-1이 마우스를 조작하는 방식으로 HardBench에서 92.1%의 정확도를 기록했습니다.
-
-Claude Fable 5.2와 비슷한 정확도에 3배 이상 빠른 속도라고 합니다.
-
-모델 가중치가 공개되어 로컬 환경에서도 실행 가능합니다.</description><pubDate>Sat, 12 Dec 2026 19:30:29 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg3DxUDDmjz</guid></item><item><title>허깅페이스 :
-https://huggingface.co/SteelmanLabs/Dexter-1-0.8B</title><link>https://www.threads.net/@choi.openai/post/Dg3Dy7Djrv9</link><description>허깅페이스 :
-https://huggingface.co/SteelmanLabs/Dexter-1-0.8B</description><pubDate>Sat, 12 Dec 2026 19:30:42 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg3Dy7Djrv9</guid></item></channel></rss>
+자신의 생각을 세상에 확산시킬 수 있는 능력이 앞으로 가장 강력한 경쟁력 중 하나가 될 것입니다.</description><pubDate>Sun, 13 Dec 2026 02:30:07 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg3zyzVgb-_</guid></item></channel></rss>
