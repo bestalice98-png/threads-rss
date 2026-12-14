@@ -1,5 +1,53 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Sun, 13 Dec 2026 23:30:23 +0000</lastBuildDate><item><title>AI 에이전트가 Blender를 효율적으로 제어할 수 있도록 설계된 Baku가 공개되었습니다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Mon, 14 Dec 2026 05:22:12 +0000</lastBuildDate><item><title>정말 읽을 가치가 높은 글입니다.
+
+오픈AI에서 Sora를 연구했던 가브리엘 피터슨이 지금까지 AI에게 쓴 프롬프트를 전부 AI에게 다시 읽혀,...</title><link>https://www.threads.net/@choi.openai/post/Dg6cBehj-qo</link><description>정말 읽을 가치가 높은 글입니다.
+
+오픈AI에서 Sora를 연구했던 가브리엘 피터슨이 지금까지 AI에게 쓴 프롬프트를 전부 AI에게 다시 읽혀, 그 안의 요령을 마스터 프롬프트 하나로 모았는데요.
+
+AI로 고칠수록 꼬여 가는 프로젝트를 되살리는 9단계 원칙과 함께 엮어 볼 연구까지 정리했습니다 🧵</description><pubDate>Mon, 14 Dec 2026 03:00:08 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg6cBehj-qo</guid></item><item><title>1/ 오픈AI에서 Sora를 연구하다 올해 AI 에이전트 회사 Energy를 차린 가브리엘 피터슨이 12월 10일 '마스터 프롬프트(바이브 코딩...</title><link>https://www.threads.net/@choi.openai/post/Dg6cCRVj-LX</link><description>1/ 오픈AI에서 Sora를 연구하다 올해 AI 에이전트 회사 Energy를 차린 가브리엘 피터슨이 12월 10일 '마스터 프롬프트(바이브 코딩한 프로젝트를 고치는 법)'라는 장문을 올렸습니다.
+
+지금까지 AI에게 쓴 프롬프트를 전부 AI에게 다시 읽힌 뒤, 그 안에 쌓인 요령을 프롬프트 하나로 모은 글인데요.
+
+그는 이 프롬프트로 프로젝트를 v2로 다시 만들면 복잡도가 10분의 1로 줄고 작업도 훨씬 빨라진다고 적었습니다.
+
+의도 파악부터 첫 답변 형식까지 9개 단락으로 이뤄졌고, 코드와 연구, 문서, 발표 자료, 거래까지 어떤 프로젝트에도 쓸 수 있다고 했습니다.</description><pubDate>Mon, 14 Dec 2026 03:00:14 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg6cCRVj-LX</guid></item><item><title>2/ 피터슨이 꼽은 문제의 출발점은 AI와 일하는 방식 자체입니다.
+
+무언가를 요청하면 추가되고, 어딘가 고장 나면 그 위에 패치가 붙고, 이 ...</title><link>https://www.threads.net/@choi.openai/post/Dg6cDNiD34u</link><description>2/ 피터슨이 꼽은 문제의 출발점은 AI와 일하는 방식 자체입니다.
+
+무언가를 요청하면 추가되고, 어딘가 고장 나면 그 위에 패치가 붙고, 이 과정이 계속 반복되는데요. 단계마다 그럴듯해 보여도 아무도 전체를 내려다보지 않으니, 시간이 지나면 예전 코드가 왜 있는지 모두 잊게 됩니다.
+
+그래서 그는 프로젝트의 핵심 구조와 데이터가 지나치게 복잡하거나 지금 목적과 어긋나 있고, 아무도 의심하지 않은 패치가 겹겹이 쌓여 있다고 일단 가정하라고 합니다.
+
+앤트로픽이 12월 9일 공개한 연구를 보면 AI도 같은 쪽으로 움직였습니다.
+
+외부 개발자들의 Claude Code 세션에서 Claude는 5번에 1번 넘게 새 규칙을 추가했지만, 규칙을 지운 세션은 100번에 1번 정도였습니다.</description><pubDate>Mon, 14 Dec 2026 03:00:22 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg6cDNiD34u</guid></item><item><title>3/ 이 프롬프트를 어떻게 읽어야 하는지도 글 안에 적혀 있습니다.
+
+피터슨은 의도는 넓고 지시는 그 공간을 가리키는 작은 화살표일 뿐이라며, ...</title><link>https://www.threads.net/@choi.openai/post/Dg6cEKaD9gl</link><description>3/ 이 프롬프트를 어떻게 읽어야 하는지도 글 안에 적혀 있습니다.
+
+피터슨은 의도는 넓고 지시는 그 공간을 가리키는 작은 화살표일 뿐이라며, 딱딱한 규칙을 하나 줄 때마다 IQ가 10씩 떨어지니 체크리스트로 받아들이지 말라고 했는데요.
+
+목표는 결과물을 본 그가 "이제 알겠다, 훨씬 단순하고 내가 원하던 것에 훨씬 가깝다"고 느끼고, "이건 생각 못 했네"라고 감탄하는 것입니다.
+
+실제로 Claude Code는 Opus 5와 Fable 5에 맞춰 시스템 프롬프트의 80% 이상을 지웠는데, 코딩 평가 점수는 떨어지지 않았습니다.
+
+"주석은 웬만하면 달지 마라"던 규칙도 주변 코드의 주석 밀도와 이름 짓기에 맞추라는 한 문장으로 바뀌었습니다.</description><pubDate>Mon, 14 Dec 2026 03:00:30 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg6cEKaD9gl</guid></item><item><title>Astra가 만들어주고 있는 GTA 수원입니다.
+지속모드로 작동하면서 디테일을 계속 다듬고 수정하고 있는 중인데 완성되면 어떤 모습일지 정말 기...</title><link>https://www.threads.net/@choi.openai/post/Dg6PANtiWNp</link><description>Astra가 만들어주고 있는 GTA 수원입니다.
+지속모드로 작동하면서 디테일을 계속 다듬고 수정하고 있는 중인데 완성되면 어떤 모습일지 정말 기대되네요.</description><pubDate>Mon, 14 Dec 2026 01:09:57 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg6PANtiWNp</guid></item><item><title>개인 기기에 최적화된 무검열(Uncensored) AI 모델을 자동으로 설치해 주는 오픈소스 프로젝트가 공개됐습니다.
+
+all-uncensore...</title><link>https://www.threads.net/@choi.openai/post/Dg6HduAk98c</link><description>개인 기기에 최적화된 무검열(Uncensored) AI 모델을 자동으로 설치해 주는 오픈소스 프로젝트가 공개됐습니다.
+
+all-uncensored-ai라는 프로젝트인데요.
+
+GPU, RAM, 저장 공간을 분석해 실행 가능한 모델을 추천하고 설치부터 최적화까지 자동으로 진행합니다.
+
+하드웨어에 따라 컨텍스트 길이도 8K~64K로 설정해 줍니다.
+
+Windows, macOS, Linux를 지원하며 아이폰과 안드로이드용 모델도 추천받을 수 있습니다.
+
+설치 후에는 인터넷 연결이나 API 비용 없이 이용 가능합니다.</description><pubDate>Mon, 14 Dec 2026 00:00:29 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg6HduAk98c</guid></item><item><title>깃허브 :
+https://github.com/51bodila/all-uncensored-ai</title><link>https://www.threads.net/@choi.openai/post/Dg6HfddE7m9</link><description>깃허브 :
+https://github.com/51bodila/all-uncensored-ai</description><pubDate>Mon, 14 Dec 2026 00:00:43 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg6HfddE7m9</guid></item><item><title>AI 에이전트가 Blender를 효율적으로 제어할 수 있도록 설계된 Baku가 공개되었습니다.
 
 AI 에이전트가 Python 대신 Psychos...</title><link>https://www.threads.net/@choi.openai/post/Dg59LCMDRJg</link><description>AI 에이전트가 Blender를 효율적으로 제어할 수 있도록 설계된 Baku가 공개되었습니다.
 
@@ -9,12 +57,4 @@ Blender를 실행 상태로 유지하면서 작업 상태를 저장하고, 원�
 
 첨부된 영상 역시 Baku를 활용해 제작했다고 합니다.</description><pubDate>Sun, 13 Dec 2026 22:30:33 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg59LCMDRJg</guid></item><item><title>주소 :
 https://anoma.ly</title><link>https://www.threads.net/@choi.openai/post/Dg59MVQjT5Z</link><description>주소 :
-https://anoma.ly</description><pubDate>Sun, 13 Dec 2026 22:30:44 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg59MVQjT5Z</guid></item><item><title>앤트로픽 CEO 다리오 아모데이(Dario Amodei)는 AI 기술의 등장은 불가피하지만, 일자리 대체 같은 부작용까지 정해진 결말은 아니라고...</title><link>https://www.threads.net/@choi.openai/post/Dg5eR5egfvn</link><description>앤트로픽 CEO 다리오 아모데이(Dario Amodei)는 AI 기술의 등장은 불가피하지만, 일자리 대체 같은 부작용까지 정해진 결말은 아니라고 강조했습니다.
-
-노동시장은 탄력적이지만 완벽히 탄력적이지는 않기 때문에, 충격의 크기는 기술 자체보다 사회가 적응할 시간에 좌우된다는 진단입니다.
-
-최전선 개발 속도를 조절하면 사람들이 변화에 대응할 여유가 생겨 전환이 훨씬 완만해질 수 있다고 설명했습니다.
-
-그는 “우리의 목표는 사람들을 실업자로 만드는 것이 아니라, 가능한 위험을 경고하고 그 위험을 최소화하거나 피하는 방식으로 기술을 만드는 것”이라고 밝혔습니다.</description><pubDate>Sun, 13 Dec 2026 18:00:36 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg5eR5egfvn</guid></item><item><title>풀영상 :
-https://www.youtube.com/watch?v=owfR2IAV-dk</title><link>https://www.threads.net/@choi.openai/post/Dg5eTW6ASUT</link><description>풀영상 :
-https://www.youtube.com/watch?v=owfR2IAV-dk</description><pubDate>Sun, 13 Dec 2026 18:00:48 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg5eTW6ASUT</guid></item><item><title>Astra가 만들어준 원피스 정상결전</title><link>https://www.threads.net/@choi.openai/post/Dg5JpIniMkW</link><description>Astra가 만들어준 원피스 정상결전</description><pubDate>Sun, 13 Dec 2026 15:00:17 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg5JpIniMkW</guid></item><item><title>와.. 이거 진짜 Astra가 만든겁니다..</title><link>https://www.threads.net/@choi.openai/post/Dg4_XGIiI5F</link><description>와.. 이거 진짜 Astra가 만든겁니다..</description><pubDate>Sun, 13 Dec 2026 13:30:26 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg4_XGIiI5F</guid></item><item><title>아.. 3개월전 이랬는데.. :</title><link>https://www.threads.net/@choi.openai/post/Dg5IxEzIy14</link><description>아.. 3개월전 이랬는데.. :</description><pubDate>Sun, 13 Dec 2026 14:52:37 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg5IxEzIy14</guid></item></channel></rss>
+https://anoma.ly</description><pubDate>Sun, 13 Dec 2026 22:30:44 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg59MVQjT5Z</guid></item></channel></rss>
