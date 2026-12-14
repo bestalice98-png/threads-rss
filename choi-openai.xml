@@ -1,60 +1,88 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Mon, 14 Dec 2026 05:22:12 +0000</lastBuildDate><item><title>정말 읽을 가치가 높은 글입니다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Mon, 14 Dec 2026 12:39:40 +0000</lastBuildDate><item><title>GPT-6.3 Astra가 출시된 지 3일밖에 지나지 않았습니다.
 
-오픈AI에서 Sora를 연구했던 가브리엘 피터슨이 지금까지 AI에게 쓴 프롬프트를 전부 AI에게 다시 읽혀,...</title><link>https://www.threads.net/@choi.openai/post/Dg6cBehj-qo</link><description>정말 읽을 가치가 높은 글입니다.
+그런데 매일 이전 사례들을 뛰어넘는 결과물들이 쏟아지고 있습니다.
 
-오픈AI에서 Sora를 연구했던 가브리엘 피터슨이 지금까지 AI에게 쓴 프롬프트를 전부 AI에게 다시 읽혀, 그 안의 요령을 마스터 프롬프트 하나로 모았는데요.
+특히 A...</title><link>https://www.threads.net/@choi.openai/post/Dg7W6jAo_fw</link><description>GPT-6.3 Astra가 출시된 지 3일밖에 지나지 않았습니다.
 
-AI로 고칠수록 꼬여 가는 프로젝트를 되살리는 9단계 원칙과 함께 엮어 볼 연구까지 정리했습니다 🧵</description><pubDate>Mon, 14 Dec 2026 03:00:08 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg6cBehj-qo</guid></item><item><title>1/ 오픈AI에서 Sora를 연구하다 올해 AI 에이전트 회사 Energy를 차린 가브리엘 피터슨이 12월 10일 '마스터 프롬프트(바이브 코딩...</title><link>https://www.threads.net/@choi.openai/post/Dg6cCRVj-LX</link><description>1/ 오픈AI에서 Sora를 연구하다 올해 AI 에이전트 회사 Energy를 차린 가브리엘 피터슨이 12월 10일 '마스터 프롬프트(바이브 코딩한 프로젝트를 고치는 법)'라는 장문을 올렸습니다.
+그런데 매일 이전 사례들을 뛰어넘는 결과물들이 쏟아지고 있습니다.
 
-지금까지 AI에게 쓴 프롬프트를 전부 AI에게 다시 읽힌 뒤, 그 안에 쌓인 요령을 프롬프트 하나로 모은 글인데요.
+특히 AI에게 몇 시간에서 24시간까지 작업을 맡기는 사람들이 늘어나면서 결과물의 규모와 완성도가 달라지고 있는데요.
 
-그는 이 프롬프트로 프로젝트를 v2로 다시 만들면 복잡도가 10분의 1로 줄고 작업도 훨씬 빨라진다고 적었습니다.
+오늘도 새롭게 등장한 놀라운 활용 사례들을 정리했습니다🧵</description><pubDate>Mon, 14 Dec 2026 11:34:44 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg7W6jAo_fw</guid></item><item><title>1/ 오픈AI의 GPT-6.3 Astra에 자동차 소음만 들려주고 고장 원인을 진단한 사례가 공개됐습니다.
 
-의도 파악부터 첫 답변 형식까지 9개 단락으로 이뤄졌고, 코드와 연구, 문서, 발표 자료, 거래까지 어떤 프로젝트에도 쓸 수 있다고 했습니다.</description><pubDate>Mon, 14 Dec 2026 03:00:14 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg6cCRVj-LX</guid></item><item><title>2/ 피터슨이 꼽은 문제의 출발점은 AI와 일하는 방식 자체입니다.
+등속조인트(CV Joint)의 마모...</title><link>https://www.threads.net/@choi.openai/post/Dg7V-a0DLTS</link><description>1/ 오픈AI의 GPT-6.3 Astra에 자동차 소음만 들려주고 고장 원인을 진단한 사례가 공개됐습니다.
 
-무언가를 요청하면 추가되고, 어딘가 고장 나면 그 위에 패치가 붙고, 이 ...</title><link>https://www.threads.net/@choi.openai/post/Dg6cDNiD34u</link><description>2/ 피터슨이 꼽은 문제의 출발점은 AI와 일하는 방식 자체입니다.
+등속조인트(CV Joint)의 마모를 정확히 찾아내고, 고장 부품과 소음 발생 원리를 3D 모델로 구현했습니다. 추가 테스트에서도 5건 중 4건의 고장 원인을 정확히 진단했습니다.
 
-무언가를 요청하면 추가되고, 어딘가 고장 나면 그 위에 패치가 붙고, 이 과정이 계속 반복되는데요. 단계마다 그럴듯해 보여도 아무도 전체를 내려다보지 않으니, 시간이 지나면 예전 코드가 왜 있는지 모두 잊게 됩니다.
+x@atareh</description><pubDate>Mon, 14 Dec 2026 11:34:49 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg7V-a0DLTS</guid></item><item><title>2/ 오픈AI의 GPT-6.3 Astra를 활용해 영화 속 장면을 3D 공간으로 재현하고 VR로 체험하는 사례가 공개됐습니다.
 
-그래서 그는 프로젝트의 핵심 구조와 데이터가 지나치게 복잡하거나 지금 목적과 어긋나 있고, 아무도 의심하지 않은 패치가 겹겹이 쌓여 있다고 일단 가정하라고 합니다.
+영화 속 공간에...</title><link>https://www.threads.net/@choi.openai/post/Dg7WCaDDTvD</link><description>2/ 오픈AI의 GPT-6.3 Astra를 활용해 영화 속 장면을 3D 공간으로 재현하고 VR로 체험하는 사례가 공개됐습니다.
 
-앤트로픽이 12월 9일 공개한 연구를 보면 AI도 같은 쪽으로 움직였습니다.
+영화 속 공간에 직접 들어가 자유롭게 돌아다니거나 기존 장면을 새롭게 재구성할 수 있으며, 제작자는 다양한 영화에 적용할 수 있는 제작 방법을 공개할 예정입니다.
 
-외부 개발자들의 Claude Code 세션에서 Claude는 5번에 1번 넘게 새 규칙을 추가했지만, 규칙을 지운 세션은 100번에 1번 정도였습니다.</description><pubDate>Mon, 14 Dec 2026 03:00:22 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg6cDNiD34u</guid></item><item><title>3/ 이 프롬프트를 어떻게 읽어야 하는지도 글 안에 적혀 있습니다.
+x@h4nkdog</description><pubDate>Mon, 14 Dec 2026 11:34:57 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg7WCaDDTvD</guid></item><item><title>3/ 오픈AI의 GPT-6.3 Astra를 활용해 24시간 동안 14억 토큰을 소모하며 영화 '유랑지구 2'의 우주 엘리베이터를 재현했습니다.
+...</title><link>https://www.threads.net/@choi.openai/post/Dg7WHXkjhLO</link><description>3/ 오픈AI의 GPT-6.3 Astra를 활용해 24시간 동안 14억 토큰을 소모하며 영화 '유랑지구 2'의 우주 엘리베이터를 재현했습니다.
 
-피터슨은 의도는 넓고 지시는 그 공간을 가리키는 작은 화살표일 뿐이라며, ...</title><link>https://www.threads.net/@choi.openai/post/Dg6cEKaD9gl</link><description>3/ 이 프롬프트를 어떻게 읽어야 하는지도 글 안에 적혀 있습니다.
+이미지·영상 생성 AI 없이 코드만으로 지상부터 우주정거장까지 3D 공간을 구축했으며, 3,600프레임으로 구성된 150초 분량의 4K 원테이크 영상을 제작했습니다.
 
-피터슨은 의도는 넓고 지시는 그 공간을 가리키는 작은 화살표일 뿐이라며, 딱딱한 규칙을 하나 줄 때마다 IQ가 10씩 떨어지니 체크리스트로 받아들이지 말라고 했는데요.
+x@Khazix0918</description><pubDate>Mon, 14 Dec 2026 11:35:06 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg7WHXkjhLO</guid></item><item><title>바이브 코딩을 시작하려는 분께 꼭 권하고 싶은 내용입니다.
 
-목표는 결과물을 본 그가 "이제 알겠다, 훨씬 단순하고 내가 원하던 것에 훨씬 가깝다"고 느끼고, "이건 생각 못 했네"라고 감탄하는 것입니다.
+"아무것도 모르는게 장점이다"
 
-실제로 Claude Code는 Opus 5와 Fable 5에 맞춰 시스템 프롬프트의 80% 이상을 지웠는데, 코딩 평가 점수는 떨어지지 않았습니다.
+코딩을 전혀 모르는 스트리머 xQc가 며칠째 방송에...</title><link>https://www.threads.net/@choi.openai/post/Dg7MIS4jwaJ</link><description>바이브 코딩을 시작하려는 분께 꼭 권하고 싶은 내용입니다.
 
-"주석은 웬만하면 달지 마라"던 규칙도 주변 코드의 주석 밀도와 이름 짓기에 맞추라는 한 문장으로 바뀌었습니다.</description><pubDate>Mon, 14 Dec 2026 03:00:30 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg6cEKaD9gl</guid></item><item><title>Astra가 만들어주고 있는 GTA 수원입니다.
-지속모드로 작동하면서 디테일을 계속 다듬고 수정하고 있는 중인데 완성되면 어떤 모습일지 정말 기...</title><link>https://www.threads.net/@choi.openai/post/Dg6PANtiWNp</link><description>Astra가 만들어주고 있는 GTA 수원입니다.
-지속모드로 작동하면서 디테일을 계속 다듬고 수정하고 있는 중인데 완성되면 어떤 모습일지 정말 기대되네요.</description><pubDate>Mon, 14 Dec 2026 01:09:57 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg6PANtiWNp</guid></item><item><title>개인 기기에 최적화된 무검열(Uncensored) AI 모델을 자동으로 설치해 주는 오픈소스 프로젝트가 공개됐습니다.
+"아무것도 모르는게 장점이다"
 
-all-uncensore...</title><link>https://www.threads.net/@choi.openai/post/Dg6HduAk98c</link><description>개인 기기에 최적화된 무검열(Uncensored) AI 모델을 자동으로 설치해 주는 오픈소스 프로젝트가 공개됐습니다.
+코딩을 전혀 모르는 스트리머 xQc가 며칠째 방송에서 AI로 게임을 만들자, Claude Code를 만들다 오픈AI로 옮긴 타리크와 리액트 컴파일러를 만든 SpaceXSI의 로런 탄이 디스코드 통화로 들어와 1시간 넘게 코칭했는데요.
 
-all-uncensored-ai라는 프로젝트인데요.
+두 사람이 알려 준 프롬프트 팁 11가지를 정리했습니다 🧵</description><pubDate>Mon, 14 Dec 2026 10:00:29 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg7MIS4jwaJ</guid></item><item><title>1/ 해외 스트리머 xQc는 12월 8일부터 코딩을 모르는 채로 방송에서 AI로 게임을 만들고 있습니다.
 
-GPU, RAM, 저장 공간을 분석해 실행 가능한 모델을 추천하고 설치부터 최적화까지 자동으로 진행합니다.
+처음에는 Claude Code로 로블...</title><link>https://www.threads.net/@choi.openai/post/Dg7HaUHoHxd</link><description>1/ 해외 스트리머 xQc는 12월 8일부터 코딩을 모르는 채로 방송에서 AI로 게임을 만들고 있습니다.
 
-하드웨어에 따라 컨텍스트 길이도 8K~64K로 설정해 줍니다.
+처음에는 Claude Code로 로블록스 게임을 만들었고, 지금은 Codex와 GPT-6.3 Astra로 공포 게임과 언덕 오르기 레이싱 같은 언리얼 엔진 게임 여러 개를 동시에 만들고 있는데요.
 
-Windows, macOS, Linux를 지원하며 아이폰과 안드로이드용 모델도 추천받을 수 있습니다.
+13일 방송에는 Claude Code를 만들다 오픈AI로 옮긴 타리크(Thariq)와 리액트 컴파일러를 만들고 지금은 SpaceXSI에서 Grok Bot을 만드는 로런 탄(Lauren Tan, 포테이토)이 통화로 들어왔습니다.
 
-설치 후에는 인터넷 연결이나 API 비용 없이 이용 가능합니다.</description><pubDate>Mon, 14 Dec 2026 00:00:29 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg6HduAk98c</guid></item><item><title>깃허브 :
-https://github.com/51bodila/all-uncensored-ai</title><link>https://www.threads.net/@choi.openai/post/Dg6HfddE7m9</link><description>깃허브 :
-https://github.com/51bodila/all-uncensored-ai</description><pubDate>Mon, 14 Dec 2026 00:00:43 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg6HfddE7m9</guid></item><item><title>AI 에이전트가 Blender를 효율적으로 제어할 수 있도록 설계된 Baku가 공개되었습니다.
+타리크는 처음 소프트웨어를 만드는 사람들이 자주 길을 잃는다며, 로런은 어떻게 만들지를 알려 주고 자신은 상담사처럼 무엇을 만들고 싶은지 묻겠다고 역할을 나눴습니다.</description><pubDate>Mon, 14 Dec 2026 10:00:35 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg7HaUHoHxd</guid></item><item><title>2/ 첫 번째 팁은 모르는 용어부터 AI에게 물어보라는 겁니다.
 
-AI 에이전트가 Python 대신 Psychos...</title><link>https://www.threads.net/@choi.openai/post/Dg59LCMDRJg</link><description>AI 에이전트가 Blender를 효율적으로 제어할 수 있도록 설계된 Baku가 공개되었습니다.
+공포 게임 그래픽이 마음에 들지 않는다는 xQc에게 로런 탄은 참고 이미지를 ...</title><link>https://www.threads.net/@choi.openai/post/Dg7HbN-j72j</link><description>2/ 첫 번째 팁은 모르는 용어부터 AI에게 물어보라는 겁니다.
 
-AI 에이전트가 Python 대신 Psychoscript라는 전용 언어를 사용해 GUI 없이 Blender를 제어하는 방식인데요.
+공포 게임 그래픽이 마음에 들지 않는다는 xQc에게 로런 탄은 참고 이미지를 더 주고 그대로 재현해 보라고 한 뒤, "나 그래픽 용어를 잘 몰라, 알려 줘"라고 말해 보라고 했습니다.
 
-Blender를 실행 상태로 유지하면서 작업 상태를 저장하고, 원하는 시점으로 정확하게 되돌릴 수 있어 반복적인 수정 작업에 용이합니다.
+용어 뜻을 들은 다음에 원하는 걸 설명하면 된다는 거죠.
+xQc는 이걸 뭘 모르는지도 모르는 더닝-크루거 효과에 빗댔는데요.
+타리크도 앤트로픽 시절 공개한 가이드에서 낯선 일을 시작할 때 Claude에게 "내가 놓친 모르는 것들을 찾아서 설명해 줘"라고 먼저 시킨다고 적었습니다.
 
-첨부된 영상 역시 Baku를 활용해 제작했다고 합니다.</description><pubDate>Sun, 13 Dec 2026 22:30:33 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg59LCMDRJg</guid></item><item><title>주소 :
-https://anoma.ly</title><link>https://www.threads.net/@choi.openai/post/Dg59MVQjT5Z</link><description>주소 :
-https://anoma.ly</description><pubDate>Sun, 13 Dec 2026 22:30:44 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg59MVQjT5Z</guid></item></channel></rss>
+앤트로픽 사내에서 유행한 그의 ELI5 스킬도 아무것도 모르는 사람에게 설명하듯 그림 한 장으로 풀어 주는 도구였습니다.</description><pubDate>Mon, 14 Dec 2026 10:00:41 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg7HbN-j72j</guid></item><item><title>3/ 두 번째 팁은 참고 이미지를 주고 지속 모드로 돌리라는 겁니다.
+
+커뮤니티에 올라오는 Astra 작품이 실제로 가능하냐고 묻자 로런 탄은 ...</title><link>https://www.threads.net/@choi.openai/post/Dg7Hb0hjbOv</link><description>3/ 두 번째 팁은 참고 이미지를 주고 지속 모드로 돌리라는 겁니다.
+
+커뮤니티에 올라오는 Astra 작품이 실제로 가능하냐고 묻자 로런 탄은 마음에 드는 참고 이미지를 넣고 "그래픽 품질이 이거랑 똑같아질 때까지 멈추지 마"라고 지시하라고 했습니다.
+
+이미지 한 장으로 한국 MMO 로스트아크를 똑같이 재현한 사례도 봤다고 했는데요.
+Astra의 지속 작업 모드는 요청 하나에 몇 시간, 길게는 하루 넘게 매달리며 시도마다 배운 점을 다음 시도에 반영합니다.
+
+저도 이 모드로 'GTA 수원'을 만들고 있는데, Astra가 오픈스트리트맵과 공식 사이트를 직접 보며 구현하고 있습니다.</description><pubDate>Mon, 14 Dec 2026 10:00:47 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg7Hb0hjbOv</guid></item><item><title>오픈AI가 진짜 퍼주고 있습니다..
+
+SemiAnalysis가 GPT-6.3 Astra의 사용량을 측정한 결과, 월 $200의 ChatGPT P...</title><link>https://www.threads.net/@choi.openai/post/Dg7FSqYDe5c</link><description>오픈AI가 진짜 퍼주고 있습니다..
+
+SemiAnalysis가 GPT-6.3 Astra의 사용량을 측정한 결과, 월 $200의 ChatGPT Pro에서 API 비용으로 환산하면 월 $10,474에 달하는 사용량을 제공한다고 합니다.
+
+구독료의 약 52배에 달하는 수준인데요.
+
+기존 GPT-6.2 Astra의 $3,538에서 약 3배 증가했으며, Google AI Ultra의 Gemini 4 Neon($10,436), Claude Ultra의 Opus 5.5($11,726)와 비슷한 수준입니다.
+
+토큰 효율과 성능까지 고려한다면, 현시점 압도적인 1위가 맞습니다.
+
+물론 최대 사용량을 API 가격으로 환산한 수치이지만, 정말 많이 퍼주고 있네요.</description><pubDate>Mon, 14 Dec 2026 09:00:44 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg7FSqYDe5c</guid></item><item><title>유튜브 시장도 정말 많이 달라질 것 같습니다.
+
+해외 스트리머 xQc가 웹캠으로 직접 구르는 모습을 촬영하고 Codex에 전달했더니, 몇 분 만...</title><link>https://www.threads.net/@choi.openai/post/Dg6-bDIiFOd</link><description>유튜브 시장도 정말 많이 달라질 것 같습니다.
+
+해외 스트리머 xQc가 웹캠으로 직접 구르는 모습을 촬영하고 Codex에 전달했더니, 몇 분 만에 게임 캐릭터의 구르기 애니메이션이 구현되었습니다.
+
+이제는 모션 그래픽이나 애니메이션도 원하는 동작을 직접 녹화해 AI에 전달하는 것만으로 제작할 수 있게 되는 건데요.
+
+복잡한 편집 기술이나 소프트웨어 사용법을 익히지 않아도 머릿속으로 구상한 연출을 직접 구현할 수 있는 시대가 오고 있습니다.
+
+콘텐츠 제작의 진입장벽이 정말 빠르게 낮아지고 있네요.</description><pubDate>Mon, 14 Dec 2026 08:00:43 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg6-bDIiFOd</guid></item><item><title>파트2 :</title><link>https://www.threads.net/@choi.openai/post/Dg7NRitFA-0</link><description>파트2 :</description><pubDate>Mon, 14 Dec 2026 10:10:51 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg7NRitFA-0</guid></item></channel></rss>
