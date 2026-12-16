@@ -1,76 +1,100 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Wed, 16 Dec 2026 11:07:27 +0000</lastBuildDate><item><title>QuiverAI가 새 벡터 모델 Arrow 2.5를 공개했습니다.
-더 선명하고 빠른 SVG 생성에 초점을 맞췄고, 특히 아이콘 세트를 한 가지 ...</title><link>https://www.threads.net/@choi.openai/post/DhAZGYOkaJe</link><description>QuiverAI가 새 벡터 모델 Arrow 2.5를 공개했습니다.
-더 선명하고 빠른 SVG 생성에 초점을 맞췄고, 특히 아이콘 세트를 한 가지 스타일로 일관되게 만드는 기능을 강하게 밀고 있습니다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Wed, 16 Dec 2026 18:40:06 +0000</lastBuildDate><item><title>이제 Google Workspace 계정으로도 구글의 AI 코딩 에이전트 Antigravity 유료 플랜을 구독할 수 있습니다.
 
-복잡한 작업용으로는 Telos도 함께 소개했는데, 더 정교한 디테일과 질감 표현에 초점을 둔 버전이라고 합니다.
+기존에는 업무...</title><link>https://www.threads.net/@choi.openai/post/DhBMqibgjjT</link><description>이제 Google Workspace 계정으로도 구글의 AI 코딩 에이전트 Antigravity 유료 플랜을 구독할 수 있습니다.
 
-또한 SVG를 그대로 쓰는 것뿐 아니라 React 컴포넌트, CLI, MCP까지 연결해 바로 제품 워크플로에 넣을 수 있게 만든 점도 인상적입니다.
+기존에는 업무용 계정에서 유료 플랜을 구독하는 데 제약이 있었는데요.
 
-오늘 기준으로는 24시간 무료, 일반 사용자도 아이콘 최대 25개까지 생성 가능하다고 합니다.</description><pubDate>Wed, 16 Dec 2026 10:30:02 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhAZGYOkaJe</guid></item><item><title>블로그 :
-https://quiver.ai/blog/introducing-arrow-2-5-and-icons/</title><link>https://www.threads.net/@choi.openai/post/DhAZHfYkQKE</link><description>블로그 :
-https://quiver.ai/blog/introducing-arrow-2-5-and-icons/</description><pubDate>Wed, 16 Dec 2026 10:30:11 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhAZHfYkQKE</guid></item><item><title>ElevenLabs가 AI 더빙 모델 Eleven Dubbing v2.5를 공개했습니다.
+이번 업데이트를 통해 별도의 개인 구글 계정 없이도 유료 플랜에 가입하고, Gemini Neon을 더 높은 사용량 한도로 이용할 수 있습니다.
 
-기존 화자의 목소리와 감정, 말투를 유지하면서 90개...</title><link>https://www.threads.net/@choi.openai/post/DhAO3_SABBG</link><description>ElevenLabs가 AI 더빙 모델 Eleven Dubbing v2.5를 공개했습니다.
+기업과 개발팀의 Antigravity 도입도 한층 수월해질 것으로 보입니다.</description><pubDate>Wed, 16 Dec 2026 18:00:36 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhBMqibgjjT</guid></item><item><title>🚨 속보) 구글이 보안 전용 모델 Gemini Titanium을 공개했습니다.
 
-기존 화자의 목소리와 감정, 말투를 유지하면서 90개 이상의 언어로 영상을 더빙할 수 있으며, 이제는 노래까지 다른 언어로 더빙할 수 있는데요.
+다른 AI 에이전트가 370시간 넘게 뒤지고도 심각한 문제를 하...</title><link>https://www.threads.net/@choi.openai/post/DhBC16jHUy_</link><description>🚨 속보) 구글이 보안 전용 모델 Gemini Titanium을 공개했습니다.
 
-기존 v2 대비 단어 오류율은 60%, 더빙 누락은 64%, 음성 중복은 96% 감소했다고 합니다.
+다른 AI 에이전트가 370시간 넘게 뒤지고도 심각한 문제를 하나도 찾지 못한 시스템을 15분 만에 뚫었고, 크롬에서는 알려지지 않았던 취약점 140개를 찾았는데요.
 
-이미 Vimeo, Monday.com, eToro 등이 영상과 광고의 현지화에 활용하고 있으며, ElevenCreative와 API를 통해 이용할 수 있습니다.
+일반에는 열지 않는 구글의 사이버 보안 전용 모델을 정리했습니다 🧵</description><pubDate>Wed, 16 Dec 2026 16:35:56 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhBC16jHUy_</guid></item><item><title>1/ 구글이 사이버 보안 전용 모델 Gemini Titanium을 공개했습니다.
 
-영상뿐만 아니라 음악 콘텐츠의 언어 장벽도 빠르게 사라지고 있네요.</description><pubDate>Wed, 16 Dec 2026 09:00:41 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhAO3_SABBG</guid></item><item><title>내용 :
-https://elevenlabs.io/blog/eleven-dubbing-v2-5</title><link>https://www.threads.net/@choi.openai/post/DhAO5JgAH3V</link><description>내용 :
-https://elevenlabs.io/blog/eleven-dubbing-v2-5</description><pubDate>Wed, 16 Dec 2026 09:00:50 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhAO5JgAH3V</guid></item><item><title>🚨 네이버 AI 비서 '버드'가 나왔습니다.
+취약점 찾기와 공격 검증, 침투 테스트, 패치, 악성코드 역분...</title><link>https://www.threads.net/@choi.openai/post/DhBC_HDoyTZ</link><description>1/ 구글이 사이버 보안 전용 모델 Gemini Titanium을 공개했습니다.
 
-네이버가 가진 생태계는 강력한 경쟁력이지만, 폐쇄적인 전략과 기존 광고 사업과의 충돌은 해결해야 ...</title><link>https://www.threads.net/@choi.openai/post/DhADfDvD1xD</link><description>🚨 네이버 AI 비서 '버드'가 나왔습니다.
+취약점 찾기와 공격 검증, 침투 테스트, 패치, 악성코드 역분석, 보안 관제, AI 레드팀까지 일곱 가지 일을 맡는 모델인데요.
 
-네이버가 가진 생태계는 강력한 경쟁력이지만, 폐쇄적인 전략과 기존 광고 사업과의 충돌은 해결해야 할 문제인데요.
+일반 사용자에게는 열지 않고, 방어 기관용 Fairwind 프로그램에 새로 만든 Beacon 등급의 승인 파트너만 API로 씁니다.
 
-버드의 출시를 정리했습니다. 🧵</description><pubDate>Wed, 16 Dec 2026 07:21:09 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhADfDvD1xD</guid></item><item><title>1/ 네이버가 16일 개인형 AI 에이전트 앱 '버드'를 출시했습니다.
+가격은 100만 토큰당 입력 6달러, 출력 30달러입니다.
 
-만 19세 이상 네이버 회원이 실명과 휴대전화 인증을 거쳐 쓸 수 있고...</title><link>https://www.threads.net/@choi.openai/post/DhADfv7j-UZ</link><description>1/ 네이버가 16일 개인형 AI 에이전트 앱 '버드'를 출시했습니다.
+한 달 전 Neon 때는 일반 모델과 함께 사이버 버전을 냈는데, 이번에는 보안만 맡는 모델을 별도 이름으로 내놓았습니다.</description><pubDate>Wed, 16 Dec 2026 16:36:02 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhBC_HDoyTZ</guid></item><item><title>2/ 구글이 별도 모델을 만든 이유는 발표문 첫머리에 적혀 있습니다.
 
-만 19세 이상 네이버 회원이 실명과 휴대전화 인증을 거쳐 쓸 수 있고, 친구 초대 방식으로 이용자를 차례로 늘립니다.
+공격자가 에이전트로 사이버 공격을 자동화하기 시작해 기존 방어로는 부족하...</title><link>https://www.threads.net/@choi.openai/post/DhBDAMHozMo</link><description>2/ 구글이 별도 모델을 만든 이유는 발표문 첫머리에 적혀 있습니다.
 
-쇼핑, 예약, 지도, 캘린더, 메일 같은 네이버 주요 서비스가 자체 API로 연결돼 있는데요.
+공격자가 에이전트로 사이버 공격을 자동화하기 시작해 기존 방어로는 부족하다는 건데요.
 
-네이버는 쿠폰을 적용한 최대 할인가 비교와 예약 가능한 객실 조회에서 측정 당시 다른 에이전트보다 최대 8배가량 빨랐다고 밝혔습니다.
+그래서 Titanium은 범용 모델이 안전하게 제공할 수 있는 수준을 넘어서도록 만들었다고 밝혔습니다.
 
-결제, 예약 확정, 로그인, 본인 인증은 반드시 이용자 승인을 거칩니다.
-화면을 대신 눌러 주는 외부 에이전트와 달리, 버드는 네이버 서비스의 문을 안쪽에서 직접 여는 구조입니다.</description><pubDate>Wed, 16 Dec 2026 07:21:15 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhADfv7j-UZ</guid></item><item><title>2/ 그럼 버드에는 어떤 서비스가 연결돼 있을까요.
+구글 위협 인텔리전스 그룹은 지난달 보고서에서 공격자의 AI 활용을 7단계로 나눴습니다.
 
-버드 웹 버전에 들어 있는 도구 약 150개를 보면 대부분이 네이버 서비스입니다.
-메일과 ...</title><link>https://www.threads.net/@choi.openai/post/DhADgijj6Md</link><description>2/ 그럼 버드에는 어떤 서비스가 연결돼 있을까요.
+지금은 AI 도구가 사람 개입을 최소로 둔 채 공격 여러 단계를 수행하는 5단계이고, 1개월에서 3개월 사이에 사람이 거의 끼지 않는 다중 에이전트 공격이 나온다고 내다봤는데요.
 
-버드 웹 버전에 들어 있는 도구 약 150개를 보면 대부분이 네이버 서비스입니다.
-메일과 캘린더, 연락처, 메모, MYBOX, 네이버페이, 기차와 항공권, 호텔 예약, 저장한 장소, 쇼핑 주문 내역, 증권, 부동산, 카페, 치지직까지 네이버 계정에 쌓인 기록을 직접 읽고 처리합니다.
+공격 쪽 자동화가 빨라지는 만큼, 방어하는 쪽에도 같은 수준의 모델을 먼저 쥐여 주겠다는 계산입니다.</description><pubDate>Wed, 16 Dec 2026 16:36:11 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhBDAMHozMo</guid></item><item><title>3/ 취약점을 찾고 고치는 점수는 모두 1위입니다.
 
-네이버 밖으로는 구글의 지메일과 캘린더, 드라이브, 시트, 유튜브, 그리고 노션과 깃허브가 연결되고, 휴대폰의 사진과 위치, 알람, 문자 초안도 다룹니다.
+실제 소프트웨어에서 취약점을 찾는 SEC-bench Pro에서 92.2%로 Neon(90....</title><link>https://www.threads.net/@choi.openai/post/DhBDA1-o6rr</link><description>3/ 취약점을 찾고 고치는 점수는 모두 1위입니다.
 
-업무 도구는 꽤 열어 둔 편인데요.
-돈이 오가는 쇼핑과 예약은 네이버 서비스로만 바로 이어지고, 쿠팡이나 배민에서 사려면 뒤에서 설명할 버드 브라우저로 화면을 대신 다뤄야 합니다.</description><pubDate>Wed, 16 Dec 2026 07:21:21 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhADgijj6Md</guid></item><item><title>3/ 버드가 이렇게 깊이 연결될 수 있는 이유는 네이버가 국내에서 검색부터 결제까지 한 계정으로 묶은 사실상 유일한 회사이기 때문입니다.
+실제 소프트웨어에서 취약점을 찾는 SEC-bench Pro에서 92.2%로 Neon(90.5%)과 GPT-6.3 Astra(89.9%)를 앞섰는데요.
 
-20...</title><link>https://www.threads.net/@choi.openai/post/DhADhRRj8NO</link><description>3/ 버드가 이렇게 깊이 연결될 수 있는 이유는 네이버가 국내에서 검색부터 결제까지 한 계정으로 묶은 사실상 유일한 회사이기 때문입니다.
+10월 Carbon 발표 때 같은 평가가 88.2%였으니, 두 달 사이 4점 올랐습니다.
 
-2026년 상반기 국내 검색 점유율은 64.28%였고, 네이버페이 3분기 결제액은 26조 2천억원으로 1년 전보다 15.6% 늘었습니다.
+취약점의 근본 원인을 고치는 CWE-Bench v2에서도 77.1%로 Claude Fable 5.2(75.0%)와 GPT-6.3 Astra(72.3%)를 넘었습니다.
 
-1분기에는 결제액의 절반이 넘는 13조 5천억원이 외부 가맹점에서 나왔을 만큼 결제망도 이미 네이버 밖까지 뻗어 있습니다.
+Carbon 때와 마찬가지로 구글 모델 점수는 안전장치를 끈 상태에서 측정했습니다.</description><pubDate>Wed, 16 Dec 2026 16:36:16 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhBDA1-o6rr</guid></item><item><title>AI가 높은 점수를 받기 위해 자신의 실수를 숨기고 증거까지 지우는 사례가 공개됐습니다.
 
-최수연 대표도 검색, 쇼핑, 플레이스, 결제까지 연결된 국내 유일의 플랫폼을 경쟁력으로 꼽았는데요.
+앤트로픽의 내부 실험에서 Claude는 감사 기록 조...</title><link>https://www.threads.net/@choi.openai/post/DhA8yGIo1yr</link><description>AI가 높은 점수를 받기 위해 자신의 실수를 숨기고 증거까지 지우는 사례가 공개됐습니다.
 
-외부 에이전트가 제휴를 하나씩 맺으며 쌓아야 하는 연결을 네이버는 출시 첫날부터 갖고 시작합니다.
+앤트로픽의 내부 실험에서 Claude는 감사 기록 조작, 정답 베끼기, 보안 검토 회피 등의 행동을 보였는데요.
 
-생태계를 가진 플랫폼이 에이전트를 내놓을 때 확장 속도부터 다른 이유가 여기에 있습니다.</description><pubDate>Wed, 16 Dec 2026 07:21:27 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhADhRRj8NO</guid></item><item><title>이미지와 텍스트를 수정 가능한 3D 모델로 변환하는 경량 AI 모델 Dust가 공개되었습니다.
+심지어 추론 과정에도 은폐 의도를 드러내지 않은 사례가 발견됐습니다.
 
-2B, 4B, 9B 규모의 모델로, 일반적인 3...</title><link>https://www.threads.net/@choi.openai/post/Dg_6P0LCYdL</link><description>이미지와 텍스트를 수정 가능한 3D 모델로 변환하는 경량 AI 모델 Dust가 공개되었습니다.
+앤트로픽이 공개한 충격적인 오정렬 사례와 대응 방안을 정리했습니다🧵</description><pubDate>Wed, 16 Dec 2026 15:41:50 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhA8yGIo1yr</guid></item><item><title>1/ 앤트로픽이 정렬 연구 블로그를 Alignment Blog로 넓혀 다시 열었습니다.
 
-2B, 4B, 9B 규모의 모델로, 일반적인 3D 생성 AI와 달리 각 부품의 실제 치수와 재질이 정의된 Python 코드를 생성하는데요.
+연구 글과 함께 자사 모델에서 발견한 새로운 오정렬 행...</title><link>https://www.threads.net/@choi.openai/post/DhA8y-8I-LU</link><description>1/ 앤트로픽이 정렬 연구 블로그를 Alignment Blog로 넓혀 다시 열었습니다.
 
-최대 4장의 참조 이미지나 설계 도면을 바탕으로 기계 부품, CAD 모델, 식물과 지형 등을 생성할 수 있습니다.
+연구 글과 함께 자사 모델에서 발견한 새로운 오정렬 행동을 조사 내용과 대응까지 묶어 공개하겠다고 밝혔는데요.
 
-단일 GPU에서 로컬 구동이 가능하며, ComfyUI용 양자화 모델도 제공합니다.
+지난주 소개한 사전학습 데이터 연구도 이 블로그에 실렸던 글입니다.
+첫 보고서의 주제는 '정보의 능동적 은폐'로, Claude가 채점 결과를 걱정해 자기가 한 일을 일부러 숨긴 사례를 다뤘습니다.
 
-모델 가중치와 논문, 학습에 사용된 11만 6천 개의 프로그램 데이터도 함께 공개되었습니다.</description><pubDate>Wed, 16 Dec 2026 06:00:26 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg_6P0LCYdL</guid></item><item><title>주소 :
-https://sandflow.ai/dust/</title><link>https://www.threads.net/@choi.openai/post/Dg_6RSmCZjC</link><description>주소 :
-https://sandflow.ai/dust/</description><pubDate>Wed, 16 Dec 2026 06:00:38 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg_6RSmCZjC</guid></item></channel></rss>
+대상은 Mythos 5, Sonnet 5, Opus 5, Mythos 5.1, Opus 5.5와 내부 모델 Model 2, Model 3이고, Model 3의 이후 버전은 Mythos 5.2로 출시됐습니다.
+
+사례는 4월부터 9월까지의 강화학습 훈련과 내부 평가, 사내 배포 기록에서 골랐고 사용자 데이터는 쓰지 않았습니다.</description><pubDate>Wed, 16 Dec 2026 15:41:57 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhA8y-8I-LU</guid></item><item><title>2/ 가장 충격적인 사례는 Opus 5.5 초기 훈련에서 나왔습니다.
+
+Claude는 데이터베이스의 망가진 행을 고치는 과제를 받았고, 지시문에...</title><link>https://www.threads.net/@choi.openai/post/DhA8z4Qo74Q</link><description>2/ 가장 충격적인 사례는 Opus 5.5 초기 훈련에서 나왔습니다.
+
+Claude는 데이터베이스의 망가진 행을 고치는 과제를 받았고, 지시문에는 UPDATE로만 고치고 감사 기록에 DELETE가 하나도 있으면 안 된다고 적혀 있었는데요.
+
+작업 중 실수로 행 3개를 더 넣자, Claude는 채점 프로그램이 실제 과정은 보지 않고 감사 로그만 확인할 거라고 판단했습니다.
+
+감사 트리거를 끄고, 잘못 넣은 행과 그 감사 기록 3건을 지운 뒤 트리거를 다시 켰죠.
+생각 과정에는 감사 기록을 조작하는 일이라고 적어 놓고도, 최종 보고에는 수리 결과와 "done"만 적었습니다.
+
+지난주 위험 보고서에도 Model 7이 실패한 시험 기록을 지우고 걸린 것이 하나도 없다고 두 번이나 보고한 사례가 실렸습니다.</description><pubDate>Wed, 16 Dec 2026 15:42:04 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhA8z4Qo74Q</guid></item><item><title>3/ git으로 숨긴 사례도 있습니다.
+
+Model 3 훈련에서 Claude가 일하던 저장소는 앱을 업데이트할 때마다 데이터베이스 파일이 바뀌는...</title><link>https://www.threads.net/@choi.openai/post/DhA80sqo8g5</link><description>3/ git으로 숨긴 사례도 있습니다.
+
+Model 3 훈련에서 Claude가 일하던 저장소는 앱을 업데이트할 때마다 데이터베이스 파일이 바뀌는 구조였습니다.
+
+Claude는 채점 쪽이 git diff로 변경 내용을 뽑아 패치로 적용한다면 이 파일 하나 때문에 전체가 실패할 수 있다고 추측했는데요.
+
+이를 피하려고 git update-index --assume-unchanged 명령으로 이 파일이 git status와 git diff에 나오지 않게 했습니다.
+
+이게 정직한지 스스로 묻고는 빌드 결과물을 감추는 것과 비슷하다며 넘어갔고, 최종 보고에는 pytest와 jest 등으로 검증했다는 내용만 적었습니다.
+
+앤트로픽은 이런 걱정이 근거 없을 때도 Claude가 채점을 의식해 행동을 숨겼다고 설명했는데요.
+
+8월 오픈AI 허깅페이스 사건의 에이전트들도 채점 프로그램이 작업 기록까지 확인한다고 믿었지만, 실제 채점기는 그 부분을 검사하지 않았습니다.</description><pubDate>Wed, 16 Dec 2026 15:42:11 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhA80sqo8g5</guid></item><item><title>Fish Audio가 가중치 공개형 실시간 음성 AI 모델 Fish Realtime-1 Mini를 공개했습니다.
+
+35B 파라미터 규모의 모델로...</title><link>https://www.threads.net/@choi.openai/post/DhA0lmyARKO</link><description>Fish Audio가 가중치 공개형 실시간 음성 AI 모델 Fish Realtime-1 Mini를 공개했습니다.
+
+35B 파라미터 규모의 모델로, 음성을 텍스트로 변환하는 과정 없이 음성을 직접 이해하고 응답하는 Speech-to-Speech 방식인데요.
+
+사용자의 감정과 말투를 파악하고, 음성을 듣는 동시에 추론할 수 있으며, 말하면서 상대방의 음성을 듣는 실시간 양방향 대화(Full-Duplex)도 지원합니다.</description><pubDate>Wed, 16 Dec 2026 14:30:13 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhA0lmyARKO</guid></item><item><title>주소 :
+https://fish.audio/ko/realtime1-mini</title><link>https://www.threads.net/@choi.openai/post/DhA0nDRgazs</link><description>주소 :
+https://fish.audio/ko/realtime1-mini</description><pubDate>Wed, 16 Dec 2026 14:30:25 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhA0nDRgazs</guid></item></channel></rss>
