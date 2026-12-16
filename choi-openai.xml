@@ -1,5 +1,27 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Wed, 16 Dec 2026 03:29:47 +0000</lastBuildDate><item><title>앤트로픽이 Claude 데스크톱 앱에 방송 모드(Broadcast Mode)를 추가했습니다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Wed, 16 Dec 2026 07:14:12 +0000</lastBuildDate><item><title>이미지와 텍스트를 수정 가능한 3D 모델로 변환하는 경량 AI 모델 Dust가 공개되었습니다.
+
+2B, 4B, 9B 규모의 모델로, 일반적인 3...</title><link>https://www.threads.net/@choi.openai/post/Dg_6P0LCYdL</link><description>이미지와 텍스트를 수정 가능한 3D 모델로 변환하는 경량 AI 모델 Dust가 공개되었습니다.
+
+2B, 4B, 9B 규모의 모델로, 일반적인 3D 생성 AI와 달리 각 부품의 실제 치수와 재질이 정의된 Python 코드를 생성하는데요.
+
+최대 4장의 참조 이미지나 설계 도면을 바탕으로 기계 부품, CAD 모델, 식물과 지형 등을 생성할 수 있습니다.
+
+단일 GPU에서 로컬 구동이 가능하며, ComfyUI용 양자화 모델도 제공합니다.
+
+모델 가중치와 논문, 학습에 사용된 11만 6천 개의 프로그램 데이터도 함께 공개되었습니다.</description><pubDate>Wed, 16 Dec 2026 06:00:26 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg_6P0LCYdL</guid></item><item><title>주소 :
+https://sandflow.ai/dust/</title><link>https://www.threads.net/@choi.openai/post/Dg_6RSmCZjC</link><description>주소 :
+https://sandflow.ai/dust/</description><pubDate>Wed, 16 Dec 2026 06:00:38 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg_6RSmCZjC</guid></item><item><title>앤트로픽이 Claude Code에 실시간 음성 대화 기능을 추가했습니다.
+
+이제 개발하고 싶은 기능이나 수정 사항을 음성으로 설명하면 Claud...</title><link>https://www.threads.net/@choi.openai/post/Dg_v-fTCWTw</link><description>앤트로픽이 Claude Code에 실시간 음성 대화 기능을 추가했습니다.
+
+이제 개발하고 싶은 기능이나 수정 사항을 음성으로 설명하면 Claude가 음성으로 응답하고, 대화 내용을 개발 세션에 반영하는데요.
+
+현재 데스크톱 앱과 웹에서 이용할 수 있으며, 터미널과 VS Code, 모바일 앱은 아직 지원하지 않습니다.
+
+작업 계획과 권한 승인은 기존처럼 화면에서 직접 진행해야 합니다.
+
+Pro, Max, Ultra, Team 구독자를 대상으로 베타 제공됩니다.</description><pubDate>Wed, 16 Dec 2026 04:30:41 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg_v-fTCWTw</guid></item><item><title>앤트로픽이 Claude 데스크톱 앱에 방송 모드(Broadcast Mode)를 추가했습니다.
 
 화면 공유나 라이브 스트리밍 중 이메일 주소, I...</title><link>https://www.threads.net/@choi.openai/post/Dg_lsePAcK4</link><description>앤트로픽이 Claude 데스크톱 앱에 방송 모드(Broadcast Mode)를 추가했습니다.
 
@@ -23,81 +45,4 @@
 
 Google Flow Music, Google AI Studio, Gemini API에서 이용할 수 있으며, Gemini 앱에서는 Google AI Ultra 구독자를 대상으로 프리뷰를 제공합니다.</description><pubDate>Wed, 16 Dec 2026 01:30:18 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg_bVX1iju-</guid></item><item><title>주소 :
 https://flowmusic.google</title><link>https://www.threads.net/@choi.openai/post/Dg_bX9SCqNo</link><description>주소 :
-https://flowmusic.google</description><pubDate>Wed, 16 Dec 2026 01:30:40 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg_bX9SCqNo</guid></item><item><title>기존 보안 취약점의 위험도를 재평가해야 하는 상황입니다.
-
-AI가 해킹에 실패하면 실시간으로 상황을 판단해 공격 방식까지 바꾸기 시작했습니다.
-...</title><link>https://www.threads.net/@choi.openai/post/Dg_UdRLj1A7</link><description>기존 보안 취약점의 위험도를 재평가해야 하는 상황입니다.
-
-AI가 해킹에 실패하면 실시간으로 상황을 판단해 공격 방식까지 바꾸기 시작했습니다.
-
-오픈AI의 보안 실험에서 기존 공격 코드는 모든 시도에서 실패했지만, GPT-6 Cyber를 활용한 방식은 모든 시도에서 성공했는데요.
-
-오픈AI가 공개한 새로운 공격 방식과 보안업계가 직면할 문제를 정리했습니다🧵</description><pubDate>Wed, 16 Dec 2026 00:30:13 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg_UdRLj1A7</guid></item><item><title>1/ 오픈AI가 보안 연구 글 'Dynamic Weird Machine Programming'을 공개했습니다.
-
-오픈AI 기술 스태프 데이브 아...</title><link>https://www.threads.net/@choi.openai/post/Dg_Ud4ij7WR</link><description>1/ 오픈AI가 보안 연구 글 'Dynamic Weird Machine Programming'을 공개했습니다.
-
-오픈AI 기술 스태프 데이브 아이텔이 쓴 글로, GPT-6 Cyber가 공격이 진행되는 동안 대상 서버의 상태를 읽고 다음 행동을 바꾸는 방식을 새 공격 기법으로 소개했는데요.
-
-NGINX 취약점 시험에서 기존 공격 코드는 계속 실패했고, 같은 조건에서 GPT-6 Cyber를 넣은 방식은 모든 시도에서 코드 실행에 성공했습니다.
-
-오픈AI는 이 결과를 방어하는 쪽에 알리려고 공개했다고 밝혔습니다.
-
-일부 취약점은 지금까지의 평가보다 실제로 더 안정적으로 공격될 수 있다는 경고입니다.</description><pubDate>Wed, 16 Dec 2026 00:30:18 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg_Ud4ij7WR</guid></item><item><title>2/ 시험 대상은 이미 고쳐진 NGINX 취약점입니다.
-
-일본 보안 연구 기업 Ikotas Labs가 Codex로 찾은 HTTP/2 취약점을 원...</title><link>https://www.threads.net/@choi.openai/post/Dg_UevbDyOy</link><description>2/ 시험 대상은 이미 고쳐진 NGINX 취약점입니다.
-
-일본 보안 연구 기업 Ikotas Labs가 Codex로 찾은 HTTP/2 취약점을 원격 코드 실행 증명과 수정안까지 함께 오픈AI에 공유했는데요.
-
-오픈AI는 이 취약점이 연구실 밖의 다른 배포 환경에서도 얼마나 안정적으로 공격되는지, 자사 시스템을 지키는 데 어떤 의미가 있는지 확인하려 했습니다.
-
-동시에 Ikotas Labs를 NGINX를 관리하는 F5의 보안 대응팀과 연결하고 자체 영향 평가도 전달했습니다.
-
-취약점 번호는 CVE-2026-123007이고, F5는 NGINX 오픈소스 1.31.9와 1.30.7에서 이 결함을 고쳤습니다.
-
-아직 업데이트하지 않은 운영자는 수정 버전으로 올려야 합니다.</description><pubDate>Wed, 16 Dec 2026 00:30:25 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg_UevbDyOy</guid></item><item><title>3/ 이 취약점은 11월에 이미 큰 소식이었습니다.
-
-Wiz와 Ikotas Labs, Metnir, Rapid7, Xint 다섯 팀이 각자 같은...</title><link>https://www.threads.net/@choi.openai/post/Dg_Ufanjz81</link><description>3/ 이 취약점은 11월에 이미 큰 소식이었습니다.
-
-Wiz와 Ikotas Labs, Metnir, Rapid7, Xint 다섯 팀이 각자 같은 NGINX 취약점 2건을 찾아 F5에 신고했고, F5는 11월 18일 보안 업데이트와 함께 공개했는데요.
-
-그중 CVE-2026-123007은 2015년 NGINX 1.9.5부터 코드에 있던 결함이고, 두 취약점 모두 CVSS 9.2점의 치명 등급을 받았습니다.
-
-NGINX는 2억 2,500만 개가 넘는 웹사이트에서 쓰이는 웹 서버입니다.
-Wiz는 당시 Gemini 4 Carbon과 ChatGPT 5.6 Sol로 인증 없이 서버에서 코드를 실행할 수 있다는 걸 확인했습니다.
-
-오픈AI의 이번 실험은 이미 공개된 이 취약점이 실제 운영 서버에서 얼마나 위험했는지를 다시 확인한 작업입니다.</description><pubDate>Wed, 16 Dec 2026 00:30:31 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg_Ufanjz81</guid></item><item><title>와.. 운전기사·배관공 일자리 광고를 보고 러시아로 간 사람들은 도착하는 대로 전투 병력으로 입대시킬 대상이었습니다.
-
-모스크바의 52명짜리 소...</title><link>https://www.threads.net/@choi.openai/post/Dg_NlFDE1ZU</link><description>와.. 운전기사·배관공 일자리 광고를 보고 러시아로 간 사람들은 도착하는 대로 전투 병력으로 입대시킬 대상이었습니다.
-
-모스크바의 52명짜리 소프트웨어 회사가 짐바브웨·콩고·에콰도르 구직자에게 월 2,500달러 일자리를 내걸었고, 그 뒤에서 Claude·Codex·Grok·Qwen 등 AI 10여 개가 고객관리 시스템과 감시 앱을 돌렸는데요.
-
-앤트로픽·오픈AI·메타가 처음으로 함께 공개한 러시아 기만 모병 작전 보고서를 정리했습니다 🧵</description><pubDate>Tue, 15 Dec 2026 23:30:07 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg_NlFDE1ZU</guid></item><item><title>1/ 앤트로픽, 오픈AI, 메타가 12월 15일 러시아의 기만 모병 작전을 함께 차단했다고 발표했습니다.
-
-오픈AI는 이번 공개를 세 회사의 첫...</title><link>https://www.threads.net/@choi.openai/post/Dg_Nl4Sk1X2</link><description>1/ 앤트로픽, 오픈AI, 메타가 12월 15일 러시아의 기만 모병 작전을 함께 차단했다고 발표했습니다.
-
-오픈AI는 이번 공개를 세 회사의 첫 공동 위협 보고라고 소개했는데요.
-
-작전을 운영한 곳은 모스크바에 등록된 소프트웨어 회사 스칼라 테크놀로지스로, 최소 52명이 일했습니다.
-
-짐바브웨, 에스와티니, 콩고민주공화국, 보츠와나, 에콰도르 같은 저소득 국가의 구직자에게 해외 일자리를 내걸고, 러시아에 온 사람을 1년 계약 병력으로 우크라이나 전쟁에 보내려 했습니다.
-
-앤트로픽은 9월 154쪽 위협 보고서에서도 Claude 악용 사례를 공개했는데, 이번 보고서는 세 회사가 같은 작전을 각자 본 기록을 합쳐 약 20개 대상국과 운영 구조 전체를 한 번에 보여줍니다.</description><pubDate>Tue, 15 Dec 2026 23:30:14 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg_Nl4Sk1X2</guid></item><item><title>2/ 미끼는 페이스북과 인스타그램의 구인 광고였습니다.
-
-운전기사, 배관공, 기술자 같은 비전투 일자리에 러시아 도착 시 1만 5천 달러 일시금...</title><link>https://www.threads.net/@choi.openai/post/Dg_NmtVkwkf</link><description>2/ 미끼는 페이스북과 인스타그램의 구인 광고였습니다.
-
-운전기사, 배관공, 기술자 같은 비전투 일자리에 러시아 도착 시 1만 5천 달러 일시금과 월 2,500달러 급여를 내걸었고, 광고에는 가짜 후기와 AI로 만든 군복 차림 남성 이미지가 들어갔는데요.
-
-앤트로픽이 검토한 내부 기록은 다른 그림을 보여줬습니다.
-신병은 도착 후 전투 병력으로 입대시킬 계획이었고, 재무 모델상 1만 5천 달러는 처음부터 전액 지급할 생각이 없던 돈이었습니다.
-
-마이크로소프트가 10월에 공개한 북한 해킹 조직도 가짜 회사의 채용 담당자로 위장해 접근했는데, 이번에는 같은 채용 위장이 사람을 전쟁터로 보내는 데 쓰였다는 점이 다릅니다.</description><pubDate>Tue, 15 Dec 2026 23:30:20 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg_NmtVkwkf</guid></item><item><title>3/ 광고를 누른 사람은 메신저, 왓츠앱, 웹사이트에서 '스칼라 봇'과 먼저 대화했습니다.
-
-봇은 'One Click Visa의 시니어 매니저 ...</title><link>https://www.threads.net/@choi.openai/post/Dg_Nnjekw4H</link><description>3/ 광고를 누른 사람은 메신저, 왓츠앱, 웹사이트에서 '스칼라 봇'과 먼저 대화했습니다.
-
-봇은 'One Click Visa의 시니어 매니저 안드레이'라고 자신을 소개하며 사람 행세를 했고, 이름은 10개를 돌려 썼는데요.
-전화번호와 이메일, 여권 정보 면 사진까지 받은 뒤 사람 매니저에게 넘겼습니다.
-
-오픈AI에 따르면 이 봇은 회사 서버에 직접 올린 중국산 오픈웨이트 모델 Qwen으로 돌아간 것으로 보였고, 운영자들은 봇을 '막내 동료'라고 불렀습니다.
-관심 없다는 사람에게는 모집책이 돼 보라고 권하고, 데려온 사람이 계약하면 1,000달러를 주는 다단계 구조입니다.
-
-앤트로픽이 9월에 공개한 데이팅 앱 사기도 AI 인물과 실제 사람을 3대 1로 섞어 믿음을 얻었는데, 이 작전 역시 봇이 먼저 거르고 사람이 설득을 맡았습니다.</description><pubDate>Tue, 15 Dec 2026 23:30:27 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg_Nnjekw4H</guid></item></channel></rss>
+https://flowmusic.google</description><pubDate>Wed, 16 Dec 2026 01:30:40 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg_bX9SCqNo</guid></item></channel></rss>
