@@ -1,5 +1,67 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Wed, 16 Dec 2026 07:14:12 +0000</lastBuildDate><item><title>이미지와 텍스트를 수정 가능한 3D 모델로 변환하는 경량 AI 모델 Dust가 공개되었습니다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Wed, 16 Dec 2026 11:07:27 +0000</lastBuildDate><item><title>QuiverAI가 새 벡터 모델 Arrow 2.5를 공개했습니다.
+더 선명하고 빠른 SVG 생성에 초점을 맞췄고, 특히 아이콘 세트를 한 가지 ...</title><link>https://www.threads.net/@choi.openai/post/DhAZGYOkaJe</link><description>QuiverAI가 새 벡터 모델 Arrow 2.5를 공개했습니다.
+더 선명하고 빠른 SVG 생성에 초점을 맞췄고, 특히 아이콘 세트를 한 가지 스타일로 일관되게 만드는 기능을 강하게 밀고 있습니다.
+
+복잡한 작업용으로는 Telos도 함께 소개했는데, 더 정교한 디테일과 질감 표현에 초점을 둔 버전이라고 합니다.
+
+또한 SVG를 그대로 쓰는 것뿐 아니라 React 컴포넌트, CLI, MCP까지 연결해 바로 제품 워크플로에 넣을 수 있게 만든 점도 인상적입니다.
+
+오늘 기준으로는 24시간 무료, 일반 사용자도 아이콘 최대 25개까지 생성 가능하다고 합니다.</description><pubDate>Wed, 16 Dec 2026 10:30:02 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhAZGYOkaJe</guid></item><item><title>블로그 :
+https://quiver.ai/blog/introducing-arrow-2-5-and-icons/</title><link>https://www.threads.net/@choi.openai/post/DhAZHfYkQKE</link><description>블로그 :
+https://quiver.ai/blog/introducing-arrow-2-5-and-icons/</description><pubDate>Wed, 16 Dec 2026 10:30:11 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhAZHfYkQKE</guid></item><item><title>ElevenLabs가 AI 더빙 모델 Eleven Dubbing v2.5를 공개했습니다.
+
+기존 화자의 목소리와 감정, 말투를 유지하면서 90개...</title><link>https://www.threads.net/@choi.openai/post/DhAO3_SABBG</link><description>ElevenLabs가 AI 더빙 모델 Eleven Dubbing v2.5를 공개했습니다.
+
+기존 화자의 목소리와 감정, 말투를 유지하면서 90개 이상의 언어로 영상을 더빙할 수 있으며, 이제는 노래까지 다른 언어로 더빙할 수 있는데요.
+
+기존 v2 대비 단어 오류율은 60%, 더빙 누락은 64%, 음성 중복은 96% 감소했다고 합니다.
+
+이미 Vimeo, Monday.com, eToro 등이 영상과 광고의 현지화에 활용하고 있으며, ElevenCreative와 API를 통해 이용할 수 있습니다.
+
+영상뿐만 아니라 음악 콘텐츠의 언어 장벽도 빠르게 사라지고 있네요.</description><pubDate>Wed, 16 Dec 2026 09:00:41 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhAO3_SABBG</guid></item><item><title>내용 :
+https://elevenlabs.io/blog/eleven-dubbing-v2-5</title><link>https://www.threads.net/@choi.openai/post/DhAO5JgAH3V</link><description>내용 :
+https://elevenlabs.io/blog/eleven-dubbing-v2-5</description><pubDate>Wed, 16 Dec 2026 09:00:50 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhAO5JgAH3V</guid></item><item><title>🚨 네이버 AI 비서 '버드'가 나왔습니다.
+
+네이버가 가진 생태계는 강력한 경쟁력이지만, 폐쇄적인 전략과 기존 광고 사업과의 충돌은 해결해야 ...</title><link>https://www.threads.net/@choi.openai/post/DhADfDvD1xD</link><description>🚨 네이버 AI 비서 '버드'가 나왔습니다.
+
+네이버가 가진 생태계는 강력한 경쟁력이지만, 폐쇄적인 전략과 기존 광고 사업과의 충돌은 해결해야 할 문제인데요.
+
+버드의 출시를 정리했습니다. 🧵</description><pubDate>Wed, 16 Dec 2026 07:21:09 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhADfDvD1xD</guid></item><item><title>1/ 네이버가 16일 개인형 AI 에이전트 앱 '버드'를 출시했습니다.
+
+만 19세 이상 네이버 회원이 실명과 휴대전화 인증을 거쳐 쓸 수 있고...</title><link>https://www.threads.net/@choi.openai/post/DhADfv7j-UZ</link><description>1/ 네이버가 16일 개인형 AI 에이전트 앱 '버드'를 출시했습니다.
+
+만 19세 이상 네이버 회원이 실명과 휴대전화 인증을 거쳐 쓸 수 있고, 친구 초대 방식으로 이용자를 차례로 늘립니다.
+
+쇼핑, 예약, 지도, 캘린더, 메일 같은 네이버 주요 서비스가 자체 API로 연결돼 있는데요.
+
+네이버는 쿠폰을 적용한 최대 할인가 비교와 예약 가능한 객실 조회에서 측정 당시 다른 에이전트보다 최대 8배가량 빨랐다고 밝혔습니다.
+
+결제, 예약 확정, 로그인, 본인 인증은 반드시 이용자 승인을 거칩니다.
+화면을 대신 눌러 주는 외부 에이전트와 달리, 버드는 네이버 서비스의 문을 안쪽에서 직접 여는 구조입니다.</description><pubDate>Wed, 16 Dec 2026 07:21:15 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhADfv7j-UZ</guid></item><item><title>2/ 그럼 버드에는 어떤 서비스가 연결돼 있을까요.
+
+버드 웹 버전에 들어 있는 도구 약 150개를 보면 대부분이 네이버 서비스입니다.
+메일과 ...</title><link>https://www.threads.net/@choi.openai/post/DhADgijj6Md</link><description>2/ 그럼 버드에는 어떤 서비스가 연결돼 있을까요.
+
+버드 웹 버전에 들어 있는 도구 약 150개를 보면 대부분이 네이버 서비스입니다.
+메일과 캘린더, 연락처, 메모, MYBOX, 네이버페이, 기차와 항공권, 호텔 예약, 저장한 장소, 쇼핑 주문 내역, 증권, 부동산, 카페, 치지직까지 네이버 계정에 쌓인 기록을 직접 읽고 처리합니다.
+
+네이버 밖으로는 구글의 지메일과 캘린더, 드라이브, 시트, 유튜브, 그리고 노션과 깃허브가 연결되고, 휴대폰의 사진과 위치, 알람, 문자 초안도 다룹니다.
+
+업무 도구는 꽤 열어 둔 편인데요.
+돈이 오가는 쇼핑과 예약은 네이버 서비스로만 바로 이어지고, 쿠팡이나 배민에서 사려면 뒤에서 설명할 버드 브라우저로 화면을 대신 다뤄야 합니다.</description><pubDate>Wed, 16 Dec 2026 07:21:21 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhADgijj6Md</guid></item><item><title>3/ 버드가 이렇게 깊이 연결될 수 있는 이유는 네이버가 국내에서 검색부터 결제까지 한 계정으로 묶은 사실상 유일한 회사이기 때문입니다.
+
+20...</title><link>https://www.threads.net/@choi.openai/post/DhADhRRj8NO</link><description>3/ 버드가 이렇게 깊이 연결될 수 있는 이유는 네이버가 국내에서 검색부터 결제까지 한 계정으로 묶은 사실상 유일한 회사이기 때문입니다.
+
+2026년 상반기 국내 검색 점유율은 64.28%였고, 네이버페이 3분기 결제액은 26조 2천억원으로 1년 전보다 15.6% 늘었습니다.
+
+1분기에는 결제액의 절반이 넘는 13조 5천억원이 외부 가맹점에서 나왔을 만큼 결제망도 이미 네이버 밖까지 뻗어 있습니다.
+
+최수연 대표도 검색, 쇼핑, 플레이스, 결제까지 연결된 국내 유일의 플랫폼을 경쟁력으로 꼽았는데요.
+
+외부 에이전트가 제휴를 하나씩 맺으며 쌓아야 하는 연결을 네이버는 출시 첫날부터 갖고 시작합니다.
+
+생태계를 가진 플랫폼이 에이전트를 내놓을 때 확장 속도부터 다른 이유가 여기에 있습니다.</description><pubDate>Wed, 16 Dec 2026 07:21:27 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhADhRRj8NO</guid></item><item><title>이미지와 텍스트를 수정 가능한 3D 모델로 변환하는 경량 AI 모델 Dust가 공개되었습니다.
 
 2B, 4B, 9B 규모의 모델로, 일반적인 3...</title><link>https://www.threads.net/@choi.openai/post/Dg_6P0LCYdL</link><description>이미지와 텍스트를 수정 가능한 3D 모델로 변환하는 경량 AI 모델 Dust가 공개되었습니다.
 
@@ -11,38 +73,4 @@
 
 모델 가중치와 논문, 학습에 사용된 11만 6천 개의 프로그램 데이터도 함께 공개되었습니다.</description><pubDate>Wed, 16 Dec 2026 06:00:26 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg_6P0LCYdL</guid></item><item><title>주소 :
 https://sandflow.ai/dust/</title><link>https://www.threads.net/@choi.openai/post/Dg_6RSmCZjC</link><description>주소 :
-https://sandflow.ai/dust/</description><pubDate>Wed, 16 Dec 2026 06:00:38 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg_6RSmCZjC</guid></item><item><title>앤트로픽이 Claude Code에 실시간 음성 대화 기능을 추가했습니다.
-
-이제 개발하고 싶은 기능이나 수정 사항을 음성으로 설명하면 Claud...</title><link>https://www.threads.net/@choi.openai/post/Dg_v-fTCWTw</link><description>앤트로픽이 Claude Code에 실시간 음성 대화 기능을 추가했습니다.
-
-이제 개발하고 싶은 기능이나 수정 사항을 음성으로 설명하면 Claude가 음성으로 응답하고, 대화 내용을 개발 세션에 반영하는데요.
-
-현재 데스크톱 앱과 웹에서 이용할 수 있으며, 터미널과 VS Code, 모바일 앱은 아직 지원하지 않습니다.
-
-작업 계획과 권한 승인은 기존처럼 화면에서 직접 진행해야 합니다.
-
-Pro, Max, Ultra, Team 구독자를 대상으로 베타 제공됩니다.</description><pubDate>Wed, 16 Dec 2026 04:30:41 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg_v-fTCWTw</guid></item><item><title>앤트로픽이 Claude 데스크톱 앱에 방송 모드(Broadcast Mode)를 추가했습니다.
-
-화면 공유나 라이브 스트리밍 중 이메일 주소, I...</title><link>https://www.threads.net/@choi.openai/post/Dg_lsePAcK4</link><description>앤트로픽이 Claude 데스크톱 앱에 방송 모드(Broadcast Mode)를 추가했습니다.
-
-화면 공유나 라이브 스트리밍 중 이메일 주소, IP 주소, 결제 정보, 최근 로그인 기록, API 키 등 민감한 정보를 자동으로 가려주는 기능인데요.
-
-채팅창에 붙여넣은 민감한 정보도 가려줍니다.
-
-현재 베타 기능으로 제공되며, 설정의 Desktop app 항목에서 활성화할 수 있습니다.
-
-다만 모든 민감한 정보를 완벽하게 감지하는 것은 아니므로 주의가 필요합니다.</description><pubDate>Wed, 16 Dec 2026 03:00:51 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg_lsePAcK4</guid></item><item><title>음악 분야의 나노 바나나...
-
-구글 딥마인드가 새로운 음악 생성 AI 모델 Lyria 4를 공개했습니다.
-
-48kHz 음질로 최대 5분 길이의...</title><link>https://www.threads.net/@choi.openai/post/Dg_bVX1iju-</link><description>음악 분야의 나노 바나나...
-
-구글 딥마인드가 새로운 음악 생성 AI 모델 Lyria 4를 공개했습니다.
-
-48kHz 음질로 최대 5분 길이의 음악을 생성할 수 있으며, 허밍으로 녹음한 멜로디를 악기 연주로 변환하거나 기존 음악에 새로운 악기를 추가할 수 있는데요.
-
-전체 음악을 다시 생성하지 않고도 특정 구간이나 악기 트랙만 수정할 수 있으며, 장르를 변경하거나 기존 멜로디를 유지하면서 가사를 다른 언어로 번역하는 것도 가능합니다.
-
-Google Flow Music, Google AI Studio, Gemini API에서 이용할 수 있으며, Gemini 앱에서는 Google AI Ultra 구독자를 대상으로 프리뷰를 제공합니다.</description><pubDate>Wed, 16 Dec 2026 01:30:18 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg_bVX1iju-</guid></item><item><title>주소 :
-https://flowmusic.google</title><link>https://www.threads.net/@choi.openai/post/Dg_bX9SCqNo</link><description>주소 :
-https://flowmusic.google</description><pubDate>Wed, 16 Dec 2026 01:30:40 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg_bX9SCqNo</guid></item></channel></rss>
+https://sandflow.ai/dust/</description><pubDate>Wed, 16 Dec 2026 06:00:38 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dg_6RSmCZjC</guid></item></channel></rss>
