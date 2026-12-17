@@ -1,52 +1,115 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Thu, 17 Dec 2026 14:53:12 +0000</lastBuildDate><item><title>구글이 달린다 달려!
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Thu, 17 Dec 2026 19:27:29 +0000</lastBuildDate><item><title>엔비디아가 자사의 첫 의사결정 특화 AI 모델 Nemotron 3.5 Decision 8B를 공개했습니다.
 
-구글이 Mac용 Gemini 앱의 컴퓨터 제어(Computer Use) 기능을 무료로 제공하기 시작했습니다.
-AI가 사용...</title><link>https://www.threads.net/@choi.openai/post/DhDV-yokU8F</link><description>구글이 달린다 달려!
+80억 파라미터 규모의 공개형 모델...</title><link>https://www.threads.net/@choi.openai/post/DhD055vDoGr</link><description>엔비디아가 자사의 첫 의사결정 특화 AI 모델 Nemotron 3.5 Decision 8B를 공개했습니다.
 
-구글이 Mac용 Gemini 앱의 컴퓨터 제어(Computer Use) 기능을 무료로 제공하기 시작했습니다.
-AI가 사용자를 대신해 클릭, 타이핑, 양식 작성 등의 작업을 수행하며, 백그라운드에서 작동하기 때문에 사용자는 다른 업무를 계속할 수 있습니다.
+80억 파라미터 규모의 공개형 모델로, AI 에이전트가 어떤 도구를 사용할지, 요청을 어떤 모델이나 시스템에 전달할지, 어떤 업무를 우선 처리할지 판단하는 데 특화되어 있는데요.
 
-Google Docs와 Sheets의 실시간 편집, Word·PowerPoint·Excel 파일 생성 및 미리보기 기능도 추가됐습니다.
+GeForce RTX, RTX Spark, DGX Spark 등에서 로컬 구동이 가능합니다.
 
-애플의 메일, 메모, 미리 알림, 캘린더, 메시지 앱을 연결하는 기능도 공개됐는데요. 현재 미국에서 먼저 제공됩니다.
+AI 에이전트가 복잡한 작업을 수행할 때 모든 판단을 대형 AI 모델에 맡기는 대신, 경량 특화 모델을 활용해 전체 시스템의 비용과 지연 시간을 줄이는 방향으로 발전하고 있네요.</description><pubDate>Thu, 17 Dec 2026 18:30:43 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhD055vDoGr</guid></item><item><title>허깅페이스 :
+https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4</title><link>https://www.threads.net/@choi.openai/post/DhD07HsDgnD</link><description>허깅페이스 :
+https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4</description><pubDate>Thu, 17 Dec 2026 18:30:53 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhD07HsDgnD</guid></item><item><title>앤트로픽 생물학자들이 요즘 잠을 못 잔다고 합니다.
 
-컴퓨터 제어 기능은 한국, 미국, 일본, 인도의 만 18세 이상 개인 계정 사용자를 대상으로 영어로 지원됩니다.</description><pubDate>Thu, 17 Dec 2026 14:00:30 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDV-yokU8F</guid></item><item><title>오픈AI가 개인 AI 에이전트 Dots의 개인정보 보호 정책을 공개했습니다.
+매일 아침 Claude가 찾은 발견 수백 개가 피드에 올라오고, 그중 '올해의 발견' 후보...</title><link>https://www.threads.net/@choi.openai/post/DhDvyWFGh6f</link><description>앤트로픽 생물학자들이 요즘 잠을 못 잔다고 합니다.
 
-사용자가 자신의 Dot에 어떤 데이터와 서비스에 대한 접근 권한을...</title><link>https://www.threads.net/@choi.openai/post/DhDLqQxCK4X</link><description>오픈AI가 개인 AI 에이전트 Dots의 개인정보 보호 정책을 공개했습니다.
+매일 아침 Claude가 찾은 발견 수백 개가 피드에 올라오고, 그중 '올해의 발견' 후보급인 4점짜리만 수백 개라고 하는데요.
 
-사용자가 자신의 Dot에 어떤 데이터와 서비스에 대한 접근 권한을 부여할지 직접 결정하고, 활동 범위와 정보 활용 방식을 관리할 수 있는데요.
+회사 안에서만 쓰는 내부 모델 Model 7이 이끈 앤트로픽의 생물학 추측 270개를 정리했습니다 🧵</description><pubDate>Thu, 17 Dec 2026 18:00:13 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDvyWFGh6f</guid></item><item><title>1/ 앤트로픽이 Claude가 찾아낸 생물학 발견 후보를 모은 Claude Conjectures를 공개했습니다.
 
-AI 에이전트가 사용자를 대신해 지속적으로 업무를 수행하고 개인의 일상에 깊숙이 관여하게 되는 만큼, 개인정보 보호와 접근 권한에 대한 사용자 통제권도 중요해지고 있습니다.</description><pubDate>Thu, 17 Dec 2026 12:30:19 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDLqQxCK4X</guid></item><item><title>내용 :
-https://openai.com/ko-KR/security-and-privacy/dots-privacy/</title><link>https://www.threads.net/@choi.openai/post/DhDLsjEiD55</link><description>내용 :
-https://openai.com/ko-KR/security-and-privacy/dots-privacy/</description><pubDate>Thu, 17 Dec 2026 12:30:37 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDLsjEiD55</guid></item><item><title>와.. 이런 것까지 된다고..?
+Claude 에이전트 수천 개...</title><link>https://www.threads.net/@choi.openai/post/DhDxbn6Iwf2</link><description>1/ 앤트로픽이 Claude가 찾아낸 생물학 발견 후보를 모은 Claude Conjectures를 공개했습니다.
 
-오픈AI의 GPT-6.3 Astra가 인간의 눈으로는 파악하기 어려운 정보까지 추론하고 있습니다.
+Claude 에이전트 수천 개가 공개 유전체와 단백질 데이터를 뒤져 수만 개의 후보를 냈고, 과학자들이 그중 270개를 골라 다듬었는데요.
 
-영상만 보...</title><link>https://www.threads.net/@choi.openai/post/DhDBWhQo2cy</link><description>와.. 이런 것까지 된다고..?
+앤트로픽은 이것을 '추측'이라고 부릅니다.
+증거는 탄탄하지만 실험 확인을 기다리는 단계로, 가설보다 한 단계 더 발전한 아이디어라는 설명입니다.
 
-오픈AI의 GPT-6.3 Astra가 인간의 눈으로는 파악하기 어려운 정보까지 추론하고 있습니다.
+이 추측을 실험할 연구실에는 최대 1억 달러를 지원합니다.
 
-영상만 보고 가려진 주사위의 눈을 예측하고, 손가락의 움직임만으로 문장을 추론하거나 파쇄된 문서까지 복원하는데요.
+다리오 아모데이가 인터뷰에서 "유전체를 살펴보는 것만으로 발견이 쏟아진다"고 말한 연구가 바로 이것입니다.
 
-AI의 인식 능력이 어디까지 발전했는지 보여주는 놀라운 사례 12개를 정리했습니다🧵</description><pubDate>Thu, 17 Dec 2026 11:00:14 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDBWhQo2cy</guid></item><item><title>1/ 오픈AI의 GPT-6.3 Astra를 활용해 주사위가 가려진 상태에서 영상과 물리 시뮬레이션을 기반으로 주사위의 눈을 예측하는 실험이 진행...</title><link>https://www.threads.net/@choi.openai/post/DhC-NtDD-b5</link><description>1/ 오픈AI의 GPT-6.3 Astra를 활용해 주사위가 가려진 상태에서 영상과 물리 시뮬레이션을 기반으로 주사위의 눈을 예측하는 실험이 진행됐습니다.
+영상은 생명과학팀을 이끄는 에릭 카우더러에이브럼스의 이야기입니다.</description><pubDate>Thu, 17 Dec 2026 18:00:22 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDxbn6Iwf2</guid></item><item><title>2/ 숫자로 보면 걸러내는 과정이 깔때기처럼 좁아집니다.
 
-제작자에 따르면 3개의 영상으로 총 15회 테스트한 결과 약 10회를 맞혔다고 합니다.
+논문에 따르면 에이전트들은 고유한 단서 230만 개를 찾았고, 다른 에이전트가 그중 ...</title><link>https://www.threads.net/@choi.openai/post/DhDxctVI1vC</link><description>2/ 숫자로 보면 걸러내는 과정이 깔때기처럼 좁아집니다.
 
-x@osgood001</description><pubDate>Thu, 17 Dec 2026 11:00:19 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhC-NtDD-b5</guid></item><item><title>2/ 오픈AI의 GPT-6.3 Astra가 실제 키보드 없이 손가락의 움직임만으로 사용자가 입력하려는 문장을 추론하는 사례가 공개됐습니다.
+논문에 따르면 에이전트들은 고유한 단서 230만 개를 찾았고, 다른 에이전트가 그중 33만 1천 개를 유망하다고 보고 이어서 검토했습니다.
 
-손...</title><link>https://www.threads.net/@choi.openai/post/DhC-HyXjoXB</link><description>2/ 오픈AI의 GPT-6.3 Astra가 실제 키보드 없이 손가락의 움직임만으로 사용자가 입력하려는 문장을 추론하는 사례가 공개됐습니다.
+에이전트끼리 서로 결과를 주고받아, 다른 작업의 단서를 엮어 나온 단서도 많았습니다.
 
-손가락의 위치가 어긋나거나 잘못된 키를 누르더라도 입력 의도를 파악해 새로운 컴퓨터 입력 방식으로 활용할 가능성을 보여줬습니다.
+에이전트가 증거와 파급력으로 다시 걸러 약 6만 개를 과학자용 포럼에 올렸고, 과학자 17명이 상위 690개를 검토해 270개를 추측으로 확정했는데요.
 
-x@localghost</description><pubDate>Thu, 17 Dec 2026 11:00:27 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhC-HyXjoXB</guid></item><item><title>3/ 데헷 실수 😅</title><link>https://www.threads.net/@choi.openai/post/DhDBZJGo9Hv</link><description>3/ 데헷 실수 😅</description><pubDate>Thu, 17 Dec 2026 11:00:36 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDBZJGo9Hv</guid></item><item><title>앤트로픽이 Microsoft Outlook용 Claude를 정식 출시했습니다.
+앤트로픽 과학자들은 이 정도로 강한 아이디어를 보통 1년에 몇 개만 떠올려도 운이 좋은 편이라고 말합니다.
 
-이제 모든 Claude 유료 플랜 구독자는 Excel, Powe...</title><link>https://www.threads.net/@choi.openai/post/DhC3CM5kRHj</link><description>앤트로픽이 Microsoft Outlook용 Claude를 정식 출시했습니다.
+그중 4개는 이미 실험실에서 1차 확인까지 마쳤습니다.</description><pubDate>Thu, 17 Dec 2026 18:00:31 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDxctVI1vC</guid></item><item><title>3/ 단서 대부분은 Claude가 DNA를 직접 읽는 '게놈 게이징'에서 나왔습니다.
 
-이제 모든 Claude 유료 플랜 구독자는 Excel, PowerPoint, Word에 이어 Outlook에서도 Claude를 사용할 수 있는데요.
+세균, 진핵생물, 바이러스 유전체 53만여 개에서 6천억...</title><link>https://www.threads.net/@choi.openai/post/DhDxdqkI79o</link><description>3/ 단서 대부분은 Claude가 DNA를 직접 읽는 '게놈 게이징'에서 나왔습니다.
 
-Word에는 문서 수정 사항을 추적하고 검토할 수 있는 레드라이닝(Redlining) 기능이 추가됐으며, PowerPoint의 프레젠테이션 생성 속도도 개선됐습니다.
+세균, 진핵생물, 바이러스 유전체 53만여 개에서 6천억 개 염기를 최대 6만 4천 글자씩 잘라 주고, 분석 소프트웨어 없이 읽게 했는데요.
 
-앤트로픽이 마이크로소프트의 주요 업무용 소프트웨어 전반으로 Claude를 확장하면서 기업용 AI 시장에서 Microsoft Copilot과의 경쟁도 본격화되고 있는 것 같습니다.</description><pubDate>Thu, 17 Dec 2026 09:30:05 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhC3CM5kRHj</guid></item><item><title>내용 :
-https://claude.com/ko/resources/articles/claude-for-microsoft-365-enterpris...</title><link>https://www.threads.net/@choi.openai/post/DhC3DusESQL</link><description>내용 :
-https://claude.com/ko/resources/articles/claude-for-microsoft-365-enterprise</description><pubDate>Thu, 17 Dec 2026 09:30:17 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhC3DusESQL</guid></item></channel></rss>
+Claude가 읽으며 적은 관찰은 2억 8천만 개였고, 그중 상위 1.5%를 도구를 쓰는 에이전트가 하나에 최대 4시간씩 데이터베이스와 문헌으로 다시 확인했습니다.
+
+9월 소개한 ART 효소도 에이전트 950개가 21시간 동안 DNA를 뒤져 찾았는데, 이번엔 판이 훨씬 커졌습니다.
+
+단백질 수십억 개를 담은 mgdb는 Claude 커넥터로, 구조 비교 도구 VIA-align은 오픈소스로 함께 공개됐습니다.</description><pubDate>Thu, 17 Dec 2026 18:00:38 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDxdqkI79o</guid></item><item><title>🚨 속보) 구글 딥마인드가 엑스레이, 피부 사진, 병리 슬라이드, 진료 기록, 단일세포 데이터를 한 번에 검색하는 의료 임베딩 모델을 오픈 모델...</title><link>https://www.threads.net/@choi.openai/post/DhDvL2_D5Ev</link><description>🚨 속보) 구글 딥마인드가 엑스레이, 피부 사진, 병리 슬라이드, 진료 기록, 단일세포 데이터를 한 번에 검색하는 의료 임베딩 모델을 오픈 모델로 공개했습니다.
+
+인터넷 없이 병원 서버나 휴대폰에서 돌아가고, 우간다의 Crane AI Labs는 이미 이 모델로 오프라인 의료 검색 도구를 만들었는데요.
+
+EmbeddingGemma for Biomedicine이 병원 검색을 어떻게 바꾸는지 정리했습니다 🧵</description><pubDate>Thu, 17 Dec 2026 17:41:37 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDvL2_D5Ev</guid></item><item><title>1/ 구글 딥마인드가 의료용 오픈 임베딩 모델 EmbeddingGemma for Biomedicine을 공개했습니다.
+
+흉부 엑스레이, 유방촬영...</title><link>https://www.threads.net/@choi.openai/post/DhDvTGPI7XE</link><description>1/ 구글 딥마인드가 의료용 오픈 임베딩 모델 EmbeddingGemma for Biomedicine을 공개했습니다.
+
+흉부 엑스레이, 유방촬영 영상, 피부 사진, 망막 사진, 병리 슬라이드, 단일세포 유전자 발현 데이터, 진료 기록과 논문을 하나의 좌표 공간에 넣는 모델인데요.
+
+10월 EmbeddingGemma 2 글에서 임베딩 모델은 글이나 사진의 의미를 숫자 768개로 바꿔 좌표처럼 저장하고, 검색할 때는 질문과 가장 가까운 자료를 꺼낸다고 전해 드렸습니다.
+
+이번 모델은 EmbeddingGemma 2에서 출발해 의료 데이터셋 29개로 추가 학습한 모델로, 병원 서버나 노트북, 휴대폰에서 인터넷 없이 검색과 분류를 돌릴 수 있습니다.</description><pubDate>Thu, 17 Dec 2026 17:41:43 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDvTGPI7XE</guid></item><item><title>2/ 의료용 검색 모델을 따로 만든 이유는 두 가지입니다.
+
+범용 임베딩 모델은 주로 웹 글과 일상 사진으로 학습해서, 의료 영상의 특징이나 진...</title><link>https://www.threads.net/@choi.openai/post/DhDvUC3oxc7</link><description>2/ 의료용 검색 모델을 따로 만든 이유는 두 가지입니다.
+
+범용 임베딩 모델은 주로 웹 글과 일상 사진으로 학습해서, 의료 영상의 특징이나 진료 기록 속 전문 용어와 약어를 제대로 잡지 못하는데요.
+
+환자 데이터는 개인정보 규정 때문에 병원 방화벽 안이나 기기 안에 머물러야 하는 경우가 많아, 클라우드 모델 말고도 병원 안에서 돌릴 모델이 필요했습니다.
+
+12월 3일 MedGemma 2 글에서 의사가 환자 한 명을 파악하려면 전자의무기록, 의료 영상 저장 시스템, 약물 데이터베이스, 논문과 병원 지침을 오가며 정보를 모아야 한다고 전해 드렸는데요.
+
+이번 모델은 이렇게 흩어진 자료를 한곳에서 찾게 해 줍니다.</description><pubDate>Thu, 17 Dec 2026 17:41:51 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDvUC3oxc7</guid></item><item><title>3/ 같은 좌표 공간에 넣으면 종류가 다른 자료끼리 바로 비교할 수 있습니다.
+
+판독 보고서 문장으로 비슷한 흉부 엑스레이를 찾거나, 엑스레이 ...</title><link>https://www.threads.net/@choi.openai/post/DhDvU-yI2_Q</link><description>3/ 같은 좌표 공간에 넣으면 종류가 다른 자료끼리 바로 비교할 수 있습니다.
+
+판독 보고서 문장으로 비슷한 흉부 엑스레이를 찾거나, 엑스레이 한 장으로 맞는 보고서를 찾는 식인데요.
+구글 데모는 공개 데이터셋의 흉부 엑스레이 2,737장을 숫자로 바꿔 두고, 한 장을 고르면 나머지 2,736장을 비슷한 순서로 보여 줍니다.
+
+라벨을 따로 학습하지 않고 영상 픽셀만으로 비슷한 사례를 찾으며, 유방촬영 4방향 영상과 피부 사진 1,250건도 같은 방식으로 찾습니다.
+
+10월 EmbeddingGemma 2 글에서 플라밍고 사진과 영상, 분홍빛을 설명하는 문장이 서로 가까운 자리에 놓인다고 전해 드렸는데요.
+
+이번에는 그 자리에 흉부 엑스레이와 판독 보고서가 놓입니다.</description><pubDate>Thu, 17 Dec 2026 17:41:59 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDvU-yI2_Q</guid></item><item><title>애니메이션은 정말 특이점이 온 것 같다..
+
+Kling 4.5가 아직 프리뷰 단계인데도 놀라운 수준의 영상들이 쏟아지고 있습니다.
+
+이미지 한 ...</title><link>https://www.threads.net/@choi.openai/post/DhDn8HdGnii</link><description>애니메이션은 정말 특이점이 온 것 같다..
+
+Kling 4.5가 아직 프리뷰 단계인데도 놀라운 수준의 영상들이 쏟아지고 있습니다.
+
+이미지 한 장과 텍스트 지시만으로 애니메이션을 제작하고, 만화 콘티를 역동적인 액션 영상으로 구현하는데요.
+
+내년 영상 생성 AI의 수준이 어디까지 올라갈지 가늠하기 어렵습니다.
+
+Kling 4.5의 놀라운 활용 사례들을 정리했습니다🧵</description><pubDate>Thu, 17 Dec 2026 16:46:07 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDn8HdGnii</guid></item><item><title>1/ Kling 4.5의 사전 공개 버전을 활용해 이미지 한 장과 프롬프트만으로 영상을 제작했습니다.
+
+시작 프레임(Start Frame)만 제...</title><link>https://www.threads.net/@choi.openai/post/DhDnVxygA5R</link><description>1/ Kling 4.5의 사전 공개 버전을 활용해 이미지 한 장과 프롬프트만으로 영상을 제작했습니다.
+
+시작 프레임(Start Frame)만 제공했으며, 별도의 세부 수정 없이 모델이 생성한 결과물을 그대로 공개했습니다.
+
+x@akuai33</description><pubDate>Thu, 17 Dec 2026 16:46:14 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDnVxygA5R</guid></item><item><title>2/ AI를 활용해 '원피스'의 기어 5 루피와 마블의 헐크가 맞붙는 애니메이션 전투 영상이 제작됐습니다.
+
+서로 다른 작품의 캐릭터를 한 장면...</title><link>https://www.threads.net/@choi.openai/post/DhDnj0UmCx7</link><description>2/ AI를 활용해 '원피스'의 기어 5 루피와 마블의 헐크가 맞붙는 애니메이션 전투 영상이 제작됐습니다.
+
+서로 다른 작품의 캐릭터를 한 장면에 등장시켜 역동적인 전투를 연출했습니다.
+
+x@21_sznn</description><pubDate>Thu, 17 Dec 2026 16:46:22 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDnj0UmCx7</guid></item><item><title>3/ Kling 4.5 Preview를 활용해 시작 프레임 이미지 한 장으로 역동적인 카메라 움직임과 다양한 앵글이 담긴 영상을 제작했습니다.
+...</title><link>https://www.threads.net/@choi.openai/post/DhDno71Do_B</link><description>3/ Kling 4.5 Preview를 활용해 시작 프레임 이미지 한 장으로 역동적인 카메라 움직임과 다양한 앵글이 담긴 영상을 제작했습니다.
+
+별도의 영상 편집 없이 단 한 번의 생성으로 완성했으며, 총 450크레딧을 소모했다고 합니다.
+
+x@0xbisc</description><pubDate>Thu, 17 Dec 2026 16:46:32 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDno71Do_B</guid></item></channel></rss>
