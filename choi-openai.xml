@@ -1,67 +1,70 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Fri, 18 Dec 2026 14:42:07 +0000</lastBuildDate><item><title>🚨 미라 무라티의 Thinking Machines가 실시간 상호작용 모델 Inkling Interaction을 공개했습니다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Fri, 18 Dec 2026 19:21:28 +0000</lastBuildDate><item><title>ㅋㅋ 재미있네요.
 
-보고 듣고 말하는...</title><link>https://www.threads.net/@choi.openai/post/DhF9jsllprX</link><description>🚨 미라 무라티의 Thinking Machines가 실시간 상호작용 모델 Inkling Interaction을 공개했습니다.
+소리를 내지 않고 입 모양만으로 AI에 명령을 내리는 무성 발화 인터페이스 Tacit과 오픈AI의 Skydive를 결합한 사...</title><link>https://www.threads.net/@choi.openai/post/DhGdG_ZCSK_</link><description>ㅋㅋ 재미있네요.
 
-보고 듣고 말하는 동시에 뒤에서 여러 작업을 돌리는데, Artificial Analysis 음성 지수 86.9점으로 Gemini 4 Live(86.6)를 앞섰고 첫 음성까지 0.55초가 걸립니다.
+소리를 내지 않고 입 모양만으로 AI에 명령을 내리는 무성 발화 인터페이스 Tacit과 오픈AI의 Skydive를 결합한 사례가 등장했습니다.
 
-5월 연구 프리뷰 이후 7개월 만에 직접 써 볼 수 있게 됐는데요.
+카페에서도 소리를 내지 않고 입만 움직여 컴퓨터를 조작할 수 있는데요.
 
-무엇이 달라졌는지 정리했습니다 🧵</description><pubDate>Fri, 18 Dec 2026 14:30:16 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhF9jsllprX</guid></item><item><title>1/ Thinking Machines가 12월 17일(현지 시간) 실시간 상호작용 모델 Inkling Interaction을 공개했습니다.
+키보드와 마우스에서 음성으로, 이제는 소리조차 필요 없는 인터페이스로 발전하고 있습니다.
 
-5...</title><link>https://www.threads.net/@choi.openai/post/DhF-MmJI_Sh</link><description>1/ Thinking Machines가 12월 17일(현지 시간) 실시간 상호작용 모델 Inkling Interaction을 공개했습니다.
+결국 레이 커즈와일의 예측처럼 인간과 AI는 결합하게 될 것 같습니다.</description><pubDate>Fri, 18 Dec 2026 19:00:30 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhGdG_ZCSK_</guid></item><item><title>구글이 Windows용 Gemini 앱에도 새로운 기능을 추가했습니다.
 
-5월에 연구 프리뷰로 소개했던 상호작용 모델을 이제 직접 써 볼 수 있게 내놓은 건데요.
+Alt+G 단축키로 작은 채팅창을 띄워 다른 작업을 하면서 Gemini...</title><link>https://www.threads.net/@choi.openai/post/DhGZsD7jSCN</link><description>구글이 Windows용 Gemini 앱에도 새로운 기능을 추가했습니다.
 
-오디오와 영상을 0.2초 단위로 받으면서 동시에 말하고, 상황에 따라 먼저 끼어들거나 기다립니다.
+Alt+G 단축키로 작은 채팅창을 띄워 다른 작업을 하면서 Gemini를 이용할 수 있으며, 현재 열려 있는 특정 창을 Gemini와 공유할 수 있는데요.
 
-미국에 사는 18세 이상이면 Tinker 계정과 결제 수단 인증을 거쳐 플레이그라운드를 무료로 쓸 수 있고, 하루 15번, 한 번에 최대 6분까지 대화할 수 있습니다.
+로컬 폴더를 연결해 컴퓨터에 저장된 파일을 활용하는 기능도 추가됐습니다.</description><pubDate>Fri, 18 Dec 2026 18:30:37 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhGZsD7jSCN</guid></item><item><title>정말 시장을 잘 잡았다는 생각이 듭니다.
 
-개발자용 API는 일부 디자인 파트너에게 먼저 열었고, 대기 명단을 받고 있습니다.</description><pubDate>Fri, 18 Dec 2026 14:30:23 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhF-MmJI_Sh</guid></item><item><title>2/ Thinking Machines는 이 모델의 강점을 대화 속의 지능과 병렬 출력, 두 가지로 설명합니다.
+AI 에이전트의 3D 작업에 특화된 GPU 클라우드 서비스 Voyager Cloud가 공개됐습니다.
+...</title><link>https://www.threads.net/@choi.openai/post/DhGPVmRCdNA</link><description>정말 시장을 잘 잡았다는 생각이 듭니다.
 
-대화 속의 지능은 항상 켜진 채...</title><link>https://www.threads.net/@choi.openai/post/DhF-Nhlo9cf</link><description>2/ Thinking Machines는 이 모델의 강점을 대화 속의 지능과 병렬 출력, 두 가지로 설명합니다.
+AI 에이전트의 3D 작업에 특화된 GPU 클라우드 서비스 Voyager Cloud가 공개됐습니다.
 
-대화 속의 지능은 항상 켜진 채 사용자가 보고 말하고 하는 일을 따라가는 능력인데요. 필요한 것을 미리 짐작해 먼저 말하거나 끼어들고, 때로는 말을 아낍니다.
+MCP나 CLI를 연결하면 AI 에이전트가 클라우드에서 Blender와 Unreal Engine을 실행하고 최대 20배 빠르게 렌더링할 수 있는데요.
 
-병렬 출력은 대화를 이어 가는 동안 에이전트 작업을 별도 흐름으로 나눠 돌리고, 결과가 나오면 다시 대화 속으로 합치는 능력입니다.
+2만 개 이상의 3D 에셋과 Meshy, Tripo 등의 생성형 AI 모델도 제공합니다.
 
-5월 블로그에서는 뒤에서 일하는 에이전트와 상호작용 모델의 협업을 이제 막 시작한 단계라고 적었는데, 이번에 그 부분을 크게 키웠습니다.
+최근 GPT-6.3 Astra 등의 3D 모델링 능력이 크게 향상되면서 GPU 연산 성능도 중요해지고 있습니다.
 
-덕분에 사용자는 대화를 멈추지 않고도 여러 일을 한꺼번에 맡길 수 있습니다.</description><pubDate>Fri, 18 Dec 2026 14:30:31 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhF-Nhlo9cf</guid></item><item><title>3/ 첫 번째 시연은 언제 끼어들지 아는 수학 튜터입니다.
+렌더링 속도가 빨라질수록 AI가 결과물을 확인하고 수정하는 횟수도 늘어나고, 같은 시간 안에 더 높은 품질의 결과물을 만들어낼 수 있기 때문인데요.
 
-수학 학습 앱 Brilliant가 이 모델로 만든 튜터 코지는 숙제 사진을 보자마자...</title><link>https://www.threads.net/@choi.openai/post/DhF-OuTI5w4</link><description>3/ 첫 번째 시연은 언제 끼어들지 아는 수학 튜터입니다.
+앞으로는 인간이 아닌 AI 에이전트를 위한 GPU 인프라 시장도 상당히 커질 것 같습니다.</description><pubDate>Fri, 18 Dec 2026 17:00:10 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhGPVmRCdNA</guid></item><item><title>코딩 에이전트를 쓰고 있다면 꼭 저장해 둘 글입니다.
 
-수학 학습 앱 Brilliant가 이 모델로 만든 튜터 코지는 숙제 사진을 보자마자 1번부터 4번은 맞았고 7번과 8번에 틀린 곳이 있다고 알려 주는데요.
+Claude Code를 만드는 앤트로픽의 애디 오스마니가 에이전트 성능을 가장 크게 올리...</title><link>https://www.threads.net/@choi.openai/post/DhGGQ3mI-eT</link><description>코딩 에이전트를 쓰고 있다면 꼭 저장해 둘 글입니다.
 
-학생이 2(x − 4) − 7 = 11을 풀면서 7을 빼려 하자, 코지는 다음 줄로 넘어가기 전에 멈추게 하고 7을 더해야 할지 빼야 할지 되묻습니다.
+Claude Code를 만드는 앤트로픽의 애디 오스마니가 에이전트 성능을 가장 크게 올리는 방법은 자기 결과를 스스로 확인할 수단을 주는 것이라며, 타입 검사부터 TLA+까지 테스트 여섯 단계를 에이전트 관점에서 풀었는데요.
 
-괄호를 풀 때 4에 2를 곱하지 않은 실수도 학생이 스스로 찾게 이끌어, 학생은 x = 13이라는 답을 직접 구합니다.
+Claude Code로 E2E 테스트를 만드는 7단계와 훅 설정까지 정리했습니다 🧵</description><pubDate>Fri, 18 Dec 2026 15:40:53 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhGGQ3mI-eT</guid></item><item><title>1/ 앤트로픽에서 Claude Code를 만드는 애디 오스마니가 18일 커뮤니티에 'Testing for coding agents'라는 장문을 ...</title><link>https://www.threads.net/@choi.openai/post/DhGGRvYo2Vr</link><description>1/ 앤트로픽에서 Claude Code를 만드는 애디 오스마니가 18일 커뮤니티에 'Testing for coding agents'라는 장문을 올렸습니다.
 
-Brilliant는 실제 선생님이라면 언제 끼어들고 언제 학생이 생각을 이어 가게 둘지를 하나씩 따져 가며 만들었다고 밝혔습니다.</description><pubDate>Fri, 18 Dec 2026 14:30:41 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhF-OuTI5w4</guid></item><item><title>🚨 드디어 나왔구나..
+첫 문장에 결론을 적었는데요.
+에이전트 성능을 끌어올리는 가장 효과적인 방법은 자기 결과를 확인할 수단을 주는 것이고, 자동 검증을 많이 돌릴수록 더 많은 일을 맡길 수 있다는 겁니다.
 
-바이트댄스가 새로운 AI 영상 생성 모델 Seedance 2.6과 Seedance 2.6 Flash를 글로벌 출시했습니...</title><link>https://www.threads.net/@choi.openai/post/DhF3Ysmjqyt</link><description>🚨 드디어 나왔구나..
+검사가 없으면 에이전트는 코드가 맞아 보일 때 멈추고, 사람이 버그를 찾아 설명한 뒤 다음 시도를 기다려야 합니다.
 
-바이트댄스가 새로운 AI 영상 생성 모델 Seedance 2.6과 Seedance 2.6 Flash를 글로벌 출시했습니다.
+검사가 있으면 에이전트가 실패 결과와 오류 메시지를 읽고 사람이 끼어들기 전에 다시 시도합니다.
 
-기존 2.5 대비 프롬프트 이해력과 카메라 제어, 캐릭터 일관성이 개선됐으며, 빠른 액션에서도 자연스러운 움직임과 영화 수준의 조명 및 구도를 구현할 수 있는데요.
+12월 15일 전해드린 애디의 Claude Code 사용법도 Claude에게 자기 결과를 확인할 수단을 주라는 게 요지였습니다.</description><pubDate>Fri, 18 Dec 2026 15:41:00 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhGGRvYo2Vr</guid></item><item><title>2/ 에이전트를 많이 돌릴수록 검증은 더 중요해집니다.
 
-최대 50개의 참조 자료(이미지 30장, 영상 10개, 오디오 10개)를 활용할 수 있으며, 네이티브 4K 영상 생성과 기존 영상 편집 및 확장도 지원합니다.
+사람은 변경 하나를 꼼꼼히 리뷰할 수는 있어도 열 개를 한꺼번에 보지는 못하는데요.
 
-Dreamina 기준 생성 비용은 Seedance 2.6이 초당 0.053달러, Flash가 초당 0.018달러부터 시작합니다.
+...</title><link>https://www.threads.net/@choi.openai/post/DhGGSxgo24m</link><description>2/ 에이전트를 많이 돌릴수록 검증은 더 중요해집니다.
 
-현재 Dreamina, CapCut, HeyGen, BytePlus API 등을 통해 이용할 수 있습니다.</description><pubDate>Fri, 18 Dec 2026 13:30:52 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhF3Ysmjqyt</guid></item><item><title>요즘 스레드에서 가장 핫한 분을 만나 뵈었습니다!
+사람은 변경 하나를 꼼꼼히 리뷰할 수는 있어도 열 개를 한꺼번에 보지는 못하는데요.
 
-앞으로 오픈AI와 관련해 스레드에서 직접 소통해 주신다고 하니, 다들 무조건 팔로우해 두세요...</title><link>https://www.threads.net/@choi.openai/post/DhFtwKQo_Ue</link><description>요즘 스레드에서 가장 핫한 분을 만나 뵈었습니다!
+애디는 Claude Code 팀 코드의 약 90%를 Claude가 쓰고, 검증 루프가 없으면 Claude를 한두 개밖에 못 돌리지만 검증 루프를 갖추면 수십 개를 돌린다고 밝혔는데요.
 
-앞으로 오픈AI와 관련해 스레드에서 직접 소통해 주신다고 하니, 다들 무조건 팔로우해 두세요! 😆
-@soo.openai</description><pubDate>Fri, 18 Dec 2026 12:06:42 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhFtwKQo_Ue</guid></item><item><title>ElevenLabs가 새로운 음성 설계 모델 Voice Design v4를 공개했습니다.
+Claude Code 팀이 검증 방식을 정리한 블로그에서는 별도 채점 모델이 기준표로 Claude의 결과를 확인하게 하자 과제 성공률이 최대 10%p 올랐고, 어려운 문제일수록 효과가 컸습니다.
 
-원하는 목소리의 특징을 텍스트로 설명하면 지역별 억양...</title><link>https://www.threads.net/@choi.openai/post/DhFmJQrjdj2</link><description>ElevenLabs가 새로운 음성 설계 모델 Voice Design v4를 공개했습니다.
+10월 코드 리뷰 글에서 전해드린 것처럼 이 팀은 6월에서 9월 사이 머지한 PR을 두 배 넘게 늘리면서 되돌린 비율은 40% 넘게 줄였습니다.</description><pubDate>Fri, 18 Dec 2026 15:41:08 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhGGSxgo24m</guid></item><item><title>3/ 에이전트가 쓸 수 있는 검사에는 다섯 가지 조건이 있습니다.
 
-원하는 목소리의 특징을 텍스트로 설명하면 지역별 억양부터 음색, 속삭임, 미세한 발음 습관까지 반영한 음성을 생성할 수 있는데요.
+로그인이나 서비스 실행 없이 한 번에 돌릴 수 있어야 하고, 통과와 실패가 ...</title><link>https://www.threads.net/@choi.openai/post/DhGGTu4o2-X</link><description>3/ 에이전트가 쓸 수 있는 검사에는 다섯 가지 조건이 있습니다.
 
-기존 음성을 기반으로 다른 억양을 적용하거나, 나이를 조절하고 새로운 캐릭터의 목소리로 재설계하는 것도 가능합니다.
+로그인이나 서비스 실행 없이 한 번에 돌릴 수 있어야 하고, 통과와 실패가 분명해야 하며, 실패하면 "Test failed"보다 "총액 40달러를 기대했는데 45달러가 나왔다"처럼 쓸모 있는 정보를 줘야 합니다.
 
-Eleven v4에 최적화된 모델로, 생성한 음성은 음성 합성(TTS), Studio, ElevenAgents 등에서 활용할 수 있습니다.
+결과가 매번 같아야 에이전트가 다시 돌려서 넘어가는 일을 막고, 여러 번 돌릴 만큼 빨라야 하는데요. 한 시간 걸리는 테스트는 마지막에 한 번만 돌게 됩니다.
 
-ElevenCreative와 ElevenAPI를 통해 이용할 수 있습니다.</description><pubDate>Fri, 18 Dec 2026 11:00:13 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhFmJQrjdj2</guid></item></channel></rss>
+타입 검사와 린터, 빌드는 이 조건을 이미 다 갖췄으니 가장 먼저 켜라고 했는데요.
+
+10월 Prime Intellect가 코딩 에이전트를 Rust로 다시 쓴 이유도 에이전트가 코드 대부분을 쓸수록 실행 전에 버그를 걸러 주는 컴파일러가 중요해서였습니다.</description><pubDate>Fri, 18 Dec 2026 15:41:16 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhGGTu4o2-X</guid></item></channel></rss>
