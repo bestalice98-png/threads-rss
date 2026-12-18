@@ -1,115 +1,126 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Thu, 17 Dec 2026 19:27:29 +0000</lastBuildDate><item><title>엔비디아가 자사의 첫 의사결정 특화 AI 모델 Nemotron 3.5 Decision 8B를 공개했습니다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Fri, 18 Dec 2026 04:05:50 +0000</lastBuildDate><item><title>ComfyUI가 자체 첫 오픈웨이트 모델 Comfy Tatami를 공개했습니다.
 
-80억 파라미터 규모의 공개형 모델...</title><link>https://www.threads.net/@choi.openai/post/DhD055vDoGr</link><description>엔비디아가 자사의 첫 의사결정 특화 AI 모델 Nemotron 3.5 Decision 8B를 공개했습니다.
+이 모델은 텍스처 이미지 하나만 넣으면 PBR 머티리얼 세트를...</title><link>https://www.threads.net/@choi.openai/post/DhEyvJTCF71</link><description>ComfyUI가 자체 첫 오픈웨이트 모델 Comfy Tatami를 공개했습니다.
 
-80억 파라미터 규모의 공개형 모델로, AI 에이전트가 어떤 도구를 사용할지, 요청을 어떤 모델이나 시스템에 전달할지, 어떤 업무를 우선 처리할지 판단하는 데 특화되어 있는데요.
+이 모델은 텍스처 이미지 하나만 넣으면 PBR 머티리얼 세트를 만들어주는데요.
+베이스 컬러, 노멀, 하이트, 러프니스, AO 맵까지 한 번에 뽑아 Blender, Unreal 등 3D 파이프라인에 바로 연결할 수 있습니다.
 
-GeForce RTX, RTX Spark, DGX Spark 등에서 로컬 구동이 가능합니다.
+텍스트→머티리얼, 이미지→머티리얼 워크플로우를 모두 지원하고, Seamless Tiling 노드도 기본으로 들어갔습니다.
 
-AI 에이전트가 복잡한 작업을 수행할 때 모든 판단을 대형 AI 모델에 맡기는 대신, 경량 특화 모델을 활용해 전체 시스템의 비용과 지연 시간을 줄이는 방향으로 발전하고 있네요.</description><pubDate>Thu, 17 Dec 2026 18:30:43 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhD055vDoGr</guid></item><item><title>허깅페이스 :
-https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4</title><link>https://www.threads.net/@choi.openai/post/DhD07HsDgnD</link><description>허깅페이스 :
-https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4</description><pubDate>Thu, 17 Dec 2026 18:30:53 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhD07HsDgnD</guid></item><item><title>앤트로픽 생물학자들이 요즘 잠을 못 잔다고 합니다.
+즉, 3D 작업에서 꽤 번거로운 영역이던 머티리얼 제작을 더 빠르게 자동화하려는 흐름으로 보입니다.
+오픈소스 생태계에서도 이제 모델 자체를 직접 내놓는 사례가 더 늘어나는 것 같네요.</description><pubDate>Fri, 18 Dec 2026 03:31:00 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhEyvJTCF71</guid></item><item><title>ChatGPT를 매주 12억 명이 쓰고, 그중 90% 넘는 사람이 돈을 내지 않습니다.
 
-매일 아침 Claude가 찾은 발견 수백 개가 피드에 올라오고, 그중 '올해의 발견' 후보...</title><link>https://www.threads.net/@choi.openai/post/DhDvyWFGh6f</link><description>앤트로픽 생물학자들이 요즘 잠을 못 잔다고 합니다.
+같은 보고서에서 오픈AI는 안전 기준을 맞추려고 올해 ...</title><link>https://www.threads.net/@choi.openai/post/DhEsCKhjzuP</link><description>ChatGPT를 매주 12억 명이 쓰고, 그중 90% 넘는 사람이 돈을 내지 않습니다.
 
-매일 아침 Claude가 찾은 발견 수백 개가 피드에 올라오고, 그중 '올해의 발견' 후보급인 4점짜리만 수백 개라고 하는데요.
+같은 보고서에서 오픈AI는 안전 기준을 맞추려고 올해 최첨단 모델 학습을 두 번 멈췄고, AI 연구소가 재귀적 자기개선 지표를 의무적으로 공개해야 한다고 적었는데요.
 
-회사 안에서만 쓰는 내부 모델 Model 7이 이끈 앤트로픽의 생물학 추측 270개를 정리했습니다 🧵</description><pubDate>Thu, 17 Dec 2026 18:00:13 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDvyWFGh6f</guid></item><item><title>1/ 앤트로픽이 Claude가 찾아낸 생물학 발견 후보를 모은 Claude Conjectures를 공개했습니다.
+사용자 숫자와 학습 중단 기록이 한 문서에 함께 실렸습니다.
 
-Claude 에이전트 수천 개...</title><link>https://www.threads.net/@choi.openai/post/DhDxbn6Iwf2</link><description>1/ 앤트로픽이 Claude가 찾아낸 생물학 발견 후보를 모은 Claude Conjectures를 공개했습니다.
+오픈AI의 첫 공익 영향 보고서를 정리했습니다 🧵</description><pubDate>Fri, 18 Dec 2026 02:32:26 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhEsCKhjzuP</guid></item><item><title>1/ 오픈AI가 첫 공익 영향 보고서(Public Benefit Impact Report)를 공개했습니다.
 
-Claude 에이전트 수천 개가 공개 유전체와 단백질 데이터를 뒤져 수만 개의 후보를 냈고, 과학자들이 그중 270개를 골라 다듬었는데요.
+2025년 10월 영리 법인을 공익...</title><link>https://www.threads.net/@choi.openai/post/DhEsCyhDyRV</link><description>1/ 오픈AI가 첫 공익 영향 보고서(Public Benefit Impact Report)를 공개했습니다.
 
-앤트로픽은 이것을 '추측'이라고 부릅니다.
-증거는 탄탄하지만 실험 확인을 기다리는 단계로, 가설보다 한 단계 더 발전한 아이디어라는 설명입니다.
+2025년 10월 영리 법인을 공익법인 OpenAI Group PBC로 바꾼 뒤 처음 내는 연례 보고서인데요. AI 최전선을 인류를 위해 발전시키기, AI의 혜택을 널리 나누기, 사람을 보호하고 통제권을 지키기, 책임 있게 성장하기라는 네 목표별로 올해 성과를 34쪽에 담았습니다.
 
-이 추측을 실험할 연구실에는 최대 1억 달러를 지원합니다.
+목표마다 성공을 어떻게 정의하는지와 올해 무엇을 했는지를 표 한 장에 나란히 적었는데요.
 
-다리오 아모데이가 인터뷰에서 "유전체를 살펴보는 것만으로 발견이 쏟아진다"고 말한 연구가 바로 이것입니다.
+오픈AI는 이 보고서를 매년 내고, 더 해야 할 부분도 함께 밝히겠다고 했습니다.</description><pubDate>Fri, 18 Dec 2026 02:32:31 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhEsCyhDyRV</guid></item><item><title>2/ 보고서는 회사 구조부터 설명합니다.
 
-영상은 생명과학팀을 이끄는 에릭 카우더러에이브럼스의 이야기입니다.</description><pubDate>Thu, 17 Dec 2026 18:00:22 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDxbn6Iwf2</guid></item><item><title>2/ 숫자로 보면 걸러내는 과정이 깔때기처럼 좁아집니다.
+비영리 오픈AI 재단이 공익법인을 지배하며, 이사를 임명하고 교체할 수 있고 주요 경영 결정에 승인권...</title><link>https://www.threads.net/@choi.openai/post/DhEsDj2jwdB</link><description>2/ 보고서는 회사 구조부터 설명합니다.
 
-논문에 따르면 에이전트들은 고유한 단서 230만 개를 찾았고, 다른 에이전트가 그중 ...</title><link>https://www.threads.net/@choi.openai/post/DhDxctVI1vC</link><description>2/ 숫자로 보면 걸러내는 과정이 깔때기처럼 좁아집니다.
+비영리 오픈AI 재단이 공익법인을 지배하며, 이사를 임명하고 교체할 수 있고 주요 경영 결정에 승인권을 갖는데요.
 
-논문에 따르면 에이전트들은 고유한 단서 230만 개를 찾았고, 다른 에이전트가 그중 33만 1천 개를 유망하다고 보고 이어서 검토했습니다.
+이 권리는 재단의 지분과 별개로 설계됐고, 공익법인이 상장하더라도 재단의 통제가 유지되도록 만들었다고 적었습니다.
 
-에이전트끼리 서로 결과를 주고받아, 다른 작업의 단서를 엮어 나온 단서도 많았습니다.
+재단 이사 대부분이 공익법인 이사회에도 들어가 있고, 재단의 독립 이사 두 명은 의결권 없는 참관인으로 참여합니다.
 
-에이전트가 증거와 파급력으로 다시 걸러 약 6만 개를 과학자용 포럼에 올렸고, 과학자 17명이 상위 690개를 검토해 270개를 추측으로 확정했는데요.
+안전과 보안 결정에서는 공익법인 이사회가 법에 따라 사명만 고려해야 하는데요.
+재단의 안전보안위원회는 안전 대책을 요구할 수 있고, 모델과 AI 시스템의 출시를 멈추게 할 권한까지 갖고 있습니다.</description><pubDate>Fri, 18 Dec 2026 02:32:38 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhEsDj2jwdB</guid></item><item><title>3/ ChatGPT 주간 사용자는 10월 집계로 12억 명입니다.
 
-앤트로픽 과학자들은 이 정도로 강한 아이디어를 보통 1년에 몇 개만 떠올려도 운이 좋은 편이라고 말합니다.
+180개 국가와 지역에서 150개 가까운 언어로 쓰는데요.
+9월에는 주간 사...</title><link>https://www.threads.net/@choi.openai/post/DhEsEQDj4J4</link><description>3/ ChatGPT 주간 사용자는 10월 집계로 12억 명입니다.
 
-그중 4개는 이미 실험실에서 1차 확인까지 마쳤습니다.</description><pubDate>Thu, 17 Dec 2026 18:00:31 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDxctVI1vC</guid></item><item><title>3/ 단서 대부분은 Claude가 DNA를 직접 읽는 '게놈 게이징'에서 나왔습니다.
+180개 국가와 지역에서 150개 가까운 언어로 쓰는데요.
+9월에는 주간 사용자의 90% 가까이가 미국 밖에 있었고, 개인 요금제 성인 사용자의 절반 넘게 영어가 아닌 언어를 주로 썼습니다.
 
-세균, 진핵생물, 바이러스 유전체 53만여 개에서 6천억...</title><link>https://www.threads.net/@choi.openai/post/DhDxdqkI79o</link><description>3/ 단서 대부분은 Claude가 DNA를 직접 읽는 '게놈 게이징'에서 나왔습니다.
+성장 속도는 중남미가 가장 빨랐고, 새 사용자는 아시아태평양에서 가장 많이 늘었는데요. 가장 큰 시장은 인도이고, 사용자의 90% 넘게 무료로 씁니다.
 
-세균, 진핵생물, 바이러스 유전체 53만여 개에서 6천억 개 염기를 최대 6만 4천 글자씩 잘라 주고, 분석 소프트웨어 없이 읽게 했는데요.
+12월 1일 ChatGPT 4주년 글에서 주간 사용자가 2025년 8월 7억 명, 올해 2월 8억 명을 거쳐 10월 12억 명을 넘었다고 전해 드렸는데요. 8개월 사이 4억 명이 늘었습니다.</description><pubDate>Fri, 18 Dec 2026 02:32:43 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhEsEQDj4J4</guid></item><item><title>🚨 미스트랄이 엔비디아와 처음부터 함께 학습한 오픈웨이트 모델 Mistral 5 Nano와 Flash를 공개했습니다.
 
-Claude가 읽으며 적은 관찰은 2억 8천만 개였고, 그중 상위 1.5%를 도구를 쓰는 에이전트가 하나에 최대 4시간씩 데이터베이스와 문헌으로 다시 확인했습니다.
+Artificial An...</title><link>https://www.threads.net/@choi.openai/post/DhEf85wDQjF</link><description>🚨 미스트랄이 엔비디아와 처음부터 함께 학습한 오픈웨이트 모델 Mistral 5 Nano와 Flash를 공개했습니다.
 
-9월 소개한 ART 효소도 에이전트 950개가 21시간 동안 DNA를 뒤져 찾았는데, 이번엔 판이 훨씬 커졌습니다.
+Artificial Analysis는 Flash를 중국 밖에서 만든 오픈웨이트 가운데 가장 똑똑한 모델로 평가했고, H100 한 장에서 돌아가는 Nano는 사이버 지수에서 2조 8천억 파라미터 Kimi K3.1 Pro와 같은 점수를 냈는데요.
 
-단백질 수십억 개를 담은 mgdb는 Claude 커넥터로, 구조 비교 도구 VIA-align은 오픈소스로 함께 공개됐습니다.</description><pubDate>Thu, 17 Dec 2026 18:00:38 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDxdqkI79o</guid></item><item><title>🚨 속보) 구글 딥마인드가 엑스레이, 피부 사진, 병리 슬라이드, 진료 기록, 단일세포 데이터를 한 번에 검색하는 의료 임베딩 모델을 오픈 모델...</title><link>https://www.threads.net/@choi.openai/post/DhDvL2_D5Ev</link><description>🚨 속보) 구글 딥마인드가 엑스레이, 피부 사진, 병리 슬라이드, 진료 기록, 단일세포 데이터를 한 번에 검색하는 의료 임베딩 모델을 오픈 모델로 공개했습니다.
+마그넷 링크로 먼저 풀린 두 모델과 미스트랄의 다음 계획을 정리했습니다 🧵</description><pubDate>Fri, 18 Dec 2026 02:00:05 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhEf85wDQjF</guid></item><item><title>1/ 미스트랄이 12월 18일 새벽 새 오픈웨이트 모델 Mistral 5 Nano와 Flash를 공개했습니다.
 
-인터넷 없이 병원 서버나 휴대폰에서 돌아가고, 우간다의 Crane AI Labs는 이미 이 모델로 오프라인 의료 검색 도구를 만들었는데요.
+한국시간 0시 27분 공식 계정...</title><link>https://www.threads.net/@choi.openai/post/DhEoV40j3hW</link><description>1/ 미스트랄이 12월 18일 새벽 새 오픈웨이트 모델 Mistral 5 Nano와 Flash를 공개했습니다.
 
-EmbeddingGemma for Biomedicine이 병원 검색을 어떻게 바꾸는지 정리했습니다 🧵</description><pubDate>Thu, 17 Dec 2026 17:41:37 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDvL2_D5Ev</guid></item><item><title>1/ 구글 딥마인드가 의료용 오픈 임베딩 모델 EmbeddingGemma for Biomedicine을 공개했습니다.
+한국시간 0시 27분 공식 계정에 토렌트 마그넷 링크만 먼저 올렸고, 3시간 뒤 발표문과 성능표를 냈는데요.
+미스트랄은 두 모델을 체급 대비 역대 최고의 오픈 모델이라고 소개했습니다.
 
-흉부 엑스레이, 유방촬영...</title><link>https://www.threads.net/@choi.openai/post/DhDvTGPI7XE</link><description>1/ 구글 딥마인드가 의료용 오픈 임베딩 모델 EmbeddingGemma for Biomedicine을 공개했습니다.
+공식 별명은 NemoChonks입니다.
+10월 Mistral Large 4의 별칭이 뚱냥이라는 뜻의 'Le Chonk'였다고 전해 드렸는데요.
 
-흉부 엑스레이, 유방촬영 영상, 피부 사진, 망막 사진, 병리 슬라이드, 단일세포 유전자 발현 데이터, 진료 기록과 논문을 하나의 좌표 공간에 넣는 모델인데요.
+이번에는 엔비디아 Nemotron의 Nemo와 뚱냥이를 합친 이름을 지었고, 발표 영상에도 살찐 주황 고양이 두 마리가 나옵니다.</description><pubDate>Fri, 18 Dec 2026 02:00:11 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhEoV40j3hW</guid></item><item><title>2/ 마그넷 링크는 토렌트 파일을 받기 위한 주소입니다.
 
-10월 EmbeddingGemma 2 글에서 임베딩 모델은 글이나 사진의 의미를 숫자 768개로 바꿔 좌표처럼 저장하고, 검색할 때는 질문과 가장 가까운 자료를 꺼낸다고 전해 드렸습니다.
+회사 서버 한곳에서 내려받는 대신 파일을 받은 사람들이 서로 조각을 나눠 주는 방식이...</title><link>https://www.threads.net/@choi.openai/post/DhEoW6djxzf</link><description>2/ 마그넷 링크는 토렌트 파일을 받기 위한 주소입니다.
 
-이번 모델은 EmbeddingGemma 2에서 출발해 의료 데이터셋 29개로 추가 학습한 모델로, 병원 서버나 노트북, 휴대폰에서 인터넷 없이 검색과 분류를 돌릴 수 있습니다.</description><pubDate>Thu, 17 Dec 2026 17:41:43 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDvTGPI7XE</guid></item><item><title>2/ 의료용 검색 모델을 따로 만든 이유는 두 가지입니다.
+회사 서버 한곳에서 내려받는 대신 파일을 받은 사람들이 서로 조각을 나눠 주는 방식이라, 올린 쪽이 서버를 운영하지 않아도 파일이 퍼지는데요.
 
-범용 임베딩 모델은 주로 웹 글과 일상 사진으로 학습해서, 의료 영상의 특징이나 진...</title><link>https://www.threads.net/@choi.openai/post/DhDvUC3oxc7</link><description>2/ 의료용 검색 모델을 따로 만든 이유는 두 가지입니다.
+미스트랄이 올린 파일 이름은 NemoChonk.2026.Nano.95BA7B.MXFP4-MiSTRAL과 NemoChonk.2026.Flash.422BA24B.MXFP4-MiSTRAL입니다.
+영화 공유 파일처럼 연도, 크기, 형식, 배포자 이름을 점으로 이어 지었습니다.
 
-범용 임베딩 모델은 주로 웹 글과 일상 사진으로 학습해서, 의료 영상의 특징이나 진료 기록 속 전문 용어와 약어를 제대로 잡지 못하는데요.
+MXFP4는 가중치를 4비트로 압축한 형식입니다.
 
-환자 데이터는 개인정보 규정 때문에 병원 방화벽 안이나 기기 안에 머물러야 하는 경우가 많아, 클라우드 모델 말고도 병원 안에서 돌릴 모델이 필요했습니다.
+모델 설명과 라이선스는 3시간 뒤 발표문이 나오고 나서야 공개됐습니다.</description><pubDate>Fri, 18 Dec 2026 02:00:19 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhEoW6djxzf</guid></item><item><title>3/ 미스트랄은 3년 전에도 같은 방식으로 모델을 공개했습니다.
 
-12월 3일 MedGemma 2 글에서 의사가 환자 한 명을 파악하려면 전자의무기록, 의료 영상 저장 시스템, 약물 데이터베이스, 논문과 병원 지침을 오가며 정보를 모아야 한다고 전해 드렸는데요.
+2023년 12월 8일 미스트랄은 발표문 없이 토렌트 링크 하나로 Mixtra...</title><link>https://www.threads.net/@choi.openai/post/DhEoXywj86J</link><description>3/ 미스트랄은 3년 전에도 같은 방식으로 모델을 공개했습니다.
 
-이번 모델은 이렇게 흩어진 자료를 한곳에서 찾게 해 줍니다.</description><pubDate>Thu, 17 Dec 2026 17:41:51 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDvUC3oxc7</guid></item><item><title>3/ 같은 좌표 공간에 넣으면 종류가 다른 자료끼리 바로 비교할 수 있습니다.
+2023년 12월 8일 미스트랄은 발표문 없이 토렌트 링크 하나로 Mixtral 8x7B를 풀었는데요.
+그 무렵 미스트랄은 EU AI법 논쟁 한가운데 있었고, 유럽의회에 오픈소스 AI 규제를 완화해 달라고 로비한다는 보도가 나왔습니다. EU가 AI법 잠정 합의를 마친 날도 같은 12월 8일이었습니다.
 
-판독 보고서 문장으로 비슷한 흉부 엑스레이를 찾거나, 엑스레이 ...</title><link>https://www.threads.net/@choi.openai/post/DhDvU-yI2_Q</link><description>3/ 같은 좌표 공간에 넣으면 종류가 다른 자료끼리 바로 비교할 수 있습니다.
+이번 공식 게시물에도 7B 시절로 돌아간다는 문장이 들어갔는데요.
+발표문은 3년 전 Mistral 7B가 작은 모델도 체급 이상의 성능을 낼 수 있음을 보여 줬고, Nano가 그 후계자라고 적었습니다.</description><pubDate>Fri, 18 Dec 2026 02:00:26 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhEoXywj86J</guid></item><item><title>🚨 메타가 Muse의 실시간 음성 모델을 API로 공개했습니다.
 
-판독 보고서 문장으로 비슷한 흉부 엑스레이를 찾거나, 엑스레이 한 장으로 맞는 보고서를 찾는 식인데요.
-구글 데모는 공개 데이터셋의 흉부 엑스레이 2,737장을 숫자로 바꿔 두고, 한 장을 고르면 나머지 2,736장을 비슷한 순서로 보여 줍니다.
+외부 평가에서 구글 Gemini 4 Live와 같은 86.6점을 받았는데, 가...</title><link>https://www.threads.net/@choi.openai/post/DhEePcEpQa5</link><description>🚨 메타가 Muse의 실시간 음성 모델을 API로 공개했습니다.
 
-라벨을 따로 학습하지 않고 영상 픽셀만으로 비슷한 사례를 찾으며, 유방촬영 4방향 영상과 피부 사진 1,250건도 같은 방식으로 찾습니다.
+외부 평가에서 구글 Gemini 4 Live와 같은 86.6점을 받았는데, 가격은 상위 7개 모델 가운데 나머지의 절반도 안 되는 시간당 1.41달러입니다.
 
-10월 EmbeddingGemma 2 글에서 플라밍고 사진과 영상, 분홍빛을 설명하는 문장이 서로 가까운 자리에 놓인다고 전해 드렸는데요.
+안경과 Charm까지 이어지는 메타의 음성 전략을 정리했습니다 🧵</description><pubDate>Fri, 18 Dec 2026 00:34:10 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhEePcEpQa5</guid></item><item><title>1/ 메타가 12월 17일(현지 시간) 음성 모델 Muse Realtime Voice를 Meta Model API로 공개했습니다.
 
-이번에는 그 자리에 흉부 엑스레이와 판독 보고서가 놓입니다.</description><pubDate>Thu, 17 Dec 2026 17:41:59 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDvU-yI2_Q</guid></item><item><title>애니메이션은 정말 특이점이 온 것 같다..
+사람 목소리...</title><link>https://www.threads.net/@choi.openai/post/DhEehNbCNLg</link><description>1/ 메타가 12월 17일(현지 시간) 음성 모델 Muse Realtime Voice를 Meta Model API로 공개했습니다.
 
-Kling 4.5가 아직 프리뷰 단계인데도 놀라운 수준의 영상들이 쏟아지고 있습니다.
+사람 목소리를 듣고 바로 목소리로 답하는 음성 모델로, 이미 Muse 앱에서 수백만 건의 대화를 처리하고 있는데요.
 
-이미지 한 ...</title><link>https://www.threads.net/@choi.openai/post/DhDn8HdGnii</link><description>애니메이션은 정말 특이점이 온 것 같다..
+11월 Muse 앱에 들어온 실시간 음성 통화와 표정 아바타도 이 모델 위에서 돌아갑니다.
 
-Kling 4.5가 아직 프리뷰 단계인데도 놀라운 수준의 영상들이 쏟아지고 있습니다.
+이제 개발자도 분당 0.02달러, 시간당 1.2달러에 같은 목소리를 자기 서비스에 넣을 수 있습니다.
 
-이미지 한 장과 텍스트 지시만으로 애니메이션을 제작하고, 만화 콘티를 역동적인 액션 영상으로 구현하는데요.
+메타는 자체 실시간 추론 플랫폼에서 수백 밀리초 안에 대답한다고 밝혔습니다.
 
-내년 영상 생성 AI의 수준이 어디까지 올라갈지 가늠하기 어렵습니다.
+알렉산더 왕은 성능과 가격을 함께 볼 때 가장 효율적인 지점에 선 모델이라고 소개했습니다.</description><pubDate>Fri, 18 Dec 2026 00:34:20 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhEehNbCNLg</guid></item><item><title>2/ 주목할 점은 말하는 동안 생각하고 일한다는 겁니다.
 
-Kling 4.5의 놀라운 활용 사례들을 정리했습니다🧵</description><pubDate>Thu, 17 Dec 2026 16:46:07 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDn8HdGnii</guid></item><item><title>1/ Kling 4.5의 사전 공개 버전을 활용해 이미지 한 장과 프롬프트만으로 영상을 제작했습니다.
+조회나 검색이 필요한 일이 들어오면, 음성 모델은 대화를 이어 가면서 그 일을 Mus...</title><link>https://www.threads.net/@choi.openai/post/DhEeioCCPOL</link><description>2/ 주목할 점은 말하는 동안 생각하고 일한다는 겁니다.
 
-시작 프레임(Start Frame)만 제...</title><link>https://www.threads.net/@choi.openai/post/DhDnVxygA5R</link><description>1/ Kling 4.5의 사전 공개 버전을 활용해 이미지 한 장과 프롬프트만으로 영상을 제작했습니다.
+조회나 검색이 필요한 일이 들어오면, 음성 모델은 대화를 이어 가면서 그 일을 Muse 텍스트 모델이나 개발자가 이미 운영하는 에이전트에게 넘깁니다.
 
-시작 프레임(Start Frame)만 제공했으며, 별도의 세부 수정 없이 모델이 생성한 결과물을 그대로 공개했습니다.
+결과가 돌아오면 사용자 말을 끊지 않고 다음 대답에 섞어 전하는데요.
 
-x@akuai33</description><pubDate>Thu, 17 Dec 2026 16:46:14 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDnVxygA5R</guid></item><item><title>2/ AI를 활용해 '원피스'의 기어 5 루피와 마블의 헐크가 맞붙는 애니메이션 전투 영상이 제작됐습니다.
+표지 영상의 항공편 상담도 예약 조회를 맡겨 둔 채, 그사이 창가와 통로 중 어느 좌석이 좋은지 먼저 묻습니다.
 
-서로 다른 작품의 캐릭터를 한 장면...</title><link>https://www.threads.net/@choi.openai/post/DhDnj0UmCx7</link><description>2/ AI를 활용해 '원피스'의 기어 5 루피와 마블의 헐크가 맞붙는 애니메이션 전투 영상이 제작됐습니다.
+아래 영상에서는 에스프레소를 쏟은 사용자가 수건으로 닦는 사이, Muse는 백식초를 울에 써도 되는지 웹 검색을 맡겨 두고 대화를 이어 갑니다.
 
-서로 다른 작품의 캐릭터를 한 장면에 등장시켜 역동적인 전투를 연출했습니다.
+11월 글에서 Muse가 대화하는 동안 일을 맡아 진행한다고 썼는데, 이번에 그 구조를 개발자에게 연 셈입니다.</description><pubDate>Fri, 18 Dec 2026 00:34:32 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhEeioCCPOL</guid></item><item><title>3/ 외부 평가를 보면 메타가 왜 자신 있게 내놨는지 보입니다.
 
-x@21_sznn</description><pubDate>Thu, 17 Dec 2026 16:46:22 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDnj0UmCx7</guid></item><item><title>3/ Kling 4.5 Preview를 활용해 시작 프레임 이미지 한 장으로 역동적인 카메라 움직임과 다양한 앵글이 담긴 영상을 제작했습니다.
-...</title><link>https://www.threads.net/@choi.openai/post/DhDno71Do_B</link><description>3/ Kling 4.5 Preview를 활용해 시작 프레임 이미지 한 장으로 역동적인 카메라 움직임과 다양한 앵글이 담긴 영상을 제작했습니다.
+Artificial Analysis 음성 지수에서 Muse Realtime V...</title><link>https://www.threads.net/@choi.openai/post/DhEekKOiCXr</link><description>3/ 외부 평가를 보면 메타가 왜 자신 있게 내놨는지 보입니다.
 
-별도의 영상 편집 없이 단 한 번의 생성으로 완성했으며, 총 450크레딧을 소모했다고 합니다.
+Artificial Analysis 음성 지수에서 Muse Realtime Voice는 86.6점으로 5위에 올라, 구글 Gemini 4 Live와 같은 점수를 받았는데요.
 
-x@0xbisc</description><pubDate>Thu, 17 Dec 2026 16:46:32 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhDno71Do_B</guid></item></channel></rss>
+놀라운 점은 가격입니다. 시간당 1.41달러로, 상위 7개 모델 가운데 나머지 모델의 절반도 안 됩니다.
+
+질문 한 건을 처리하는 평균 비용은 0.007달러로, Gemini 4 Live(0.021달러)의 3분의 1, 1위 Gemini Live Duplex 1(0.042달러)의 6분의 1입니다.
+
+고객 상담 통화에서 도구를 쓰는 능력을 평가하는 τ-Voice 2.0에서도 83.8%로, 바로 앞 Duplex 1(84.7%)과 0.9%p 차이입니다.
+
+1.41달러에는 뒤에서 추론을 맡는 Muse Ember 1.0 사용료 0.21달러가 포함됐습니다.</description><pubDate>Fri, 18 Dec 2026 00:34:45 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhEekKOiCXr</guid></item></channel></rss>
