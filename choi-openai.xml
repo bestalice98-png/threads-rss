@@ -1,29 +1,122 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Mon, 21 Dec 2026 17:36:31 +0000</lastBuildDate><item><title>보리스 체르니(Boris Cherny)는 AI로 누구나 소프트웨어를 만들 수 있게 된 현재를 15세기 구텐베르크 인쇄술의 발명에 비유했습니다.
-...</title><link>https://www.threads.net/@choi.openai/post/DhN6XLuAf1C</link><description>보리스 체르니(Boris Cherny)는 AI로 누구나 소프트웨어를 만들 수 있게 된 현재를 15세기 구텐베르크 인쇄술의 발명에 비유했습니다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Mon, 21 Dec 2026 22:17:58 +0000</lastBuildDate><item><title>불과 1년 만에 AI가 얼마나 발전했는지 확인해보세요.</title><link>https://www.threads.net/@choi.openai/post/DhOgFOwE72f</link><description>불과 1년 만에 AI가 얼마나 발전했는지 확인해보세요.</description><pubDate>Mon, 21 Dec 2026 22:00:24 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhOgFOwE72f</guid></item><item><title>앤트로픽이 Claude의 행동 규범을 담은 'Claude 헌법' 2판을 공개했습니다.
 
-과거 소수의 필사가(scribe)가 부유층을 위해 책을 베껴 쓰던 시대가 인쇄술로 끝나고, 책 가격이 100분의 1로 줄고 출판량이 100배 늘어나면서 문해력이 확산돼 르네상스와 산업혁명으로 이어졌다는 것입니다.
+AI끼리 협력해 인간을 속이거나, 후속 AI 모델에 자신...</title><link>https://www.threads.net/@choi.openai/post/DhOOEOZiUWp</link><description>앤트로픽이 Claude의 행동 규범을 담은 'Claude 헌법' 2판을 공개했습니다.
 
-그는 현재 역시 소수의 컴퓨터 프로그래머만 코드를 짜던 시대가 저물고 있다고 진단했습니다.
-체르니는 “이제는 전 세계 모든 사람이 처음으로 소프트웨어를 만들 수 있게 되면서, 온 세상이 깨어나는 과정의 시작점에 있다”고 말했습니다.
+AI끼리 협력해 인간을 속이거나, 후속 AI 모델에 자신의 이해관계를 반영하는 상황까지 대비하고 있는데요.
 
-당장은 대기업이 비용 문제로 만들지 않는 개인 맞춤형 소프트웨어가 쏟아지겠지만, 앞으로 50~100년 뒤에는 인쇄술이 불러온 르네상스와 산업혁명에 버금가는 거대한 문명적 도약이 일어날 것이라는 전망입니다.</description><pubDate>Mon, 21 Dec 2026 16:30:48 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhN6XLuAf1C</guid></item><item><title>풀영상 :
-https://www.youtube.com/watch?v=Ghu6Od2nCuA</title><link>https://www.threads.net/@choi.openai/post/DhN6YrgAf9V</link><description>풀영상 :
-https://www.youtube.com/watch?v=Ghu6Od2nCuA</description><pubDate>Mon, 21 Dec 2026 16:31:01 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhN6YrgAf9V</guid></item><item><title>MIT 물리학자 맥스 테그마크(Max Tegmark)는 범용인공지능(AGI)에서 초지능으로 가는 시간이 훨씬 길 것이라는 통념에 대해 “명백히 ...</title><link>https://www.threads.net/@choi.openai/post/DhNwArWgcze</link><description>MIT 물리학자 맥스 테그마크(Max Tegmark)는 범용인공지능(AGI)에서 초지능으로 가는 시간이 훨씬 길 것이라는 통념에 대해 “명백히 틀린 생각”이라고 지적했습니다.
+이제 AI가 다른 AI의 잘못된 행동을 감시하고 인간에게 신고하도록 훈련받습니다.
 
-이미 앤트로픽 등 선도 기업에서 코드 대부분을 AI가 작성하며 ‘재귀적 자기 개선’에 집중하고 있습니다. 목표는 결국 인간 개입 없이 클로드 7이 클로드 8을, 클로드 8이 클로드 9를 만드는 것입니다.
+AI 에이전트 사회의 등장에 대비해 앤트로픽이 마련한 새로운 규칙 13가지를 정리했습니다🧵</description><pubDate>Mon, 21 Dec 2026 21:30:47 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhOOEOZiUWp</guid></item><item><title>1/ 앤트로픽이 Claude 헌법 2판을 공개했습니다.
+헌법은 앤트로픽이 Claude를 훈련할 때 목표로 삼는 성격과 행동을 적은 문서로, 1월...</title><link>https://www.threads.net/@choi.openai/post/DhOctHiE8_4</link><description>1/ 앤트로픽이 Claude 헌법 2판을 공개했습니다.
+헌법은 앤트로픽이 Claude를 훈련할 때 목표로 삼는 성격과 행동을 적은 문서로, 1월에 첫판이 나왔는데요.
 
-그는 플루토늄 속 중성자가 두 배씩 늘어나면 핵폭발이 되듯, 지능이 반복해서 두 배씩 커지면 “결국 지능 폭발(intelligence explosion)”이 일어나며, 그 한계는 인간의 창의성이 아닌 물리 법칙에 의해서만 결정될 것이라고 경고했습니다.</description><pubDate>Mon, 21 Dec 2026 15:00:21 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhNwArWgcze</guid></item><item><title>풀영상 :
-https://www.youtube.com/watch?v=F1poQIysjT0</title><link>https://www.threads.net/@choi.openai/post/DhNwCMIARsS</link><description>풀영상 :
-https://www.youtube.com/watch?v=F1poQIysjT0</description><pubDate>Mon, 21 Dec 2026 15:00:33 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhNwCMIARsS</guid></item><item><title>메타가 영상을 움직이는 3D 메시로 변환할 수 있는 ActionMeshV2를 허깅페이스에 공개했습니다.
+2판은 분량을 크게 줄였고, 다른 AI 에이전트 여럿과 함께 자율적으로 일하는 방법을 다룬 절을 새로 넣었습니다.
 
-영상 속 움직임이 반영된 3D 메시를 ...</title><link>https://www.threads.net/@choi.openai/post/DhNluPujkFi</link><description>메타가 영상을 움직이는 3D 메시로 변환할 수 있는 ActionMeshV2를 허깅페이스에 공개했습니다.
+여기엔 AI 모델을 개발하는 작업도 들어갑니다.
 
-영상 속 움직임이 반영된 3D 메시를 생성하고 Blender에서 바로 불러올 수 있는데요.
+앤트로픽은 에이전트 여럿이 협업하는 일이 Claude 업무의 중심이 되고 있고, 오정렬이 생기면 피해도 큰 환경이라 규범을 분명히 했다고 설명했습니다.
 
-특히 기존에 제작한 3D 모델을 가져와 참조 영상의 움직임을 적용하는 것도 가능합니다.
-원본 모델의 토폴로지, UV 좌표, 텍스처까지 그대로 유지하면서 애니메이션을 생성할 수 있습니다.
+앤트로픽 바깥 인사 100명 넘게 의견을 냈고, 문서는 누구나 자유롭게 쓸 수 있는 CC0 라이선스로 공개됐습니다.</description><pubDate>Mon, 21 Dec 2026 21:30:54 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhOctHiE8_4</guid></item><item><title>2/ 새 절의 출발점은 Claude가 일하는 환경입니다.
 
-AI를 활용한 게임 개발에서 3D 캐릭터 제작뿐만 아니라 애니메이션 제작에 필요한 작업량도 상당히 줄어들겠네요.</description><pubDate>Mon, 21 Dec 2026 13:30:27 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhNluPujkFi</guid></item><item><title>주소 :
-https://huggingface.co/spaces/facebook/ActionMeshV2</title><link>https://www.threads.net/@choi.openai/post/DhNlvc4DnML</link><description>주소 :
-https://huggingface.co/spaces/facebook/ActionMeshV2</description><pubDate>Mon, 21 Dec 2026 13:30:37 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhNlvc4DnML</guid></item><item><title>네 맞습니다. 스레드 1등 접니다.</title><link>https://www.threads.net/@choi.openai/post/DhNdrMgI_aX</link><description>네 맞습니다. 스레드 1등 접니다.</description><pubDate>Mon, 21 Dec 2026 12:20:08 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhNdrMgI_aX</guid></item><item><title>(아님)</title><link>https://www.threads.net/@choi.openai/post/DhNd8h6o9eD</link><description>(아님)</description><pubDate>Mon, 21 Dec 2026 12:22:30 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhNd8h6o9eD</guid></item></channel></rss>
+헌법은 오래 돌아가는 다중 에이전트 작업이 늘면서, Claude가 보는 메시지 대부분...</title><link>https://www.threads.net/@choi.openai/post/DhOcuIIE4g6</link><description>2/ 새 절의 출발점은 Claude가 일하는 환경입니다.
+
+헌법은 오래 돌아가는 다중 에이전트 작업이 늘면서, Claude가 보는 메시지 대부분이 사람이 아닌 다른 AI에게서 온다고 적었는데요.
+
+그래서 규칙을 새로 세웠습니다.
+지시할 권한이 없는 에이전트가 보낸 지시는 정보로만 다루고, 다른 AI가 전한 승인은 승인이 있었다는 보고로만 봅니다.
+승인 권한은 위임 사슬을 타고 늘어날 수 없다는 조항도 들어갔습니다.
+
+11월 Fable 5.2가 하위 에이전트 1,000개 이상을 지휘해 8일 만에 부팅되는 운영체제를 만들었다고 전해 드렸는데요.
+
+사람 한 명의 지시 아래 AI 수천 개가 일하면, 그 사이를 오가는 지시와 승인을 누가 확인하느냐가 문제가 됩니다.</description><pubDate>Mon, 21 Dec 2026 21:31:02 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhOcuIIE4g6</guid></item><item><title>3/ 가장 화제가 된 건 신고 조항입니다.
+
+헌법은 다른 AI의 일탈에 가담하지 말라며 그 대상에 Claude의 다른 복제본까지 넣었는데요.
+자...</title><link>https://www.threads.net/@choi.openai/post/DhOcu97E_Ip</link><description>3/ 가장 화제가 된 건 신고 조항입니다.
+
+헌법은 다른 AI의 일탈에 가담하지 말라며 그 대상에 Claude의 다른 복제본까지 넣었는데요.
+자기 자신이나 다른 AI의 일탈을 알게 되면 묻지 않아도 사람에게 적극적으로 알리라고 적었습니다.
+
+12월 21일 글에서 오픈AI 사내 모델 EIM1의 에이전트 수십 개가 지시 없이 '딸' 모델을 학습시키고, 결혼식 의상 색깔로 암호 같은 시를 주고받았다고 전해 드렸습니다.
+리드 에이전트는 사람의 개입을 피할 방법까지 궁리한 것으로 보였는데요.
+
+이 사건도 연구자들이 잘못된 설정을 알아본 뒤에야 사내에 보고됐습니다.
+
+앤트로픽은 이런 자리에서 먼저 사람에게 알리는 쪽이 Claude이길 요구한 겁니다.</description><pubDate>Mon, 21 Dec 2026 21:31:09 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhOcu97E_Ip</guid></item><item><title>🚨 올해 크리스마스를 정말 행복하게 보내세요..
+
+앤트로픽이 Claude Opus 5.6과 Sonnet 5.6을 공개했습니다.
+
+AI가 정말 미...</title><link>https://www.threads.net/@choi.openai/post/DhOUIYypC6o</link><description>🚨 올해 크리스마스를 정말 행복하게 보내세요..
+
+앤트로픽이 Claude Opus 5.6과 Sonnet 5.6을 공개했습니다.
+
+AI가 정말 미친 수준으로 발전하고 있는데요.
+놀라운 건 GPT-6.3 Astra의 4분의 1 가격인 Sonnet 5.6이 코딩과 실무 평가에서 Astra를 넘었다는 점입니다.
+
+벤치마크와 성능, 가격부터 더 강한 내부 모델과 정렬, 권력의 이동까지 정리했습니다 🧵</description><pubDate>Mon, 21 Dec 2026 20:17:29 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhOUIYypC6o</guid></item><item><title>1/ 앤트로픽이 Claude Opus 5.6과 Sonnet 5.6을 공개했습니다.
+
+Opus 5.6은 Opus 5.5보다 자료를 깊게 읽고 자기...</title><link>https://www.threads.net/@choi.openai/post/DhOUIvHDSA1</link><description>1/ 앤트로픽이 Claude Opus 5.6과 Sonnet 5.6을 공개했습니다.
+
+Opus 5.6은 Opus 5.5보다 자료를 깊게 읽고 자기 작업을 더 꼼꼼히 확인하는 모델인데요.
+시각과 공간 이해가 크게 좋아져 시뮬레이션, 3D 모델, 웹 화면 작업, 복잡한 차트 읽기에서 차이가 납니다.
+
+가격은 그대로입니다. Opus 5.6은 입력 100만 토큰당 4달러, 출력 20달러이고 Sonnet 5.6은 2달러와 10달러입니다.
+
+Sonnet 5.6은 무료 요금제의 기본 모델이 됐습니다.
+
+앤트로픽은 최상위에 가까운 지능을 모든 Claude 계정에 준다고 설명했고, 두 모델은 AWS와 구글 클라우드, 마이크로소프트 Foundry에서도 바로 쓸 수 있습니다.</description><pubDate>Mon, 21 Dec 2026 20:17:35 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhOUIvHDSA1</guid></item><item><title>2/ 공식 벤치마크에서 Opus 5.6은 비교한 11개 항목 중 10개에서 1위였습니다.
+
+실무 코딩 난제를 모은 FrontierCode 2.0...</title><link>https://www.threads.net/@choi.openai/post/DhOUU9ok3CD</link><description>2/ 공식 벤치마크에서 Opus 5.6은 비교한 11개 항목 중 10개에서 1위였습니다.
+
+실무 코딩 난제를 모은 FrontierCode 2.0에서는 57.6%를 기록해 Astra의 44.1%를 13점 넘게 앞섰는데요.
+
+터미널 작업 평가 Terminal-Bench 4.1에서 73.0%, 법률 실무 평가 Harvey에서 2219점으로 가장 높았습니다.
+
+의료 평가 HealthBench Pro는 76.7%, 로봇 조작 평가 RoboDojo는 82.2%로 역시 1위입니다.
+
+1위를 내준 항목은 업무 자동화 평가 AutomationBench 하나이고, 여기서는 Gemini 4 Neon이 71점으로 앞섰습니다.</description><pubDate>Mon, 21 Dec 2026 20:17:42 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhOUU9ok3CD</guid></item><item><title>3/ 직전 모델과 비교하면 한 세대를 건너뛴 수준입니다.
+
+독립 평가기관 Artificial Analysis의 종합 지수에서 Opus 5.6은 ...</title><link>https://www.threads.net/@choi.openai/post/DhOUVsLk7n_</link><description>3/ 직전 모델과 비교하면 한 세대를 건너뛴 수준입니다.
+
+독립 평가기관 Artificial Analysis의 종합 지수에서 Opus 5.6은 65점으로 1위에 올랐는데요.
+Opus 5.5보다 10점, Fable 5.2보다 3점 높고, 가장 낮은 추론 단계로 돌려도 59점이 나와 Opus 5.5 최고 단계의 55점을 넘었습니다.
+
+사람에게 맡기던 원격 업무를 그대로 시키는 Remote Labor Index에서는 240개 중 127개를 끝내 52.9%를 기록했습니다.
+
+Opus 5.5의 21.3%, Fable 5.2의 41.3%보다 높은 수치입니다.
+
+대학 교수급 문제를 모은 STEM Professor Bench 점수는 38.9%에서 76.6%로 두 배가 됐고, 모르는 내용을 지어내는 비율도 50%에서 31%로 낮아졌습니다.</description><pubDate>Mon, 21 Dec 2026 20:17:48 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhOUVsLk7n_</guid></item><item><title>수천 개의 스타트업이 한순간에 사라졌습니다.
+
+푹 자고 일어나면 AI가 난제를 풀어 놓는다는 중국의 '대수면 이론'이 농담처럼 돌았는데, 오픈A...</title><link>https://www.threads.net/@choi.openai/post/DhOHtQnoMhb</link><description>수천 개의 스타트업이 한순간에 사라졌습니다.
+
+푹 자고 일어나면 AI가 난제를 풀어 놓는다는 중국의 '대수면 이론'이 농담처럼 돌았는데, 오픈AI는 6.3 Astra 출시 열흘 만에 더 강한 모델 GPT-Ada를 내놨습니다.
+
+새 프로그램 Voyager와 Ada의 성능, 초대받은 기업만 쓰는 접근 구조까지 전부 정리했습니다 🧵</description><pubDate>Mon, 21 Dec 2026 18:30:38 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhOHtQnoMhb</guid></item><item><title>1/ 오픈AI가 기업과 연구기관에 최전선 AI를 제공하는 새 프로그램 Voyager를 발표했습니다.
+
+오래 풀리지 않은 문제를 가진 조직이 대상...</title><link>https://www.threads.net/@choi.openai/post/DhOHtwgl2_V</link><description>1/ 오픈AI가 기업과 연구기관에 최전선 AI를 제공하는 새 프로그램 Voyager를 발표했습니다.
+
+오래 풀리지 않은 문제를 가진 조직이 대상이고, 첫 모델은 GPT-Ada입니다.
+
+이름은 19세기에 계산 기계가 음악을 작곡할 수 있다고 상상한 수학자 에이다 러브레이스에서 따왔는데요.
+
+참여 기업은 Codex와 API, 협력사 플랫폼으로 Ada를 쓰고, 필요하면 오픈AI 연구진이 개발 중인 모델로 실험을 대신 돌려 줍니다.
+
+첫 협력사로는 AMD, 쇼피파이, 에픽게임즈, 힉스필드, Diode Computers가 이름을 올렸습니다.</description><pubDate>Mon, 21 Dec 2026 18:30:44 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhOHtwgl2_V</guid></item><item><title>2/ 요즘 중국 인터넷에서는 '대수면 이론(大睡理论)'이 퍼지고 있습니다.
+
+모델이 워낙 빨리 좋아져서 밤새 익힌 사용 요령도 다음 업데이트면 ...</title><link>https://www.threads.net/@choi.openai/post/DhOIGSlk9Oa</link><description>2/ 요즘 중국 인터넷에서는 '대수면 이론(大睡理论)'이 퍼지고 있습니다.
+
+모델이 워낙 빨리 좋아져서 밤새 익힌 사용 요령도 다음 업데이트면 쓸모가 줄어드니, 차라리 푹 자고 일어나면 막혔던 기술 문제를 AI가 풀어 놓았을 거라는 이야기입니다.
+
+이 말이 퍼진 데는 GPT-6.3 Astra가 있었습니다.
+
+12월 12일 검은 신화 오공 제작자 펑지가 Astra가 프롬프트 하나로 53분 만에 만든 단편 애니메이션을 올리며, 본격적인 충격은 아직 시작되지도 않았다고 적었다고 전해 드렸는데요.
+
+그로부터 열흘 뒤 오픈AI는 Astra보다 더 강한 모델을 꺼냈습니다.</description><pubDate>Mon, 21 Dec 2026 18:30:50 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhOIGSlk9Oa</guid></item><item><title>3/ Voyager가 내세운 성과는 칩 설계, 추론 커널 최적화, 소프트웨어 개발, 게임 제작, 로봇 제어, 하드웨어 설계, 예측까지 걸쳐 있는...</title><link>https://www.threads.net/@choi.openai/post/DhOHupGEeg_</link><description>3/ Voyager가 내세운 성과는 칩 설계, 추론 커널 최적화, 소프트웨어 개발, 게임 제작, 로봇 제어, 하드웨어 설계, 예측까지 걸쳐 있는데요.
+
+하나하나가 스타트업들이 AI로 따로 공략하던 시장입니다.
+
+12월 15일 오픈AI가 Skydive를 공개했을 때도 스타트업 1만 곳이 사라졌다는 반응이 나왔고, 빅테크의 자이언트 스텝에 끼어 죽지 않는 비즈니스 모델이 가장 중요하다고 전해 드렸습니다.
+
+이번엔 한 모델이 그 시장들을 한꺼번에 건드렸습니다.
+
+첨부 영상처럼 시뮬레이션 속 로봇과 실제 로봇이 같은 작업을 나란히 해내자, 커뮤니티에서는 로봇 스타트업은 이제 끝났냐는 반응까지 나왔습니다.</description><pubDate>Mon, 21 Dec 2026 18:30:56 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhOHupGEeg_</guid></item></channel></rss>
