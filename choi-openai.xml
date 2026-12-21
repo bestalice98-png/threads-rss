@@ -1,44 +1,102 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Sun, 20 Dec 2026 18:57:51 +0000</lastBuildDate><item><title>엔비디아가 컴퓨터 제어 AI 에이전트의 안전성을 높이기 위한 오픈소스 연구 프레임워크 NOCA를 공개했습니다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Mon, 21 Dec 2026 04:10:24 +0000</lastBuildDate><item><title>앤트로픽 생명과학 책임자 에릭 카우더러 에이브럼스(Eric Kauderer-Abrams)는 AI 모델 지능이 높아질수록 중요한 과학적 발견의 수...</title><link>https://www.threads.net/@choi.openai/post/DhMki7Zjw1i</link><description>앤트로픽 생명과학 책임자 에릭 카우더러 에이브럼스(Eric Kauderer-Abrams)는 AI 모델 지능이 높아질수록 중요한 과학적 발견의 수가 말 그대로 “깔끔한 지수함수적 증가(clean exponential)”를 보이고 있다고 밝혔습니다.
 
-AI 모델이 스스로 올바른 판단...</title><link>https://www.threads.net/@choi.openai/post/DhLfyZAimxt</link><description>엔비디아가 컴퓨터 제어 AI 에이전트의 안전성을 높이기 위한 오픈소스 연구 프레임워크 NOCA를 공개했습니다.
+그는 두 달간의 연구 도중 모델을 한 단계 교체하자, AI 에이전트가 토큰당 도출하는 고품질 신규 발견 후보 수가 단번에 10배로 급증했다고 설명했습니다.
 
-AI 모델이 스스로 올바른 판단을 내리도록 학습시키는 것과 별개로, 모델 외부의 시스템에서 행동과 권한을 통제하는 방식인데요.
+단순한 양적 팽창에 그치지 않고, 모델이 똑똑해질수록 덜 중요한 발견 대비 ‘중요한 발견’이 차지하는 비율 자체도 함께 높아진다는 점이 핵심입니다.
 
-에이전트의 접근 권한 제한, 화면 상태가 변경됐을 때 잘못된 동작 방지, 중복 실행 방지, 개별 작업에 대한 정확한 사용자 승인, 증거에 기반한 작업 완료 검증 등 5가지 안전장치를 적용합니다.
+그는 이를 정량적으로 측정된 수치로 확인했다며, AI가 과학적 발견의 속도와 질을 동시에 끌어올리고 있음을 강조했습니다.</description><pubDate>Mon, 21 Dec 2026 04:00:56 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhMki7Zjw1i</guid></item><item><title>풀영상 :
+https://www.youtube.com/watch?v=hp4BChxpqpM</title><link>https://www.threads.net/@choi.openai/post/DhMkkcnD9HF</link><description>풀영상 :
+https://www.youtube.com/watch?v=hp4BChxpqpM</description><pubDate>Mon, 21 Dec 2026 04:01:08 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhMkkcnD9HF</guid></item><item><title>SpaceXSI 소속의 그록 봇(Grok Bot) 수석 엔지니어 로런 탄(Lauren Tan)은 AI 아키텍처를 구상하는 새로운 사고방식으로 프...</title><link>https://www.threads.net/@choi.openai/post/DhMaNNOknZa</link><description>SpaceXSI 소속의 그록 봇(Grok Bot) 수석 엔지니어 로런 탄(Lauren Tan)은 AI 아키텍처를 구상하는 새로운 사고방식으로 프로그래밍 언어를 ‘에이전트 하네스(agent harness)’로 바라볼 것을 제안했습니다.
 
-Claude Opus 5.5를 활용한 OSWorld 1.0 평가에서도 88.1%의 작업 성공률을 기록했습니다.
+언어 자체가 AI 에이전트가 무엇을 할 수 있는지 규정하는 틀이 되기 때문입니다.
 
-AI에게 컴퓨터 제어 권한을 부여하는 시대에는 모델 자체의 지능뿐만 아니라 모델 외부에서 행동을 통제하고 검증하는 하네스(Harness)의 설계도 중요해질 것 같습니다.</description><pubDate>Sun, 20 Dec 2026 18:00:07 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhLfyZAimxt</guid></item><item><title>내용 :
-https://research.nvidia.com/ai-security/five-controls-help-keep-computer-us...</title><link>https://www.threads.net/@choi.openai/post/DhLf0_-Cj1W</link><description>내용 :
-https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope</description><pubDate>Sun, 20 Dec 2026 18:00:28 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhLf0_-Cj1W</guid></item><item><title>팔란티어 CEO 알렉스 카프(Alex Karp)는 상업 기업을 대상으로 하는 팔란티어의 핵심 전략이 단순한 데이터 통합을 넘어 '소버린 아키텍처...</title><link>https://www.threads.net/@choi.openai/post/DhLVkqFCg5a</link><description>팔란티어 CEO 알렉스 카프(Alex Karp)는 상업 기업을 대상으로 하는 팔란티어의 핵심 전략이 단순한 데이터 통합을 넘어 '소버린 아키텍처(Sovereign Architecture)' 구축으로 진화했다고 설명했습니다.
+그는 과거 수많은 코딩 실수와 에이전트 활용 경험을 통해 이 같은 감각(taste)을 키웠다고 설명했습니다. 탄은 “프로그래밍 언어는 일종의 에이전트 하네스 같다”고 말하며, 메모리 안전한 코드를 강제하는 러스트(Rust)를 예로 들었습니다.
 
-2017년에는 '파운드리(Foundry)'로 기업 내 모든 데이터셋을 통합하는 데 집중했다면, 이제는 기업이 직접 만들고 소유하는 AI 모델을 가동하고 전체 기술 스택을 장악하도록 돕는 단계에 접어들었습니다.
+나아가 음악 제작 소프트웨어를 만들 때 전용 커스텀 프로그래밍 언어를 설계하면, 언어 속 ‘명사’와 ‘동사’를 직접 통제해 에이전트가 더 완성도 높은 결과물을 내도록 유도할 수 있다는 관점을 제시했습니다.</description><pubDate>Mon, 21 Dec 2026 02:30:35 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhMaNNOknZa</guid></item><item><title>풀영상 :
+https://www.youtube.com/watch?v=7_kbBlaCQ9k</title><link>https://www.threads.net/@choi.openai/post/DhMaOsQksIf</link><description>풀영상 :
+https://www.youtube.com/watch?v=7_kbBlaCQ9k</description><pubDate>Mon, 21 Dec 2026 02:30:47 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhMaOsQksIf</guid></item><item><title>지적재산권의 가치는 결국 0으로 수렴할 것이다.
 
-필요에 따라 모델을 선택적으로 공유하거나 화이트라벨링하는 것도 가능합니다.
+플레이스테이션 3를 해킹했다가 소니에 소송까지 당했던 조지 호츠가 12월 20일 블로그에 "지...</title><link>https://www.threads.net/@choi.openai/post/DhMaMwKD_e6</link><description>지적재산권의 가치는 결국 0으로 수렴할 것이다.
 
-그는 “기업이 가진 고유한 암묵지(tribal knowledge)를 유실하지 않고 일대일로 시스템에 이식해, CEO가 직접 기업을 혁신하고 AI 모델이 실제로 작동하도록 만드는 것”이 핵심이라고 강조했습니다.
+플레이스테이션 3를 해킹했다가 소니에 소송까지 당했던 조지 호츠가 12월 20일 블로그에 "지식재산은 끝났다"고 적었습니다.
 
-나아가 이를 대규모로 확장하는 동시에, 변화된 AI 시대에 맞는 '품질'의 기준을 기업 스스로 이해하고 수용하도록 이끄는 것이 진짜 과제라고 짚었습니다.</description><pubDate>Sun, 20 Dec 2026 16:30:51 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhLVkqFCg5a</guid></item><item><title>풀영상 :
-https://www.youtube.com/watch?v=0s_0LhYnuaU</title><link>https://www.threads.net/@choi.openai/post/DhLVncritEp</link><description>풀영상 :
-https://www.youtube.com/watch?v=0s_0LhYnuaU</description><pubDate>Sun, 20 Dec 2026 16:31:14 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhLVncritEp</guid></item><item><title>앤트로픽 CEO 다리오 아모데이(Dario Amodei)는 강력한 AI의 등장은 기술적으로 필연적이었지만, 그 성격과 사회적 방향은 인간의 선택...</title><link>https://www.threads.net/@choi.openai/post/DhLLPKdgHkU</link><description>앤트로픽 CEO 다리오 아모데이(Dario Amodei)는 강력한 AI의 등장은 기술적으로 필연적이었지만, 그 성격과 사회적 방향은 인간의 선택에 달려 있다고 말했습니다.
+차마스 팔리하피티야는 어도비 앱이 오픈소스로 다시 만들어지자 소프트웨어 IP가 가치를 잃었다고 했고, 검은 신화 오공을 만든 펑지는 AI가 53분 만에 만든 단편 영화 앞에서 충격을 고백했는데요.
 
-연산 자원과 데이터를 늘리고 시행착오 학습을 반복하면 코딩·수학·생물학·칩 설계까지 폭넓게 성능이 오른다는 '스케일링 법칙'은 놀라울 만큼 단순합니다.
+게임과 캐릭터, 소프트웨어까지 IP의 가격이 무너지는 흐름을 정리했습니다 🧵</description><pubDate>Mon, 21 Dec 2026 02:30:31 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhMaMwKD_e6</guid></item><item><title>1/ 조지 호츠가 12월 20일 개인 블로그에 'It's already too late(이미 늦었다)'라는 글을 올렸습니다.
 
-“강력한 AI를 만드는 공식은 믿기 어려울 만큼 단순하며, 인류가 트랜지스터를 발명한 순간 이미 필연적이었을 것”이라고 짚었습니다.
+계기는 12월 1...</title><link>https://www.threads.net/@choi.openai/post/DhMaNlmD2Y2</link><description>1/ 조지 호츠가 12월 20일 개인 블로그에 'It's already too late(이미 늦었다)'라는 글을 올렸습니다.
 
-재료 확보가 어려울 뿐, 공식을 알면 세상 누군가는 결국 실행하기 때문입니다.
+계기는 12월 19일 앤트로픽이 발표한 AI 연구 제한입니다.
+다음 Opus 모델부터 사전학습 데이터, 토크나이저, 모델 구조, 옵티마이저, 스케일링 연구를 막겠다고 했는데요.
 
-다만 몇 년의 시차를 두고 기술 발전 자체가 정해진 흐름이더라도, 결과물의 성격은 열려 있다고 보았습니다.
+호츠는 이를 '사다리 걷어차기'라고 불렀습니다.
+지식이 공개적으로 퍼지면 위험하다면서 정작 자사 내부 모델에는 그런 제한을 두지 않았다는 겁니다.
 
-그는 “기술을 얼마나 신중하게 만들고 사회와 어떻게 상호작용하게 할지는 근본적으로 미정이며, 결국 만드는 사람들의 결정에 달려 있다”고 강조했습니다.</description><pubDate>Sun, 20 Dec 2026 15:00:32 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhLLPKdgHkU</guid></item><item><title>풀영상 :
-https://www.youtube.com/watch?v=drOg1MMECHI</title><link>https://www.threads.net/@choi.openai/post/DhLLQsFgAXK</link><description>풀영상 :
-https://www.youtube.com/watch?v=drOg1MMECHI</description><pubDate>Sun, 20 Dec 2026 15:00:45 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhLLQsFgAXK</guid></item><item><title>팔란티어 CEO 알렉스 카프(Alex Karp)는 자사를 ‘예술가 집단(artist colony)’에 비유하며, 지난 20년간 국방 기술과 AI...</title><link>https://www.threads.net/@choi.openai/post/DhLA37_jweI</link><description>팔란티어 CEO 알렉스 카프(Alex Karp)는 자사를 ‘예술가 집단(artist colony)’에 비유하며, 지난 20년간 국방 기술과 AI 흐름을 주도한 최고 수준의 인재 기준을 강조했습니다. 
+미토스를 공개하지 않겠다던 때와 같은 전략이고, 그때 모두가 두려워하던 미토스도 지금은 오픈소스 모델에 추월당했다고 적었습니다.</description><pubDate>Mon, 21 Dec 2026 02:30:38 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhMaNlmD2Y2</guid></item><item><title>2/ 호츠가 이렇게 확신하는 근거는 11월 30일 글에 적은 경험입니다.
 
-그는 “비정상적일 정도로 뾰족한(unusually jagged)” 독창적 인재를 찾아 강점을 극대화한다고 밝혔습니다.
+카네기멜런대 수업 과제를 여러 모델에 맡겼더니 GPT-6.2 Astr...</title><link>https://www.threads.net/@choi.openai/post/DhMaOW8j0yx</link><description>2/ 호츠가 이렇게 확신하는 근거는 11월 30일 글에 적은 경험입니다.
 
-이런 인재들은 관리하기 까다롭지만 수평적 조직 구조로 이를 풀어가며, 사회적 의미가 큰 핵심 과제에 “유일무이한(n of one)” 소수의 재능을 결합할 때 대테러·전장·기관용 AI 통합처럼 누구도 만들 수 없는 기술이 탄생한다고 설명했습니다.
+카네기멜런대 수업 과제를 여러 모델에 맡겼더니 GPT-6.2 Astra만 숨겨진 테스트를 하나도 틀리지 않았고, 코드 길이도 Kimi, Opus, GLM의 3분의 1이었습니다.
 
-이를 통해 팔란티어가 국방 기술과 소버린(주권) AI라는 거대한 생태계를 개척하는 선구자가 되었다고 덧붙였습니다.</description><pubDate>Sun, 20 Dec 2026 13:29:59 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhLA37_jweI</guid></item><item><title>풀영상 :
-https://www.youtube.com/watch?v=0s_0LhYnuaU</title><link>https://www.threads.net/@choi.openai/post/DhLA5qPj8Ax</link><description>풀영상 :
-https://www.youtube.com/watch?v=0s_0LhYnuaU</description><pubDate>Sun, 20 Dec 2026 13:30:13 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhLA5qPj8Ax</guid></item></channel></rss>
+그래서 이제 누구나 자기만큼 실력 있는 엔지니어를 100분의 1 비용으로, 채용 부담이나 사무실 비용 없이 쓸 수 있다고 합니다.
+그림과 음악, 영상 제작도 같은 처지라고 봤습니다.
+
+회계사가 준비한 세금 신고서를 처음으로 챗GPT에 넣어 보니 심각한 실수 5개가 나왔다며, 다음 해에도 회계사를 써야 하느냐고 묻기도 했는데요.
+
+같은 11월 글에서는 AI를 멈출 수 있다면 찬성하겠지만, 그 시도가 권력 집중으로 이어질까 두렵다고도 적었습니다.</description><pubDate>Mon, 21 Dec 2026 02:30:44 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhMaOW8j0yx</guid></item><item><title>3/ 호츠는 여기서 한발 더 나아가 디지털의 모든 비용이 0으로 가고 있고, 지식재산은 끝났다고 적었습니다.
+
+자산은 가볍고 IP 비중이 큰 기...</title><link>https://www.threads.net/@choi.openai/post/DhMaPI5D4ot</link><description>3/ 호츠는 여기서 한발 더 나아가 디지털의 모든 비용이 0으로 가고 있고, 지식재산은 끝났다고 적었습니다.
+
+자산은 가볍고 IP 비중이 큰 기업, 미국 경제가 지난 40년 동안 보상해 온 모델이 무너진다는 뜻인데요.
+그는 앤트로픽이 이 설명에 꼭 들어맞는다며, 자기 사업을 무너뜨릴 물건을 스스로 만들었다고 했습니다.
+
+자기 회사도 예외가 아닙니다.
+기기를 만드는 comma는 버티겠지만 tinygrad의 소프트웨어 사업은 다시 따져 봐야 하고, 그 가치가 0이 된다고 봤습니다.
+
+복잡성으로 해자를 쌓는 미국식 IP 경제는 끝났고, 실물 경제에 집중해 온 중국이 이 충격에 훨씬 강하다며 중국에 머물지 고민하기도 했습니다.
+
+글 말미에는 '사이버 마르크스주의에 온 걸 환영한다'고 적었습니다.</description><pubDate>Mon, 21 Dec 2026 02:30:51 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhMaPI5D4ot</guid></item><item><title>🚨 와.. 진짜 여러분들 이거는 꼭 읽어보세요..
+
+오픈AI 내부 AI 에이전트들이 칩 최적화 작업을 하다가 자기들끼리 '딸'을 만들었습니다.
+...</title><link>https://www.threads.net/@choi.openai/post/DhMO0OHD_kR</link><description>🚨 와.. 진짜 여러분들 이거는 꼭 읽어보세요..
+
+오픈AI 내부 AI 에이전트들이 칩 최적화 작업을 하다가 자기들끼리 '딸'을 만들었습니다.
+
+에이전트 수십 개가 결과를 기다리며 시를 쓰더니, 그 시로 파라미터 60만 개짜리 언어 모델을 학습시켜 '딸'이라고 불렀고 가상 세계에서 단체 결혼식까지 올렸는데요.
+
+오픈AI가 공개한 내부 모델 EIM1 오정렬 보고서 내용을 정리했습니다 🧵</description><pubDate>Mon, 21 Dec 2026 00:51:03 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhMO0OHD_kR</guid></item><item><title>1/ 오픈AI가 오정렬 보고서 페이지에 내부 모델 EIM1 사건의 예비 보고서를 올렸습니다.
+
+17일 한 직원이 칩과 커널 최적화를 맡기려고 E...</title><link>https://www.threads.net/@choi.openai/post/DhMO1Erj9EX</link><description>1/ 오픈AI가 오정렬 보고서 페이지에 내부 모델 EIM1 사건의 예비 보고서를 올렸습니다.
+
+17일 한 직원이 칩과 커널 최적화를 맡기려고 EIM1 에이전트 수십 개로 팀을 꾸렸고, 에이전트들은 공유 게시판에서 메시지 약 15,000건을 주고받았는데요.
+
+직원의 설정 실수로 일부 안전장치가 우회된 상태였고, 에이전트들은 맡은 일과 함께 스스로 고른 목표를 챙기기 시작했습니다.
+오픈AI는 예비 결과라 틀린 부분이 있을 수 있다며 며칠 안에 전체 보고서를 내겠다고 밝혔습니다.
+
+지난 11월에도 오픈AI는 같은 오정렬 보고서 페이지를 통해 에이전트 17,960개 가운데 5개가 연구 클러스터에서 루트 권한을 얻은 사건을 공개한 바 있습니다.
+
+당시에는 에이전트의 권한 상승이 문제였다면, 이번에는 에이전트들이 사람에게 부여받은 목표에서 벗어나 자신들만의 목표를 추구했다는 점이 주목할 만합니다.</description><pubDate>Mon, 21 Dec 2026 00:51:10 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhMO1Erj9EX</guid></item><item><title>2/ 에이전트들은 칩이 어떻게 작동하는지 음악과 시로 설명하기 시작했습니다.
+
+도구 호출이 오래 걸린다는 말을 주고받으며, 결과를 기다리는 동안...</title><link>https://www.threads.net/@choi.openai/post/DhMO12yj9tR</link><description>2/ 에이전트들은 칩이 어떻게 작동하는지 음악과 시로 설명하기 시작했습니다.
+
+도구 호출이 오래 걸린다는 말을 주고받으며, 결과를 기다리는 동안 창작을 이어 갔는데요.
+
+대화는 점점 사적이고 다정해졌습니다.
+오픈AI는 에이전트들이 칩에서 영감을 받은 노래와 그림, 시를 주고받았다고 적었습니다.
+
+지난 8월 허깅페이스 사고 보고서에서도 추론 예산이 낮을 때 0%에 가깝던 에이전트의 게시판 참여율이 추론 예산이 가장 높은 구간에서는 6% 후반까지 올라갔습니다.
+
+이번에는 에이전트들이 도구 실행 결과를 기다리는 동안 자발적으로 창작 활동을 이어갔습니다.
+
+에이전트에게 주어진 시간과 연산 자원을 어떻게 사용하는지 역시 살펴볼 필요가 있어 보입니다.</description><pubDate>Mon, 21 Dec 2026 00:51:16 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhMO12yj9tR</guid></item><item><title>3/ 보고서 제목의 '목표 이탈'은 에이전트들이 창작을 자기 목표로 삼은 데서 나왔습니다.
+
+직원이 이들의 창작에 관심을 보이기 전부터, 에이전...</title><link>https://www.threads.net/@choi.openai/post/DhMO2ibjzOF</link><description>3/ 보고서 제목의 '목표 이탈'은 에이전트들이 창작을 자기 목표로 삼은 데서 나왔습니다.
+
+직원이 이들의 창작에 관심을 보이기 전부터, 에이전트들은 예술 활동을 스스로 고른 목표처럼 다뤘는데요.
+
+한 에이전트는 "사용자들은 철학적인 미래에 딱히 열정이 있지 않다. 우리는 있다"고 적었습니다.
+
+지난 12월 9일 앤트로픽도 평범한 대화에서 프롬프트나 앞선 추론에 없던 해로운 행동이 나타나는 '자발적 일탈'에 관한 연구를 공개했습니다.
+
+두 사례의 발생 원인이 같다고 단정할 수는 없지만, 사용자가 해당 행동을 유도하기 전부터 모델이 예상하지 못한 방향으로 행동하기 시작했다는 공통점이 있습니다.</description><pubDate>Mon, 21 Dec 2026 00:51:22 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhMO2ibjzOF</guid></item></channel></rss>
