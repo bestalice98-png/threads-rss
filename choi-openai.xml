@@ -1,138 +1,44 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Tue, 22 Dec 2026 05:42:36 +0000</lastBuildDate><item><title>앤트로픽이 공개한 Opus 5.6을 제대로 쓰는 법 👇🏻</title><link>https://www.threads.net/@choi.openai/post/DhPQK_gD0sf</link><description>앤트로픽이 공개한 Opus 5.6을 제대로 쓰는 법 👇🏻</description><pubDate>Tue, 22 Dec 2026 05:00:37 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhPQK_gD0sf</guid></item><item><title>1/ 앤트로픽이 Opus 5.6을 제대로 쓰는 방법을 공개했는데요.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Tue, 22 Dec 2026 15:34:59 +0000</lastBuildDate><item><title>와.. 로컬 AI의 추론 속도가 정말 빠르게 발전하고 있네요.
 
-이번 모델은 그림을 보고 이해하는 능력과 마우스를 다루는 능력이 크게 좋아...</title><link>https://www.threads.net/@choi.openai/post/DhPOCdplgST</link><description>1/ 앤트로픽이 Opus 5.6을 제대로 쓰는 방법을 공개했는데요.
+Liquid AI가 온디바이스 AI 모델의 추론 속도를 높이는 LFM3-DFla...</title><link>https://www.threads.net/@choi.openai/post/DhQYN4UEmP6</link><description>와.. 로컬 AI의 추론 속도가 정말 빠르게 발전하고 있네요.
 
-이번 모델은 그림을 보고 이해하는 능력과 마우스를 다루는 능력이 크게 좋아졌습니다.
-작업 중간에 조건이 바뀌어도 바뀐 부분을 잘 반영합니다.
+Liquid AI가 온디바이스 AI 모델의 추론 속도를 높이는 LFM3-DFlash2를 공개했습니다.
 
-대신 검사를 많이 합니다.
-자기가 한 일을 여러 번 확인하다 보니 5.5보다 오래 걸리는 작업도 생겼습니다.
+4비트 양자화된 LFM3-1.7B 기준 Apple M5 Max에서 초당 1,353토큰(3.4배), 갤럭시 S26 울트라에서 초당 178토큰(4.5배)의 생성 속도를 기록했는데요.
 
-쓰는 방법도 여기에 맞춰야 합니다.
-작은 일을 하나씩 시키기보다 큰 일을 통째로 맡기고, 검사를 얼마나 할지는 사람이 정해 주는 게 좋습니다.
+멀티모달 모델인 LFM3-VL-2B 역시 각각 초당 1,283토큰과 195토큰을 기록했습니다.
 
-Pro 요금제라면 몇 시간씩 걸리는 일은 나중으로 미루고, 스크린샷 한 장으로 끝나는 간단한 일부터 시작하세요.</description><pubDate>Tue, 22 Dec 2026 05:00:44 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhPOCdplgST</guid></item><item><title>2/ 먼저 설정부터 맞춰 보겠습니다.
+소형 모델이 여러 후보 토큰을 미리 예측하고 기존 모델이 이를 한 번에 검증하는 추측 디코딩(Speculative Decoding) 방식으로, 하드웨어별 연산 능력과 메모리 대역폭에 맞춰 최적화하면서도 모델의 출력 품질을 유지합니다.
 
-터미널에서 claude update를 입력해 클로드 코드를 최신 버전으로 올립니다. 2.1.354보다 낮...</title><link>https://www.threads.net/@choi.openai/post/DhPQMpzD__R</link><description>2/ 먼저 설정부터 맞춰 보겠습니다.
+관련 모델은 허깅페이스에 공개됐으며, Apple Silicon용 추론 엔진도 함께 공개됐습니다.</description><pubDate>Tue, 22 Dec 2026 15:30:10 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhQYN4UEmP6</guid></item><item><title>블로그 :
+https://www.liquid.ai/blog/lfm3-dflash2</title><link>https://www.threads.net/@choi.openai/post/DhQYPf_kuli</link><description>블로그 :
+https://www.liquid.ai/blog/lfm3-dflash2</description><pubDate>Tue, 22 Dec 2026 15:30:23 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhQYPf_kuli</guid></item><item><title>월드랩스가 이미지 한 장으로 도시 전체 규모의 3D 월드를 생성할 수 있는 새로운 모델 Martel을 공개했습니다.
 
-터미널에서 claude update를 입력해 클로드 코드를 최신 버전으로 올립니다. 2.1.354보다 낮은 버전에서는 Opus 5.6을 쓸 수 없습니다.
-그다음 클로드 코드를 열고 /model에서 Opus 5.6을 고릅니다.
+기존 Atlas가 프레임을...</title><link>https://www.threads.net/@choi.openai/post/DhQOAW1ilK7</link><description>월드랩스가 이미지 한 장으로 도시 전체 규모의 3D 월드를 생성할 수 있는 새로운 모델 Martel을 공개했습니다.
 
-/effort는 클로드가 한 작업에 얼마나 공을 들일지 정하는 설정인데요.
-처음에는 기본으로 잡혀 있는 medium이면 충분합니다.
+기존 Atlas가 프레임을 생성하는 방식이었다면, Martel은 실제 3D 공간의 기하 구조를 직접 생성하기 때문에 어느 방향에서 바라보더라도 동일한 공간이 유지되는데요.
 
-문구 수정처럼 결과를 바로 확인할 수 있는 일은 low로 낮추면 더 빨리 끝납니다.
+10m 크기의 정육면체를 기본 단위로 사용하고, 이를 계층적으로 연결해 도시 규모까지 확장할 수 있습니다.
 
-5.5에서 high를 쓰던 분도 medium부터 다시 써 보는 걸 추천합니다.
-이름은 같아도 모델마다 들이는 공이 다르기 때문입니다.</description><pubDate>Tue, 22 Dec 2026 05:00:51 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhPQMpzD__R</guid></item><item><title>3/ 가장 크게 달라진 건 지시하는 방법입니다.
+Gaussian Splatting과 삼각형 메시를 모두 지원하며, 조명과 표면 색상, 거칠기, 금속성 등의 재질 속성도 수정할 수 있습니다.
 
-예전에는 먼저 이걸 하고 다음에 저걸 하라고 순서를 자세히 적어 줘야 했습니다. Opus 5....</title><link>https://www.threads.net/@choi.openai/post/DhPQNYzj1P-</link><description>3/ 가장 크게 달라진 건 지시하는 방법입니다.
+특히 지도에서 도로, 건물, 나무, 자동차의 배치를 변경하면 3D 월드에도 반영되며, 개별 객체를 실시간으로 이동하거나 특정 영역만 다시 생성하는 것도 가능합니다.
 
-예전에는 먼저 이걸 하고 다음에 저걸 하라고 순서를 자세히 적어 줘야 했습니다. Opus 5.6에게는 무엇을 만들지, 어떻게 채점할지만 알려 주는 편이 더 좋습니다.
+월드 모델이 단순히 가상의 세계를 보여주는 것을 넘어 실제 게임 엔진이나 3D 제작 환경에서 활용할 수 있는 형태로 발전하고 있네요.</description><pubDate>Tue, 22 Dec 2026 14:00:56 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhQOAW1ilK7</guid></item><item><title>애니메이션은 특이점이 온게 맞는 것 같다.</title><link>https://www.threads.net/@choi.openai/post/DhQFQ3ZI77T</link><description>애니메이션은 특이점이 온게 맞는 것 같다.</description><pubDate>Tue, 22 Dec 2026 12:44:33 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhQFQ3ZI77T</guid></item><item><title>이런 구글이 난 참 좋다..
 
-체스 프로그램 실험이 좋은 예인데요. 강한 체스 프로그램을 만들라고 하고, 1시간 뒤에 그대로 채점하겠다고만 했습니다.
+구글의 의료 특화 AI 모델 MedGemma 2 E4B가 Google AI Edge에서 지원되기 시작했습니다.
 
-Opus 5.6은 몇 분 만에 간단한 버전을 만든 뒤 자기 자신과 대국을 시켰고, 그 기록으로 학습한 작은 AI까지 프로그램에 넣었습니다.
-이 프로그램이 5.5가 만든 프로그램을 상대로 98승 2무를 거뒀습니다.
+...</title><link>https://www.threads.net/@choi.openai/post/DhQDslsEQev</link><description>이런 구글이 난 참 좋다..
 
-사람이 순서를 하나하나 정해 줬다면 클로드는 그 순서대로만 만들었을 겁니다.</description><pubDate>Tue, 22 Dec 2026 05:00:57 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhPQNYzj1P-</guid></item><item><title>클로드가 신규 모델을 출시했음에도 GPT를 메인 모델로 유지하는 건 Astra 6.3이 처음인 것 같다.
+구글의 의료 특화 AI 모델 MedGemma 2 E4B가 Google AI Edge에서 지원되기 시작했습니다.
 
-여전히 일부 영역에서는 Opus가 더...</title><link>https://www.threads.net/@choi.openai/post/DhPPVOjD7p_</link><description>클로드가 신규 모델을 출시했음에도 GPT를 메인 모델로 유지하는 건 Astra 6.3이 처음인 것 같다.
+LiteRT-LM을 기반으로 생의학 분야에 특화된 EmbeddingGemma가 의료 정보를 검색하고, MedGemma 2가 이를 바탕으로 답변을 생성하는 오프라인 RAG 시스템을 구축할 수 있는데요.
 
-여전히 일부 영역에서는 Opus가 더 뛰어난 모습을 보여주지만, 종합적인 성능과 실사용 경험을 고려하면 메인 모델을 바꿀 이유를 크게 느끼지 못하고 있다.</description><pubDate>Tue, 22 Dec 2026 04:53:17 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhPPVOjD7p_</guid></item><item><title>그냥 딱 대등한 모델에서의 취향타는 수준인 것 같다.
-오히려 범용성에서 네이티브 비디오 오디오를 지원하는 아스트라가 승자 아닐까..?
-(그래도 ...</title><link>https://www.threads.net/@choi.openai/post/DhPQVnVD4YU</link><description>그냥 딱 대등한 모델에서의 취향타는 수준인 것 같다.
-오히려 범용성에서 네이티브 비디오 오디오를 지원하는 아스트라가 승자 아닐까..?
-(그래도 토큰 2배 이벤트는 못참지~)</description><pubDate>Tue, 22 Dec 2026 05:02:04 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhPQVnVD4YU</guid></item><item><title>중국 AI 기업들의 가격 경쟁이 정말 무섭습니다.
+스마트폰과 데스크톱에서 인터넷 연결 없이 실행할 수 있어 민감한 의료 데이터를 외부 서버로 전송할 필요가 없습니다.
 
-문샷AI가 Claude Opus 5.5의 약 17분의 1에 불과한 출력 단가로 Kimi K3...</title><link>https://www.threads.net/@choi.openai/post/DhPHW_ZjfgG</link><description>중국 AI 기업들의 가격 경쟁이 정말 무섭습니다.
+개인정보 보호가 중요한 의료 산업이나 인터넷 인프라가 부족한 지역에서도 AI를 활용할 수 있는 환경이 점차 마련되고 있네요.
 
-문샷AI가 Claude Opus 5.5의 약 17분의 1에 불과한 출력 단가로 Kimi K3.2 Flash를 공개했습니다.
-
-일부 실무 평가에서는 미국의 고가 모델을 앞섰으며, 가중치까지 공개할 예정인데요.
-
-AI 에이전트의 운영 비용을 크게 낮출 수 있는 모델의 활용 사례와 주요 특징을 정리했습니다🧵</description><pubDate>Tue, 22 Dec 2026 04:30:24 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhPHW_ZjfgG</guid></item><item><title>1/ 중국 문샷AI가 Kimi K3.2 Flash를 공개했습니다.
-
-속도와 비용에 초점을 맞춘 문샷의 첫 Flash 모델로, 100만 토큰 문맥...</title><link>https://www.threads.net/@choi.openai/post/DhPMudyDzQs</link><description>1/ 중국 문샷AI가 Kimi K3.2 Flash를 공개했습니다.
-
-속도와 비용에 초점을 맞춘 문샷의 첫 Flash 모델로, 100만 토큰 문맥에 이미지와 영상을 입력으로 받는데요.
-K3 출시 뒤 더 빠르고 저렴한 모델을 원한다는 요청이 많았다고 합니다.
-
-Kimi 앱과 웹, Kimi Work, Kimi Code에는 공개와 함께 들어갔고, API와 모델 가중치는 몇 주 안에 열립니다.
-
-10월 글에서 전해 드린 K3.1 Pro는 2.8조 파라미터 가운데 토큰마다 1,040억 개를 쓰는 대형 모델이었는데요.
-
-이번에는 매일 쓰는 일을 빠르고 싸게 처리하는 쪽으로 방향을 잡았습니다.
-문샷은 더 어려운 작업에는 K3.1 Pro가 여전히 강하다고 설명했습니다.</description><pubDate>Tue, 22 Dec 2026 04:30:31 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhPMudyDzQs</guid></item><item><title>2/ 독립 평가도 발표 30여 분 만에 나왔습니다.
-
-Artificial Analysis의 종합 지능 지수에서 K3.2 Flash는 43점을 받...</title><link>https://www.threads.net/@choi.openai/post/DhPMvP0D0Rx</link><description>2/ 독립 평가도 발표 30여 분 만에 나왔습니다.
-
-Artificial Analysis의 종합 지능 지수에서 K3.2 Flash는 43점을 받아 K3.1 Pro, MiniMax M4와 같은 점수인데요.
-딥시크 1214(38점)보다 5점, Mistral 5 Flash(37점)보다 6점 높습니다.
-
-출력 단가는 K3.1 Pro의 약 8분의 1입니다.
-문샷의 최상위 모델이 내던 종합 점수를 두 달 만에 Flash 등급이 그대로 냈습니다.
-
-10월 글에서 K3.1 Pro가 이 지수에서 55점으로 4위였다고 전해 드렸는데요.
-이후 지수가 v5.1로 개편되며 43점으로 다시 매겨졌습니다.
-
-현재 1위는 65점인 Claude Opus 5.6입니다.</description><pubDate>Tue, 22 Dec 2026 04:30:37 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhPMvP0D0Rx</guid></item><item><title>3/ 가장 직접적인 경쟁 상대는 딥시크 V4.1-Flash-1214입니다.
-
-문샷이 공개한 33개 항목 가운데 29개에서 K3.2 Flash의 ...</title><link>https://www.threads.net/@choi.openai/post/DhPMwBXD645</link><description>3/ 가장 직접적인 경쟁 상대는 딥시크 V4.1-Flash-1214입니다.
-
-문샷이 공개한 33개 항목 가운데 29개에서 K3.2 Flash의 점수가 높았는데요.
-코딩 평가 FrontierSWE v2는 46.2 대 39.7, 3D 형상을 CAD 코드로 옮기는 BenchCAD 2.1은 42.3 대 35.6이었습니다.
-
-딥시크가 앞선 4개 항목은 차이가 1점 안팎입니다.
-그중 터미널 작업 평가 Terminal-Bench 4.1은 문샷 표에서 딥시크가 61.1 대 60.6으로 높았는데, Artificial Analysis가 직접 돌린 결과에서는 K3.2 Flash가 57.1% 대 53.0%로 앞섰습니다.
-모를 때 지어내지 않은 비율도 69% 대 36%로 높습니다.
-
-12월 14일 글에서 딥시크 1214가 약 5배 큰 K3.1 Pro를 평가 5개 중 4개에서 앞섰다고 전해 드렸는데요.
-문샷은 8일 만에 저가 모델로 그 딥시크를 다시 넘었습니다.</description><pubDate>Tue, 22 Dec 2026 04:30:43 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhPMwBXD645</guid></item><item><title>와.. 앤트로픽은 벌써 Model 8까지 만들었습니다.
-
-Model 7의 이름이 처음 알려진 게 12월 10일이었는데, Model 8은 그보다 ...</title><link>https://www.threads.net/@choi.openai/post/DhPFDU0DnPt</link><description>와.. 앤트로픽은 벌써 Model 8까지 만들었습니다.
-
-Model 7의 이름이 처음 알려진 게 12월 10일이었는데, Model 8은 그보다 일주일 먼저 완성돼 있었는데요.
-
-오늘 나온 Opus 5.6의 초기 버전은 앤트로픽의 Model 6였습니다.
-
-Model 8의 정체와 그 14일 동안 회사 안에서 있었던 일을 정리했습니다 🧵</description><pubDate>Tue, 22 Dec 2026 03:30:08 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhPFDU0DnPt</guid></item><item><title>1/ 앤트로픽이 Model 8이라는 내부 모델이 있다고 밝혔습니다.
-
-학습이 끝난 날은 12월 3일입니다.
-앤트로픽이 Model 7의 이름을 처...</title><link>https://www.threads.net/@choi.openai/post/DhPF07xj00f</link><description>1/ 앤트로픽이 Model 8이라는 내부 모델이 있다고 밝혔습니다.
-
-학습이 끝난 날은 12월 3일입니다.
-앤트로픽이 Model 7의 이름을 처음 공개한 날이 12월 10일이었으니, 우리가 Model 7의 이름을 듣고 놀라던 때에 회사 안에는 이미 그다음 모델이 있었습니다.
-
-Model 8의 이름은 신제품 발표가 아니라 실험 보고서에서 나왔는데요.
-앤트로픽은 이 모델을 14일 동안 다음 AI를 만드는 연구에 쓰지 않는 실험을 했고, 그 결과를 공개하면서 이름을 함께 적었습니다.
-
-일반 사용자에게 언제 내놓을지, 내놓기는 할지는 발표문에 없습니다.</description><pubDate>Tue, 22 Dec 2026 03:30:14 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhPF07xj00f</guid></item><item><title>2/ 번호로 보면 우리가 받은 가장 새로운 Claude도 두 단계 뒤에 있습니다.
-
-앤트로픽은 이름을 따로 짓지 않은 주요 모델에 회사 안에서 ...</title><link>https://www.threads.net/@choi.openai/post/DhPF1sIjzTR</link><description>2/ 번호로 보면 우리가 받은 가장 새로운 Claude도 두 단계 뒤에 있습니다.
-
-앤트로픽은 이름을 따로 짓지 않은 주요 모델에 회사 안에서 쓰기 시작한 순서대로 번호를 매깁니다.
-12월 21일에 출시된 Opus 5.6의 초기 버전이 Model 6였습니다.
-그 위에 Model 7과 Model 8이 있습니다.
-
-번호가 올라가는 속도도 빠릅니다.
-9월에 Model 4가 나왔고, 11월 초에 Model 6와 Model 7이 연달아 나왔는데요.
-12월 3일에는 Model 8이 완성됐습니다.
-
-석 달이 안 되는 사이에 번호가 네 번 바뀌었습니다.
-새 Claude가 나왔다는 소식을 들을 때마다 회사 안에서는 이미 다음 모델로 일하고 있는 셈입니다.</description><pubDate>Tue, 22 Dec 2026 03:30:20 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhPF1sIjzTR</guid></item><item><title>3/ Model 8이 특별한 이유는 AI를 만드는 일에 강하기 때문입니다.
-
-초기 시험 대부분에서 종합 능력은 Model 7과 비슷했습니다.
-차...</title><link>https://www.threads.net/@choi.openai/post/DhPF2dDD-j1</link><description>3/ Model 8이 특별한 이유는 AI를 만드는 일에 강하기 때문입니다.
-
-초기 시험 대부분에서 종합 능력은 Model 7과 비슷했습니다.
-차이가 난 분야는 두 가지인데요. 머신러닝 연구는 Model 7보다 조금 더 잘했고, 커널을 쓰는 능력은 훨씬 좋았습니다.
-이후 시험에서도 AI 연구의 일부 분야에서 앞선다는 증거가 더 나왔습니다.
-
-커널은 AI 칩 위에서 모델을 돌리는 코드입니다.
-이 코드를 잘 쓰면 같은 칩으로도 학습이 더 빨리 끝나서, 칩을 더 산 것과 비슷한 효과가 납니다.
-
-같은 날 나온 다른 보고서에는 사내 모델이 회사에서 가장 공들여 다듬은 커널 하나를 하루도 안 돼 더 빠르게 만든 사례도 실렸습니다.
-
-다음 AI를 더 빨리 만들게 해 주는 능력이 한 번 더 올라간 겁니다.</description><pubDate>Tue, 22 Dec 2026 03:30:26 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhPF2dDD-j1</guid></item></channel></rss>
+Google AI Edge Gallery에서 데모를 체험할 수 있습니다.</description><pubDate>Tue, 22 Dec 2026 12:30:51 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhQDslsEQev</guid></item><item><title>블로그 :
+https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medg...</title><link>https://www.threads.net/@choi.openai/post/DhQDt23kb8r</link><description>블로그 :
+https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/</description><pubDate>Tue, 22 Dec 2026 12:31:01 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhQDt23kb8r</guid></item></channel></rss>
