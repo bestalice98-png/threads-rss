@@ -1,72 +1,34 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Wed, 23 Dec 2026 15:31:31 +0000</lastBuildDate><item><title>엔비디아가 휴머노이드 버전의 완전 자율주행(FSD)을 목표로 개발한 SuperSONIC을 공개했습니다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Wed, 23 Dec 2026 20:17:16 +0000</lastBuildDate><item><title>앤트로픽 클로드 코드(Claude Code) 책임자 보리스 체르니(Boris Cherny)는 엔지니어링 과정에서 코드 리뷰와 변경 사항의 반영 ...</title><link>https://www.threads.net/@choi.openai/post/DhTb-SGAQQa</link><description>앤트로픽 클로드 코드(Claude Code) 책임자 보리스 체르니(Boris Cherny)는 엔지니어링 과정에서 코드 리뷰와 변경 사항의 반영 여부 결정은 이미 완전히 자동화되었다고 밝혔습니다.
 
-처음 방문하는 공간에서도 장애물 회피,...</title><link>https://www.threads.net/@choi.openai/post/DhS9BVugdLR</link><description>엔비디아가 휴머노이드 버전의 완전 자율주행(FSD)을 목표로 개발한 SuperSONIC을 공개했습니다.
+반면 새로운 아이디어를 내고 신기능을 만드는 일은 아직 자동화되지 않았으며, 모델이 가장 서툰 영역이자 그가 가장 즐거워하는 일로 남았습니다.
 
-처음 방문하는 공간에서도 장애물 회피, 계단 이동, 물체 운반, 문과 서랍 열기 등을 하나의 통합 정책으로 수행할 수 있는데요.
+이제 엔지니어의 시간은 바로 이 창의적 영역에 집중됩니다.
 
-실제 Unitree G1을 활용한 평가에서 테이블 위 물체 집기 성공률 94%, 바닥 물체 집기 78%를 기록했습니다.
+체르니는 “요즘 앤트로픽에서 엔지니어 1명은 몇 년 전 엔지니어 10명이나 100명분의 일을 해낸다”며, 일부 워크플로우에서는 그 이상도 가능하다고 강조했습니다.
 
-GPT-6 Astra와 Skydive를 활용한 로봇 제어도 시연했으며, Astra는 단 한 번의 지시로 7분 30초 동안 5건의 물건 운반 작업을 수행했습니다.
+개인의 생산성이 계속 높아지면서 한 사람이 더 크고 도전적인 문제를 직접 책임지는 시대가 열리고 있습니다.</description><pubDate>Wed, 23 Dec 2026 20:00:42 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhTb-SGAQQa</guid></item><item><title>풀영상 :
+https://www.youtube.com/watch?v=Ghu6Od2nCuA</title><link>https://www.threads.net/@choi.openai/post/DhTb_zggWs1</link><description>풀영상 :
+https://www.youtube.com/watch?v=Ghu6Od2nCuA</description><pubDate>Wed, 23 Dec 2026 20:00:55 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhTb_zggWs1</guid></item><item><title>구글의 오픈소스 3D 인간 모델링 프로젝트 GNM이 GitHub에서 7,500개 이상의 스타를 기록하며 주목받고 있습니다.
 
-SuperSONIC과 태블릿 제어 앱은 추후 오픈소스로 공개될 예정입니다.</description><pubDate>Wed, 23 Dec 2026 15:30:14 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhS9BVugdLR</guid></item><item><title>프로젝트 주소 :
-https://nvlabs.github.io/SuperSONIC</title><link>https://www.threads.net/@choi.openai/post/DhS9CzugTfE</link><description>프로젝트 주소 :
-https://nvlabs.github.io/SuperSONIC</description><pubDate>Wed, 23 Dec 2026 15:30:26 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhS9CzugTfE</guid></item><item><title>와... 정말 놀랍네요.
+일반 사진 한 장이...</title><link>https://www.threads.net/@choi.openai/post/DhTRmPxiEbg</link><description>구글의 오픈소스 3D 인간 모델링 프로젝트 GNM이 GitHub에서 7,500개 이상의 스타를 기록하며 주목받고 있습니다.
 
-산업용 AI 기업 Minoic Intelligence가 오픈AI의 Skydive를 활용해 실제 산업용 기계를 제어하는...</title><link>https://www.threads.net/@choi.openai/post/DhSywjJANsZ</link><description>와... 정말 놀랍네요.
+일반 사진 한 장이나 영상으로부터 정교한 3D 머리 모델을 재구성할 수 있으며, 얼굴 표정과 머리의 움직임뿐만 아니라 안구, 치아, 혀까지 개별적으로 제어할 수 있는데요.
 
-산업용 AI 기업 Minoic Intelligence가 오픈AI의 Skydive를 활용해 실제 산업용 기계를 제어하는 모습을 공개했습니다.
+12월 17일에는 이미지와 영상 기반 3D 재구성 도구 GNM Prediction을, 21일에는 머리부터 신체와 손까지 통합한 전신 모델 GNM Body의 프리뷰를 공개했습니다.
 
-인간이 모니터를 보면서 설비를 조작하듯 AI가 화면을 이해하고 제어 인터페이스를 직접 조작하는 것인데요.
+특히 Apache 2.0 라이선스로 공개되어 상업적 활용도 가능하며, NumPy, JAX, PyTorch, TensorFlow를 모두 지원합니다.
 
-범용 컴퓨터 제어 에이전트가 사무 업무를 넘어 산업 현장의 기계 제어에까지 활용될 수 있다는 가능성을 보여주고 있습니다.
+AI를 활용한 게임 캐릭터 개발이나 디지털 휴먼, 가상 인플루언서, XR 콘텐츠를 제작하시는 분들이라면 살펴보셔도 좋을 것 같네요.</description><pubDate>Wed, 23 Dec 2026 18:30:02 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhTRmPxiEbg</guid></item><item><title>깃허브 :
+https://github.com/google/GNM</title><link>https://www.threads.net/@choi.openai/post/DhTRpmiiGZN</link><description>깃허브 :
+https://github.com/google/GNM</description><pubDate>Wed, 23 Dec 2026 18:30:30 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhTRpmiiGZN</guid></item><item><title>그 어떤 강연, 강의보다 스레드에서 전달 해주시는 글이 더 좋았다고 이야기를 들을 때마다 마음이 뿌듯해지는 것 같습니다.</title><link>https://www.threads.net/@choi.openai/post/DhTOObTEkSv</link><description>그 어떤 강연, 강의보다 스레드에서 전달 해주시는 글이 더 좋았다고 이야기를 들을 때마다 마음이 뿌듯해지는 것 같습니다.</description><pubDate>Wed, 23 Dec 2026 18:00:34 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhTOObTEkSv</guid></item><item><title>구글 크리에이티브 랩이 AI 에이전트의 음악적 추론과 제작 능력을 향상시키기 위한 Agent Skills를 오픈소스로 공개했습니다.
 
-기존 산업용 소프트웨어를 그대로 활용하면서 AI에 제어 능력을 부여할 수 있다는 점에서 정말 파급력이 클 것 같네요.</description><pubDate>Wed, 23 Dec 2026 14:00:34 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhSywjJANsZ</guid></item><item><title>우리가 현재 사용하는 암호화 체계를 교체할 시간이 6개월도 남지 않았을 수 있다는 보도가 나왔습니다.
+음악 이론...</title><link>https://www.threads.net/@choi.openai/post/DhTHZw8jpK2</link><description>구글 크리에이티브 랩이 AI 에이전트의 음악적 추론과 제작 능력을 향상시키기 위한 Agent Skills를 오픈소스로 공개했습니다.
 
-Axios에 따르면 주요 보안 기업들이 ...</title><link>https://www.threads.net/@choi.openai/post/DhSobmDj8Sz</link><description>우리가 현재 사용하는 암호화 체계를 교체할 시간이 6개월도 남지 않았을 수 있다는 보도가 나왔습니다.
+음악 이론, 악보 작성, MIDI 처리, 편곡, 웹 오디오 등 다양한 음악 관련 작업을 지원하는데요.
 
-Axios에 따르면 주요 보안 기업들이 AI의 암호학 연구 능력 발전으로 인해 기존 암호화 체계의 교체 일정을 앞당기고 있으며, 오픈AI와 앤트로픽 역시 수년 뒤로 예정했던 전환 시점을 2027년 상반기로 앞당겼습니다.
+Gemini와 대화하며 음악 이론을 배우고 실제 연주를 들어보거나, 실시간으로 반응하는 신디사이저, 지휘할 수 있는 3D 합창단, 피아노·베이스·드럼으로 구성된 인터랙티브 재즈 공연 등의 활용 사례도 공개했습니다.
 
-최근 칭화대 연구원이 GPT-6.3 Astra를 활용해 암호화폐 거래, 개인 메시지, 소프트웨어 업데이트 등을 보호하는 타원곡선 암호(ECC)의 새로운 공격 접근법을 발견한 것이 위기감을 키웠는데요.
-
-아직 기존 공격 기법보다 느리며, 실제 암호 체계가 무력화된 것은 아닙니다.
-
-다만 아마존, 마이크로소프트, JP모건, 시스코, 클라우드플레어 등도 더욱 강력한 암호화 표준 도입을 서두르고 있습니다.
-
-양자컴퓨터의 발전에 대비해 준비해 온 암호화 체계의 전환을 오히려 AI가 앞당기고 있네요.</description><pubDate>Wed, 23 Dec 2026 12:30:19 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhSobmDj8Sz</guid></item><item><title>내용 :
-https://www.axios.com/2026/12/23/ai-encryption-survival-clock</title><link>https://www.threads.net/@choi.openai/post/DhSocXYDxIP</link><description>내용 :
-https://www.axios.com/2026/12/23/ai-encryption-survival-clock</description><pubDate>Wed, 23 Dec 2026 12:30:26 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhSocXYDxIP</guid></item><item><title>Astra 6.3 35시간 돌려서 만든 강남 배경의 FPS 게임입니다.
-
-모델링과 구현은 전부 Astra가 했고 풍부한 사운드를 위해 게임 효과...</title><link>https://www.threads.net/@choi.openai/post/DhSinZFFEJu</link><description>Astra 6.3 35시간 돌려서 만든 강남 배경의 FPS 게임입니다.
-
-모델링과 구현은 전부 Astra가 했고 풍부한 사운드를 위해 게임 효과음은 Varco Sound, 더빙은 Eelvenlabs로 했네요.
-
-플레이는 맥북에서 했구, 40시간 마저 돌리고 5분 트레일러 영상으로 찾아뵙겠습니다.</description><pubDate>Wed, 23 Dec 2026 11:41:02 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhSinZFFEJu</guid></item><item><title>Pro 200 플랜 2개 태우고 있고(40시간 잡은게 Persistent 모드로 20시간 돌리면 대부분 토큰 다 타더라구요) 게임 개발 경험은 ...</title><link>https://www.threads.net/@choi.openai/post/DhSsnwzD_5v</link><description>Pro 200 플랜 2개 태우고 있고(40시간 잡은게 Persistent 모드로 20시간 돌리면 대부분 토큰 다 타더라구요) 게임 개발 경험은 없습니다.
-
-그냥 정말 “해줘” 했습니다. 강남 기반으로 AAA급 FPS 만들고 알아서 랜더러 만들던 엔진 만들던 아니면 내가 만들려고 하는거에 최적화된거 너가 있으면 골라서 하라고
-
-중간에 100배 더 좋게 해줘 이런거 많이 요청하고 고증 살려달라는거랑 유니트리 G1이랑 드론 추가해달라고는 말했습니다.
-
-실제 플레이하면서 진짜 개인적으로 너무 재미있게 했습니다.
-그냥 이런것도 가능하다하고 만든 게임이라 출시나 공유는 안하고 저를 만나면 보여드리고 과정을 세부적으로 공유는 가능할 것 같습니다.
-
-이제 정말 상상력의 크기 야망과 비전의 시대인 것 같습니다.
-게임 말고도 개인적으로 하는게 너무 많은데 과거부터 해보고 싶었던 것들을 하나하나 하는 즐거움이 너무 큰 것 같습니다.</description><pubDate>Wed, 23 Dec 2026 13:06:56 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhSsnwzD_5v</guid></item><item><title>GTA 수원 만들때도 들었던 생각이지만 컴퓨팅 자원과 토큰 무제한이면 정말 GTA6 한 달이면 나올 것 같습니다.
-
-오공 개발자 말도 믿고 대수...</title><link>https://www.threads.net/@choi.openai/post/DhStfKHj6-E</link><description>GTA 수원 만들때도 들었던 생각이지만 컴퓨팅 자원과 토큰 무제한이면 정말 GTA6 한 달이면 나올 것 같습니다.
-
-오공 개발자 말도 믿고 대수면 이론도 저는 믿습니다 🤣
-
-Astra가 작업하는 모습 지켜보면 시간만 정해주면 그냥 될 때까지 하는 친구라 항상 내 컴퓨터에 맞춰서 내가 쓸 수 있는 자원에 맞춰서 ‘이 시간안에’ 이런 제약을 많이 넣습니다.
-
-이런 제약이 없을때 각 세션에서 파고들 생각을 상상하면 밀레니엄 난제를 푸듯이 해결해주겠조.
-
-사람이 하는 역할은 이스터에그 넣기랑 경험에 따른 고증 살리기 정도라서.. 
-
-인간의 병목은 물리적 시간입니다. 얼른 장수수면탈출 속도에 도달해서 레커형 영생하고 다행성종족 가즈아..</description><pubDate>Wed, 23 Dec 2026 13:14:30 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhStfKHj6-E</guid></item><item><title>바퀴를 재발명하지 말라고 하지만 사실 AI한테는 바퀴가 비효율적일 수도 있잖아요?
-
-그냥 발산형 사고를 최대한 살려보세요. 하네스 다 걷어내보시...</title><link>https://www.threads.net/@choi.openai/post/DhSuQOsj21D</link><description>바퀴를 재발명하지 말라고 하지만 사실 AI한테는 바퀴가 비효율적일 수도 있잖아요?
-
-그냥 발산형 사고를 최대한 살려보세요. 하네스 다 걷어내보시고. 제약하지 마시고 그냥 만들라고 해보세요.
-
-저는 바퀴부터 만드는 것도 재미있는 경험이라고 요즘 느낀답니다.</description><pubDate>Wed, 23 Dec 2026 13:21:12 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhSuQOsj21D</guid></item></channel></rss>
+AI 에이전트로 음악 관련 애플리케이션이나 인터랙티브 콘텐츠를 제작하시는 분들이라면 활용해 보셔도 좋을 것 같네요.</description><pubDate>Wed, 23 Dec 2026 17:00:57 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhTHZw8jpK2</guid></item><item><title>깃허브 :
+https://github.com/googlecreativelab/agent-skills/blob/main/gemjam/example...</title><link>https://www.threads.net/@choi.openai/post/DhTHbPXDqTW</link><description>깃허브 :
+https://github.com/googlecreativelab/agent-skills/blob/main/gemjam/examples/jazz-trio/README.md#assets-and-credits</description><pubDate>Wed, 23 Dec 2026 17:01:09 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhTHbPXDqTW</guid></item></channel></rss>
