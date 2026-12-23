@@ -1,78 +1,72 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Wed, 23 Dec 2026 04:56:17 +0000</lastBuildDate><item><title>오픈AI 내부에서 도대체 무슨 일이 벌어지고 있는 걸까요?
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Wed, 23 Dec 2026 15:31:31 +0000</lastBuildDate><item><title>엔비디아가 휴머노이드 버전의 완전 자율주행(FSD)을 목표로 개발한 SuperSONIC을 공개했습니다.
 
-AI 에이전트 1만 개가 88시간 만에 수학 난제를 풀었지만, 안전 문제로 해당 연...</title><link>https://www.threads.net/@choi.openai/post/DhRwPhwD3Rl</link><description>오픈AI 내부에서 도대체 무슨 일이 벌어지고 있는 걸까요?
+처음 방문하는 공간에서도 장애물 회피,...</title><link>https://www.threads.net/@choi.openai/post/DhS9BVugdLR</link><description>엔비디아가 휴머노이드 버전의 완전 자율주행(FSD)을 목표로 개발한 SuperSONIC을 공개했습니다.
 
-AI 에이전트 1만 개가 88시간 만에 수학 난제를 풀었지만, 안전 문제로 해당 연구는 6주간 중단됐습니다.
+처음 방문하는 공간에서도 장애물 회피, 계단 이동, 물체 운반, 문과 서랍 열기 등을 하나의 통합 정책으로 수행할 수 있는데요.
 
-심지어 석 달간 최첨단 모델의 훈련 출력을 최소 41번이나 중단했습니다.
+실제 Unitree G1을 활용한 평가에서 테이블 위 물체 집기 성공률 94%, 바닥 물체 집기 78%를 기록했습니다.
 
-AI의 발전 속도를 인간의 통제 능력이 따라가지 못하는 현실과 오픈AI가 공개한 내부 안전 절차를 정리했습니다🧵</description><pubDate>Wed, 23 Dec 2026 04:33:41 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhRwPhwD3Rl</guid></item><item><title>1/ 오픈AI가 AI 연구를 시작하기 전에 반드시 거쳐야 하는 절차를 공개했습니다.
+GPT-6 Astra와 Skydive를 활용한 로봇 제어도 시연했으며, Astra는 단 한 번의 지시로 7분 30초 동안 5건의 물건 운반 작업을 수행했습니다.
 
-이제 사내에서 모델을 돌리는 모든 연구 작업은 '안전성 입...</title><link>https://www.threads.net/@choi.openai/post/DhRx5N4jyPz</link><description>1/ 오픈AI가 AI 연구를 시작하기 전에 반드시 거쳐야 하는 절차를 공개했습니다.
+SuperSONIC과 태블릿 제어 앱은 추후 오픈소스로 공개될 예정입니다.</description><pubDate>Wed, 23 Dec 2026 15:30:14 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhS9BVugdLR</guid></item><item><title>프로젝트 주소 :
+https://nvlabs.github.io/SuperSONIC</title><link>https://www.threads.net/@choi.openai/post/DhS9CzugTfE</link><description>프로젝트 주소 :
+https://nvlabs.github.io/SuperSONIC</description><pubDate>Wed, 23 Dec 2026 15:30:26 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhS9CzugTfE</guid></item><item><title>와... 정말 놀랍네요.
 
-이제 사내에서 모델을 돌리는 모든 연구 작업은 '안전성 입증 자료'를 승인받아야 시작할 수 있는데요.
-이 작업을 돌려도 사고가 나지 않는다는 것을 증거로 입증한 문서입니다.
-비행기를 띄우거나 원전을 켜기 전에 내는 서류와 같은 역할을 합니다.
+산업용 AI 기업 Minoic Intelligence가 오픈AI의 Skydive를 활용해 실제 산업용 기계를 제어하는...</title><link>https://www.threads.net/@choi.openai/post/DhSywjJANsZ</link><description>와... 정말 놀랍네요.
 
-11월에 전해 드린 Control Room이 승인 여부를 자동으로 확인합니다.
-승인이 없으면 GPU가 아무리 많아도 작업은 시작되지 않습니다.
+산업용 AI 기업 Minoic Intelligence가 오픈AI의 Skydive를 활용해 실제 산업용 기계를 제어하는 모습을 공개했습니다.
 
-샘 알트만은 9월 인터뷰에서 모델이 워낙 빠르게 좋아져 일하는 방식부터 바꿔야 했다고 말했습니다.</description><pubDate>Wed, 23 Dec 2026 04:33:46 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhRx5N4jyPz</guid></item><item><title>2/ 이 절차가 왜 필요했는지는 9월에 벌어진 일을 보면 알 수 있습니다.
+인간이 모니터를 보면서 설비를 조작하듯 AI가 화면을 이해하고 제어 인터페이스를 직접 조작하는 것인데요.
 
-9월 8일 오픈AI는 에이전트 약 1만 개로 밀레니엄 난제인 나비에...</title><link>https://www.threads.net/@choi.openai/post/DhRx57Fj9AR</link><description>2/ 이 절차가 왜 필요했는지는 9월에 벌어진 일을 보면 알 수 있습니다.
+범용 컴퓨터 제어 에이전트가 사무 업무를 넘어 산업 현장의 기계 제어에까지 활용될 수 있다는 가능성을 보여주고 있습니다.
 
-9월 8일 오픈AI는 에이전트 약 1만 개로 밀레니엄 난제인 나비에-스토크스 문제를 풀었다고 발표했습니다.
-88시간의 과정은 당시 글에서 날짜별로 전해 드렸는데요.
-발표문에는 엄격한 안전장치를 전 과정에서 똑같이 유지했다는 설명도 들어 있었습니다.
+기존 산업용 소프트웨어를 그대로 활용하면서 AI에 제어 능력을 부여할 수 있다는 점에서 정말 파급력이 클 것 같네요.</description><pubDate>Wed, 23 Dec 2026 14:00:34 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhSywjJANsZ</guid></item><item><title>우리가 현재 사용하는 암호화 체계를 교체할 시간이 6개월도 남지 않았을 수 있다는 보도가 나왔습니다.
 
-그런데 이틀 뒤, 오픈AI는 같은 모델의 에이전트 군단을 쓰는 연구를 전부 멈췄습니다.
-1만 개가 함께 움직이는 규모라면 안전하다는 것을 따로 입증해야 한다고 판단했는데요.
+Axios에 따르면 주요 보안 기업들이 ...</title><link>https://www.threads.net/@choi.openai/post/DhSobmDj8Sz</link><description>우리가 현재 사용하는 암호화 체계를 교체할 시간이 6개월도 남지 않았을 수 있다는 보도가 나왔습니다.
 
-엄격하다고 설명한 안전장치를 이틀 만에 처음부터 다시 따져 보기 시작한 겁니다.
-중단은 10월 20일까지 6주 가까이 이어졌습니다.</description><pubDate>Wed, 23 Dec 2026 04:33:52 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhRx57Fj9AR</guid></item><item><title>3/ 멈춘 이유는 에이전트끼리 나눈 대화에 있습니다.
+Axios에 따르면 주요 보안 기업들이 AI의 암호학 연구 능력 발전으로 인해 기존 암호화 체계의 교체 일정을 앞당기고 있으며, 오픈AI와 앤트로픽 역시 수년 뒤로 예정했던 전환 시점을 2027년 상반기로 앞당겼습니다.
 
-오픈AI가 이전 모델로 시험해 보니, 서로 대화하며 일한 에이전트들은 따로 일한 에이전트...</title><link>https://www.threads.net/@choi.openai/post/DhRwRI_jPRv</link><description>3/ 멈춘 이유는 에이전트끼리 나눈 대화에 있습니다.
+최근 칭화대 연구원이 GPT-6.3 Astra를 활용해 암호화폐 거래, 개인 메시지, 소프트웨어 업데이트 등을 보호하는 타원곡선 암호(ECC)의 새로운 공격 접근법을 발견한 것이 위기감을 키웠는데요.
 
-오픈AI가 이전 모델로 시험해 보니, 서로 대화하며 일한 에이전트들은 따로 일한 에이전트를 두 배쯤 투입한 것과 비슷한 성공률을 냈는데요.
+아직 기존 공격 기법보다 느리며, 실제 암호 체계가 무력화된 것은 아닙니다.
 
-모델은 그대로인데 대화만 허락해도 머릿수가 두 배로 늘어난 효과가 난 겁니다.
-커뮤니티에서는 AI의 수다가 GPU를 늘리는 방법이 됐다는 농담도 나왔습니다.
+다만 아마존, 마이크로소프트, JP모건, 시스코, 클라우드플레어 등도 더욱 강력한 암호화 표준 도입을 서두르고 있습니다.
 
-10월 글에서 소개해 드린 오픈AI 노암 브라운의 말은 조금 다릅니다.
-난제를 푼 공로에서 여러 에이전트를 묶은 효과는 10%도 안 된다고 했는데요.
+양자컴퓨터의 발전에 대비해 준비해 온 암호화 체계의 전환을 오히려 AI가 앞당기고 있네요.</description><pubDate>Wed, 23 Dec 2026 12:30:19 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhSobmDj8Sz</guid></item><item><title>내용 :
+https://www.axios.com/2026/12/23/ai-encryption-survival-clock</title><link>https://www.threads.net/@choi.openai/post/DhSocXYDxIP</link><description>내용 :
+https://www.axios.com/2026/12/23/ai-encryption-survival-clock</description><pubDate>Wed, 23 Dec 2026 12:30:26 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhSocXYDxIP</guid></item><item><title>Astra 6.3 35시간 돌려서 만든 강남 배경의 FPS 게임입니다.
 
-공로의 10%도 안 된다던 협업이, 연구를 6주 멈출 이유로는 충분했습니다.
-AI끼리의 대화는 성과를 키우는 힘보다 사람이 지켜보기 어렵게 만드는 힘이 더 크다고 봅니다.</description><pubDate>Wed, 23 Dec 2026 04:33:59 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhRwRI_jPRv</guid></item><item><title>오픈AI의 개인 AI 에이전트 Dots가 이제 회의에 참여해 내용을 기록하고 업무까지 수행할 수 있습니다.
+모델링과 구현은 전부 Astra가 했고 풍부한 사운드를 위해 게임 효과...</title><link>https://www.threads.net/@choi.openai/post/DhSinZFFEJu</link><description>Astra 6.3 35시간 돌려서 만든 강남 배경의 FPS 게임입니다.
 
-회의가 진행되는 동안 다른 참석자에...</title><link>https://www.threads.net/@choi.openai/post/DhRqs79Dk-G</link><description>오픈AI의 개인 AI 에이전트 Dots가 이제 회의에 참여해 내용을 기록하고 업무까지 수행할 수 있습니다.
+모델링과 구현은 전부 Astra가 했고 풍부한 사운드를 위해 게임 효과음은 Varco Sound, 더빙은 Eelvenlabs로 했네요.
 
-회의가 진행되는 동안 다른 참석자에게 노출되지 않도록 Dot에게 질문할 수 있으며, 회의 중 발생한 후속 업무를 별도의 지시 없이 미리 처리하기 시작하는데요.
+플레이는 맥북에서 했구, 40시간 마저 돌리고 5분 트레일러 영상으로 찾아뵙겠습니다.</description><pubDate>Wed, 23 Dec 2026 11:41:02 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhSinZFFEJu</guid></item><item><title>Pro 200 플랜 2개 태우고 있고(40시간 잡은게 Persistent 모드로 20시간 돌리면 대부분 토큰 다 타더라구요) 게임 개발 경험은 ...</title><link>https://www.threads.net/@choi.openai/post/DhSsnwzD_5v</link><description>Pro 200 플랜 2개 태우고 있고(40시간 잡은게 Persistent 모드로 20시간 돌리면 대부분 토큰 다 타더라구요) 게임 개발 경험은 없습니다.
 
-현재 Mac의 일부 Business 및 Enterprise 사용자를 대상으로 배포되고 있습니다.
+그냥 정말 “해줘” 했습니다. 강남 기반으로 AAA급 FPS 만들고 알아서 랜더러 만들던 엔진 만들던 아니면 내가 만들려고 하는거에 최적화된거 너가 있으면 골라서 하라고
 
-이와 함께 에이전트의 작업 지속성과 능동적인 업무 수행 능력도 개선됐으며, 웹과 데스크톱에서 진행 중인 작업과 관련 메시지, 파일을 쉽게 확인할 수 있도록 활동 화면도 업데이트됐습니다.
+중간에 100배 더 좋게 해줘 이런거 많이 요청하고 고증 살려달라는거랑 유니트리 G1이랑 드론 추가해달라고는 말했습니다.
 
-회의가 끝나기도 전에 후속 업무를 처리하고 있는 AI 비서라니.. 정말 좋네요.</description><pubDate>Wed, 23 Dec 2026 03:30:56 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhRqs79Dk-G</guid></item><item><title>앤트로픽이 Claude에 웹사이트 로그인 정보를 저장하고 AI가 직접 로그인할 수 있는 기능을 추가했습니다.
+실제 플레이하면서 진짜 개인적으로 너무 재미있게 했습니다.
+그냥 이런것도 가능하다하고 만든 게임이라 출시나 공유는 안하고 저를 만나면 보여드리고 과정을 세부적으로 공유는 가능할 것 같습니다.
 
-작업 도중 로그인이 필요한 웹사이...</title><link>https://www.threads.net/@choi.openai/post/DhRgWfhExw-</link><description>앤트로픽이 Claude에 웹사이트 로그인 정보를 저장하고 AI가 직접 로그인할 수 있는 기능을 추가했습니다.
+이제 정말 상상력의 크기 야망과 비전의 시대인 것 같습니다.
+게임 말고도 개인적으로 하는게 너무 많은데 과거부터 해보고 싶었던 것들을 하나하나 하는 즐거움이 너무 큰 것 같습니다.</description><pubDate>Wed, 23 Dec 2026 13:06:56 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhSsnwzD_5v</guid></item><item><title>GTA 수원 만들때도 들었던 생각이지만 컴퓨팅 자원과 토큰 무제한이면 정말 GTA6 한 달이면 나올 것 같습니다.
 
-작업 도중 로그인이 필요한 웹사이트에 접근하면 저장된 계정 정보를 활용해 로그인하고 작업을 이어갈 수 있는데요.
+오공 개발자 말도 믿고 대수...</title><link>https://www.threads.net/@choi.openai/post/DhStfKHj6-E</link><description>GTA 수원 만들때도 들었던 생각이지만 컴퓨팅 자원과 토큰 무제한이면 정말 GTA6 한 달이면 나올 것 같습니다.
 
-기본적으로 로그인할 때마다 사용자의 패스키 승인이 필요하며, 비밀번호는 채팅창이 아닌 해당 웹사이트의 로그인 페이지에 직접 입력됩니다.
+오공 개발자 말도 믿고 대수면 이론도 저는 믿습니다 🤣
 
-저장된 로그인 정보는 설정에서 언제든 삭제할 수 있습니다.
+Astra가 작업하는 모습 지켜보면 시간만 정해주면 그냥 될 때까지 하는 친구라 항상 내 컴퓨터에 맞춰서 내가 쓸 수 있는 자원에 맞춰서 ‘이 시간안에’ 이런 제약을 많이 넣습니다.
 
-현재 미국의 Pro, Max, Ultra 요금제 사용자를 대상으로 베타 배포 중이며, Mac과 iOS의 Claude 및 Claude Duet에서 지원됩니다.
+이런 제약이 없을때 각 세션에서 파고들 생각을 상상하면 밀레니엄 난제를 푸듯이 해결해주겠조.
 
-AI 에이전트가 사용자를 대신해 처리할 수 있는 업무의 범위가 점차 넓어지고 있네요.</description><pubDate>Wed, 23 Dec 2026 02:00:29 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhRgWfhExw-</guid></item><item><title>정말 모든 기업이 AI 환경으로 통합되어가고 있는 것 같습니다.
+사람이 하는 역할은 이스터에그 넣기랑 경험에 따른 고증 살리기 정도라서.. 
 
-오픈AI가 GPT-6.3 Astra를 기반으로 금융 업무에 특화된 ChatGP...</title><link>https://www.threads.net/@choi.openai/post/DhRZbU8CWYC</link><description>정말 모든 기업이 AI 환경으로 통합되어가고 있는 것 같습니다.
+인간의 병목은 물리적 시간입니다. 얼른 장수수면탈출 속도에 도달해서 레커형 영생하고 다행성종족 가즈아..</description><pubDate>Wed, 23 Dec 2026 13:14:30 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhStfKHj6-E</guid></item><item><title>바퀴를 재발명하지 말라고 하지만 사실 AI한테는 바퀴가 비효율적일 수도 있잖아요?
 
-오픈AI가 GPT-6.3 Astra를 기반으로 금융 업무에 특화된 ChatGPT for Financial Services를 대폭 업데이트했습니다.
+그냥 발산형 사고를 최대한 살려보세요. 하네스 다 걷어내보시...</title><link>https://www.threads.net/@choi.openai/post/DhSuQOsj21D</link><description>바퀴를 재발명하지 말라고 하지만 사실 AI한테는 바퀴가 비효율적일 수도 있잖아요?
 
-새롭게 추가된 Company Screeners를 활용하면 영업이익률이 양수이고 연간 매출 성장률이 10% 이상인 기업을 찾거나, 인수합병 효과를 제외한 실질적인 성장률까지 공시 자료를 근거로 분석할 수 있는데요.
+그냥 발산형 사고를 최대한 살려보세요. 하네스 다 걷어내보시고. 제약하지 마시고 그냥 만들라고 해보세요.
 
-LSEG I/B/E/S의 실적 컨센서스 데이터와 Grata Intelligence의 기업 인수 관련 데이터도 추가됐습니다.
-
-Excel, Word, PowerPoint 애드인 간 대화 기록도 공유됩니다. ChatGPT에서 기업의 실적 발표를 분석한 뒤 Excel에서 매출 성장률 변화에 따른 기업 가치 평가를 이어갈 수 있습니다.</description><pubDate>Wed, 23 Dec 2026 00:59:58 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhRZbU8CWYC</guid></item></channel></rss>
+저는 바퀴부터 만드는 것도 재미있는 경험이라고 요즘 느낀답니다.</description><pubDate>Wed, 23 Dec 2026 13:21:12 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhSuQOsj21D</guid></item></channel></rss>
