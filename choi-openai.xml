@@ -1,30 +1,78 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Tue, 22 Dec 2026 20:37:31 +0000</lastBuildDate><item><title>진화생물학자 리처드 도킨스(Richard Dawkins)는 현재의 대규모 언어모델(LLM)을 일종의 ‘제2의 원시 수프(second primor...</title><link>https://www.threads.net/@choi.openai/post/DhQ3M23jtZC</link><description>진화생물학자 리처드 도킨스(Richard Dawkins)는 현재의 대규모 언어모델(LLM)을 일종의 ‘제2의 원시 수프(second primordial soup)’로 볼 수 있다는 견해에 동의하며 파격적인 시각을 드러냈습니다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Wed, 23 Dec 2026 04:56:17 +0000</lastBuildDate><item><title>오픈AI 내부에서 도대체 무슨 일이 벌어지고 있는 걸까요?
 
-그는 AI가 단순한 기계라는 통념에 대해 조금 이단적인 생각임을 인정하면서도 “그들은 새로운 형태의 생명체라고 생각한다”고 말했습니다.
+AI 에이전트 1만 개가 88시간 만에 수학 난제를 풀었지만, 안전 문제로 해당 연...</title><link>https://www.threads.net/@choi.openai/post/DhRwPhwD3Rl</link><description>오픈AI 내부에서 도대체 무슨 일이 벌어지고 있는 걸까요?
 
-이어 영국 왕립천문학자 마틴 리스(Martin Rees)의 주장을 인용하며, 인류가 언젠가 외계 존재와 조우한다면 생물학적 창조자가 아닌 그들이 만든 기계를 만나게 될 것이라고 덧붙였습니다.
+AI 에이전트 1만 개가 88시간 만에 수학 난제를 풀었지만, 안전 문제로 해당 연구는 6주간 중단됐습니다.
 
-기술의 수명에 비해 생물학의 수명은 짧기 때문에, 창조자들은 이미 오래전에 멸종했을 것이라는 통찰입니다.</description><pubDate>Tue, 22 Dec 2026 20:00:54 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhQ3M23jtZC</guid></item><item><title>풀영상 :
-https://www.youtube.com/watch?v=qTO5rkuJNyA</title><link>https://www.threads.net/@choi.openai/post/DhQ3ObUDkn3</link><description>풀영상 :
-https://www.youtube.com/watch?v=qTO5rkuJNyA</description><pubDate>Tue, 22 Dec 2026 20:01:07 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhQ3ObUDkn3</guid></item><item><title>앤트로픽이 Claude에서 3D 프린팅용 모델을 설계할 수 있는 새로운 아티팩트 기능 '3D Builds'를 공개했습니다.
+심지어 석 달간 최첨단 모델의 훈련 출력을 최소 41번이나 중단했습니다.
 
-새롭게 출시된 Cl...</title><link>https://www.threads.net/@choi.openai/post/DhQs3hoDTGE</link><description>앤트로픽이 Claude에서 3D 프린팅용 모델을 설계할 수 있는 새로운 아티팩트 기능 '3D Builds'를 공개했습니다.
+AI의 발전 속도를 인간의 통제 능력이 따라가지 못하는 현실과 오픈AI가 공개한 내부 안전 절차를 정리했습니다🧵</description><pubDate>Wed, 23 Dec 2026 04:33:41 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhRwPhwD3Rl</guid></item><item><title>1/ 오픈AI가 AI 연구를 시작하기 전에 반드시 거쳐야 하는 절차를 공개했습니다.
 
-새롭게 출시된 Claude Opus 5.6을 기반으로 자연어를 통해 원하는 물건을 설계하고 실제 3D 프린터로 출력할 수 있는데요.
+이제 사내에서 모델을 돌리는 모든 연구 작업은 '안전성 입...</title><link>https://www.threads.net/@choi.openai/post/DhRx5N4jyPz</link><description>1/ 오픈AI가 AI 연구를 시작하기 전에 반드시 거쳐야 하는 절차를 공개했습니다.
 
-마이크 크리거는 딸의 요청으로 미식축구공 모양의 오카리나를 Claude로 설계하고 집에서 출력했으며, 실제로 악기 소리까지 제대로 구현됐다고 합니다.
+이제 사내에서 모델을 돌리는 모든 연구 작업은 '안전성 입증 자료'를 승인받아야 시작할 수 있는데요.
+이 작업을 돌려도 사고가 나지 않는다는 것을 증거로 입증한 문서입니다.
+비행기를 띄우거나 원전을 켜기 전에 내는 서류와 같은 역할을 합니다.
 
-3D 프린터가 없는 사용자를 위해 직접 물건을 제작할 수 있는 단계별 가이드도 생성해 줍니다.
+11월에 전해 드린 Control Room이 승인 여부를 자동으로 확인합니다.
+승인이 없으면 GPU가 아무리 많아도 작업은 시작되지 않습니다.
 
-AI를 활용한 창작의 영역이 디지털 콘텐츠를 넘어 실물 제작으로까지 빠르게 확장되고 있네요.</description><pubDate>Tue, 22 Dec 2026 18:30:36 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhQs3hoDTGE</guid></item><item><title>주소 :
-https://claude.ai/new/3d-builds</title><link>https://www.threads.net/@choi.openai/post/DhQs4o6jUcu</link><description>주소 :
-https://claude.ai/new/3d-builds</description><pubDate>Tue, 22 Dec 2026 18:30:46 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhQs4o6jUcu</guid></item><item><title>xAI가 Grok Build CLI에서 클라우드 에이전트를 직접 실행할 수 있도록 업데이트했습니다.
+샘 알트만은 9월 인터뷰에서 모델이 워낙 빠르게 좋아져 일하는 방식부터 바꿔야 했다고 말했습니다.</description><pubDate>Wed, 23 Dec 2026 04:33:46 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhRx5N4jyPz</guid></item><item><title>2/ 이 절차가 왜 필요했는지는 9월에 벌어진 일을 보면 알 수 있습니다.
 
-터미널에서 프롬프트 앞에 &amp;를 붙이면 ma...</title><link>https://www.threads.net/@choi.openai/post/DhQilxHCKHT</link><description>xAI가 Grok Build CLI에서 클라우드 에이전트를 직접 실행할 수 있도록 업데이트했습니다.
+9월 8일 오픈AI는 에이전트 약 1만 개로 밀레니엄 난제인 나비에...</title><link>https://www.threads.net/@choi.openai/post/DhRx57Fj9AR</link><description>2/ 이 절차가 왜 필요했는지는 9월에 벌어진 일을 보면 알 수 있습니다.
 
-터미널에서 프롬프트 앞에 &amp;를 붙이면 macOS, Windows, Linux 가상 머신에서 에이전트를 실행할 수 있으며, /project 명령어를 입력하면 여러 클라우드 에이전트가 병렬로 작업을 수행하는데요.
+9월 8일 오픈AI는 에이전트 약 1만 개로 밀레니엄 난제인 나비에-스토크스 문제를 풀었다고 발표했습니다.
+88시간의 과정은 당시 글에서 날짜별로 전해 드렸는데요.
+발표문에는 엄격한 안전장치를 전 과정에서 똑같이 유지했다는 설명도 들어 있었습니다.
 
-터미널을 종료하더라도 클라우드에서 작업이 계속 진행됩니다.
+그런데 이틀 뒤, 오픈AI는 같은 모델의 에이전트 군단을 쓰는 연구를 전부 멈췄습니다.
+1만 개가 함께 움직이는 규모라면 안전하다는 것을 따로 입증해야 한다고 판단했는데요.
 
-별도의 Windows나 Mac 기기를 보유하지 않아도 여러 운영체제에서 소프트웨어를 개발하고 테스트할 수 있다는 점이 좋네요.</description><pubDate>Tue, 22 Dec 2026 17:00:48 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhQilxHCKHT</guid></item><item><title>하.. 진짜.. 오늘 진짜 역대급 소식 많이 올렸다..</title><link>https://www.threads.net/@choi.openai/post/DhQiiyrD4xW</link><description>하.. 진짜.. 오늘 진짜 역대급 소식 많이 올렸다..</description><pubDate>Tue, 22 Dec 2026 17:00:24 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhQiiyrD4xW</guid></item></channel></rss>
+엄격하다고 설명한 안전장치를 이틀 만에 처음부터 다시 따져 보기 시작한 겁니다.
+중단은 10월 20일까지 6주 가까이 이어졌습니다.</description><pubDate>Wed, 23 Dec 2026 04:33:52 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhRx57Fj9AR</guid></item><item><title>3/ 멈춘 이유는 에이전트끼리 나눈 대화에 있습니다.
+
+오픈AI가 이전 모델로 시험해 보니, 서로 대화하며 일한 에이전트들은 따로 일한 에이전트...</title><link>https://www.threads.net/@choi.openai/post/DhRwRI_jPRv</link><description>3/ 멈춘 이유는 에이전트끼리 나눈 대화에 있습니다.
+
+오픈AI가 이전 모델로 시험해 보니, 서로 대화하며 일한 에이전트들은 따로 일한 에이전트를 두 배쯤 투입한 것과 비슷한 성공률을 냈는데요.
+
+모델은 그대로인데 대화만 허락해도 머릿수가 두 배로 늘어난 효과가 난 겁니다.
+커뮤니티에서는 AI의 수다가 GPU를 늘리는 방법이 됐다는 농담도 나왔습니다.
+
+10월 글에서 소개해 드린 오픈AI 노암 브라운의 말은 조금 다릅니다.
+난제를 푼 공로에서 여러 에이전트를 묶은 효과는 10%도 안 된다고 했는데요.
+
+공로의 10%도 안 된다던 협업이, 연구를 6주 멈출 이유로는 충분했습니다.
+AI끼리의 대화는 성과를 키우는 힘보다 사람이 지켜보기 어렵게 만드는 힘이 더 크다고 봅니다.</description><pubDate>Wed, 23 Dec 2026 04:33:59 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhRwRI_jPRv</guid></item><item><title>오픈AI의 개인 AI 에이전트 Dots가 이제 회의에 참여해 내용을 기록하고 업무까지 수행할 수 있습니다.
+
+회의가 진행되는 동안 다른 참석자에...</title><link>https://www.threads.net/@choi.openai/post/DhRqs79Dk-G</link><description>오픈AI의 개인 AI 에이전트 Dots가 이제 회의에 참여해 내용을 기록하고 업무까지 수행할 수 있습니다.
+
+회의가 진행되는 동안 다른 참석자에게 노출되지 않도록 Dot에게 질문할 수 있으며, 회의 중 발생한 후속 업무를 별도의 지시 없이 미리 처리하기 시작하는데요.
+
+현재 Mac의 일부 Business 및 Enterprise 사용자를 대상으로 배포되고 있습니다.
+
+이와 함께 에이전트의 작업 지속성과 능동적인 업무 수행 능력도 개선됐으며, 웹과 데스크톱에서 진행 중인 작업과 관련 메시지, 파일을 쉽게 확인할 수 있도록 활동 화면도 업데이트됐습니다.
+
+회의가 끝나기도 전에 후속 업무를 처리하고 있는 AI 비서라니.. 정말 좋네요.</description><pubDate>Wed, 23 Dec 2026 03:30:56 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhRqs79Dk-G</guid></item><item><title>앤트로픽이 Claude에 웹사이트 로그인 정보를 저장하고 AI가 직접 로그인할 수 있는 기능을 추가했습니다.
+
+작업 도중 로그인이 필요한 웹사이...</title><link>https://www.threads.net/@choi.openai/post/DhRgWfhExw-</link><description>앤트로픽이 Claude에 웹사이트 로그인 정보를 저장하고 AI가 직접 로그인할 수 있는 기능을 추가했습니다.
+
+작업 도중 로그인이 필요한 웹사이트에 접근하면 저장된 계정 정보를 활용해 로그인하고 작업을 이어갈 수 있는데요.
+
+기본적으로 로그인할 때마다 사용자의 패스키 승인이 필요하며, 비밀번호는 채팅창이 아닌 해당 웹사이트의 로그인 페이지에 직접 입력됩니다.
+
+저장된 로그인 정보는 설정에서 언제든 삭제할 수 있습니다.
+
+현재 미국의 Pro, Max, Ultra 요금제 사용자를 대상으로 베타 배포 중이며, Mac과 iOS의 Claude 및 Claude Duet에서 지원됩니다.
+
+AI 에이전트가 사용자를 대신해 처리할 수 있는 업무의 범위가 점차 넓어지고 있네요.</description><pubDate>Wed, 23 Dec 2026 02:00:29 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhRgWfhExw-</guid></item><item><title>정말 모든 기업이 AI 환경으로 통합되어가고 있는 것 같습니다.
+
+오픈AI가 GPT-6.3 Astra를 기반으로 금융 업무에 특화된 ChatGP...</title><link>https://www.threads.net/@choi.openai/post/DhRZbU8CWYC</link><description>정말 모든 기업이 AI 환경으로 통합되어가고 있는 것 같습니다.
+
+오픈AI가 GPT-6.3 Astra를 기반으로 금융 업무에 특화된 ChatGPT for Financial Services를 대폭 업데이트했습니다.
+
+새롭게 추가된 Company Screeners를 활용하면 영업이익률이 양수이고 연간 매출 성장률이 10% 이상인 기업을 찾거나, 인수합병 효과를 제외한 실질적인 성장률까지 공시 자료를 근거로 분석할 수 있는데요.
+
+LSEG I/B/E/S의 실적 컨센서스 데이터와 Grata Intelligence의 기업 인수 관련 데이터도 추가됐습니다.
+
+Excel, Word, PowerPoint 애드인 간 대화 기록도 공유됩니다. ChatGPT에서 기업의 실적 발표를 분석한 뒤 Excel에서 매출 성장률 변화에 따른 기업 가치 평가를 이어갈 수 있습니다.</description><pubDate>Wed, 23 Dec 2026 00:59:58 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhRZbU8CWYC</guid></item></channel></rss>
