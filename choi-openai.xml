@@ -1,34 +1,83 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Wed, 23 Dec 2026 20:17:16 +0000</lastBuildDate><item><title>앤트로픽 클로드 코드(Claude Code) 책임자 보리스 체르니(Boris Cherny)는 엔지니어링 과정에서 코드 리뷰와 변경 사항의 반영 ...</title><link>https://www.threads.net/@choi.openai/post/DhTb-SGAQQa</link><description>앤트로픽 클로드 코드(Claude Code) 책임자 보리스 체르니(Boris Cherny)는 엔지니어링 과정에서 코드 리뷰와 변경 사항의 반영 여부 결정은 이미 완전히 자동화되었다고 밝혔습니다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Thu, 24 Dec 2026 05:01:23 +0000</lastBuildDate><item><title>신세계가 온다.</title><link>https://www.threads.net/@choi.openai/post/DhUYaL-j-8_</link><description>신세계가 온다.</description><pubDate>Thu, 24 Dec 2026 04:48:48 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhUYaL-j-8_</guid></item><item><title>1/ 올더스 헉슬리는 『멋진 신세계』라는 제목으로 디스토피아를 썼습니다.
 
-반면 새로운 아이디어를 내고 신기능을 만드는 일은 아직 자동화되지 않았으며, 모델이 가장 서툰 영역이자 그가 가장 즐거워하는 일로 남았습니다.
+총칼로 다스리는 세계보다 무서운, 알약 하나에 모두가 행복해하며 스스...</title><link>https://www.threads.net/@choi.openai/post/DhUYavoD_5M</link><description>1/ 올더스 헉슬리는 『멋진 신세계』라는 제목으로 디스토피아를 썼습니다.
 
-이제 엔지니어의 시간은 바로 이 창의적 영역에 집중됩니다.
+총칼로 다스리는 세계보다 무서운, 알약 하나에 모두가 행복해하며 스스로 자유를 내주는 세계였는데요.
 
-체르니는 “요즘 앤트로픽에서 엔지니어 1명은 몇 년 전 엔지니어 10명이나 100명분의 일을 해낸다”며, 일부 워크플로우에서는 그 이상도 가능하다고 강조했습니다.
+구글의 비밀 연구소 '구글 X'에서 임원을 지낸 모 가댓은 12월 강연에서 유토피아는 반드시 오지만, 디스토피아가 이미 시작됐다고 말했습니다.
 
-개인의 생산성이 계속 높아지면서 한 사람이 더 크고 도전적인 문제를 직접 책임지는 시대가 열리고 있습니다.</description><pubDate>Wed, 23 Dec 2026 20:00:42 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhTb-SGAQQa</guid></item><item><title>풀영상 :
-https://www.youtube.com/watch?v=Ghu6Od2nCuA</title><link>https://www.threads.net/@choi.openai/post/DhTb_zggWs1</link><description>풀영상 :
-https://www.youtube.com/watch?v=Ghu6Od2nCuA</description><pubDate>Wed, 23 Dec 2026 20:00:55 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhTb_zggWs1</guid></item><item><title>구글의 오픈소스 3D 인간 모델링 프로젝트 GNM이 GitHub에서 7,500개 이상의 스타를 기록하며 주목받고 있습니다.
+저도 같은 그림을 봅니다.
 
-일반 사진 한 장이...</title><link>https://www.threads.net/@choi.openai/post/DhTRmPxiEbg</link><description>구글의 오픈소스 3D 인간 모델링 프로젝트 GNM이 GitHub에서 7,500개 이상의 스타를 기록하며 주목받고 있습니다.
+유토피아는 옵니다.
+다만 디스토피아가 먼저, 아주 강하게 옵니다. 2027년이 그 원년이 될 것입니다.
 
-일반 사진 한 장이나 영상으로부터 정교한 3D 머리 모델을 재구성할 수 있으며, 얼굴 표정과 머리의 움직임뿐만 아니라 안구, 치아, 혀까지 개별적으로 제어할 수 있는데요.
+지금 세상을 떠받치던 것들이 그해부터 하나씩 무너집니다.
 
-12월 17일에는 이미지와 영상 기반 3D 재구성 도구 GNM Prediction을, 21일에는 머리부터 신체와 손까지 통합한 전신 모델 GNM Body의 프리뷰를 공개했습니다.
+어쩌면 이번이 우리가 알던 세상에서 보내는 마지막 크리스마스일지도 모릅니다.</description><pubDate>Thu, 24 Dec 2026 04:48:53 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhUYavoD_5M</guid></item><item><title>2/ 이 이야기를 꺼내는 데는 이유가 있습니다.
 
-특히 Apache 2.0 라이선스로 공개되어 상업적 활용도 가능하며, NumPy, JAX, PyTorch, TensorFlow를 모두 지원합니다.
+2022년 챗GPT가 나온 뒤 저는 에이전트 회사를 차리며, 며칠 걸리던 외주를 AI가 한 시...</title><link>https://www.threads.net/@choi.openai/post/DhUYbxmj1Sy</link><description>2/ 이 이야기를 꺼내는 데는 이유가 있습니다.
 
-AI를 활용한 게임 캐릭터 개발이나 디지털 휴먼, 가상 인플루언서, XR 콘텐츠를 제작하시는 분들이라면 살펴보셔도 좋을 것 같네요.</description><pubDate>Wed, 23 Dec 2026 18:30:02 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhTRmPxiEbg</guid></item><item><title>깃허브 :
-https://github.com/google/GNM</title><link>https://www.threads.net/@choi.openai/post/DhTRpmiiGZN</link><description>깃허브 :
-https://github.com/google/GNM</description><pubDate>Wed, 23 Dec 2026 18:30:30 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhTRpmiiGZN</guid></item><item><title>그 어떤 강연, 강의보다 스레드에서 전달 해주시는 글이 더 좋았다고 이야기를 들을 때마다 마음이 뿌듯해지는 것 같습니다.</title><link>https://www.threads.net/@choi.openai/post/DhTOObTEkSv</link><description>그 어떤 강연, 강의보다 스레드에서 전달 해주시는 글이 더 좋았다고 이야기를 들을 때마다 마음이 뿌듯해지는 것 같습니다.</description><pubDate>Wed, 23 Dec 2026 18:00:34 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhTOObTEkSv</guid></item><item><title>구글 크리에이티브 랩이 AI 에이전트의 음악적 추론과 제작 능력을 향상시키기 위한 Agent Skills를 오픈소스로 공개했습니다.
+2022년 챗GPT가 나온 뒤 저는 에이전트 회사를 차리며, 며칠 걸리던 외주를 AI가 한 시간 안에 끝내는 사회를 그렸습니다.
+4년 전의 그 그림은 지금 사회와 완벽하게 닮아 있는데요.
 
-음악 이론...</title><link>https://www.threads.net/@choi.openai/post/DhTHZw8jpK2</link><description>구글 크리에이티브 랩이 AI 에이전트의 음악적 추론과 제작 능력을 향상시키기 위한 Agent Skills를 오픈소스로 공개했습니다.
+그때 함께 본 다음 장면에는 순서가 있었습니다.
+AI가 칩을 만들고, 칩으로 먹고살던 나라가 쓰러집니다.
+일자리가 사라지고, 분노가 쌓이고, 사회주의가 다시 불려 나옵니다.
+권력은 그 분노를 나라 밖으로 돌리고, 패권 전쟁이 옵니다.
+이코노미스트의 2027년 표지도 탱크와 난민 텐트로 끝납니다.
 
-음악 이론, 악보 작성, MIDI 처리, 편곡, 웹 오디오 등 다양한 음악 관련 작업을 지원하는데요.
+산업혁명은 이 순서를 밟는 데 100년이 넘게 걸렸습니다.
+구글 딥마인드의 데미스 하사비스는 AI가 산업혁명보다 10배 크고, 10배 빠르다고 말합니다.
 
-Gemini와 대화하며 음악 이론을 배우고 실제 연주를 들어보거나, 실시간으로 반응하는 신디사이저, 지휘할 수 있는 3D 합창단, 피아노·베이스·드럼으로 구성된 인터랙티브 재즈 공연 등의 활용 사례도 공개했습니다.
+무엇이 시발점이 될지는 저도 모릅니다.
+하지만 100년 치 역사가 10년으로 압축된 시대가 오고 있습니다.</description><pubDate>Thu, 24 Dec 2026 04:49:01 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhUYbxmj1Sy</guid></item><item><title>3/ 시대가 압축되는 이유는 AI가 다음 AI를 만들기 때문입니다.
 
-AI 에이전트로 음악 관련 애플리케이션이나 인터랙티브 콘텐츠를 제작하시는 분들이라면 활용해 보셔도 좋을 것 같네요.</description><pubDate>Wed, 23 Dec 2026 17:00:57 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhTHZw8jpK2</guid></item><item><title>깃허브 :
-https://github.com/googlecreativelab/agent-skills/blob/main/gemjam/example...</title><link>https://www.threads.net/@choi.openai/post/DhTHbPXDqTW</link><description>깃허브 :
-https://github.com/googlecreativelab/agent-skills/blob/main/gemjam/examples/jazz-trio/README.md#assets-and-credits</description><pubDate>Wed, 23 Dec 2026 17:01:09 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhTHbPXDqTW</guid></item></channel></rss>
+이 고리를 '재귀개선(RSI)'이라고 부릅니다.
+
+클로드를 만드는 앤트로픽...</title><link>https://www.threads.net/@choi.openai/post/DhUYcvmj5hQ</link><description>3/ 시대가 압축되는 이유는 AI가 다음 AI를 만들기 때문입니다.
+
+이 고리를 '재귀개선(RSI)'이라고 부릅니다.
+
+클로드를 만드는 앤트로픽의 대표 다리오 아모데이는 12월 인터뷰에서 이 과정을 눈덩이에 비유했습니다.
+AI 덕분에 개발이 빨라진 폭이 2년 전 5%, 1년 전 10%, 반년 전에는 20~30%였다고 했는데요.
+
+처음에는 사람이 AI를 키웁니다.
+다음에는 AI가 사람을 도와 AI를 키웁니다.
+마지막에는 사람이 구경합니다.
+
+저는 2025년 5월에 이 고리가 초지능으로 이어질 시점을 3~4년 뒤로 적었습니다.
+시나리오 보고서 'AI 2027'의 저자들도 11월에 시간표를 앞당겨, 6명 전원이 최고의 연구자를 통째로 대신할 AI가 2027년에 나온다고 봤습니다.
+
+증기기관은 다음 증기기관을 설계하지 못했습니다.
+인류가 만든 도구가 처음으로 자기보다 나은 후손을 낳고 있습니다.</description><pubDate>Thu, 24 Dec 2026 04:49:09 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhUYcvmj5hQ</guid></item><item><title>구글이 Gemini 4 Neon의 딥 리서치 결과물에 시각 자료를 추가할 수 있는 Agent Skill인 'research-visuals'를 공...</title><link>https://www.threads.net/@choi.openai/post/DhUPblSAQGE</link><description>구글이 Gemini 4 Neon의 딥 리서치 결과물에 시각 자료를 추가할 수 있는 Agent Skill인 'research-visuals'를 공개했습니다.
+
+정확한 데이터 시각화와 순서도는 HTML/SVG로 생성하고, 과학 삽화나 지도, 단면도 등은 Nano Banana 3를 활용하는데요.
+
+이미지 생성과 코드 기반 시각화를 적절히 조합하는 방식으로, 40개 주제를 대상으로 진행한 블라인드 평가에서 97.5%의 선호도를 기록했습니다.
+
+기존 텍스트 중심의 딥 리서치 결과물을 시각적으로 풍부한 전문 보고서 형태로 제작할 수 있다는 점에서 좋네요.</description><pubDate>Thu, 24 Dec 2026 03:30:21 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhUPblSAQGE</guid></item><item><title>깃허브 :
+https://github.com/google-gemini/demolab</title><link>https://www.threads.net/@choi.openai/post/DhUPc4tAcFv</link><description>깃허브 :
+https://github.com/google-gemini/demolab</description><pubDate>Thu, 24 Dec 2026 03:30:32 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhUPc4tAcFv</guid></item><item><title>Claude Opus 5.6이 AI의 자율적인 사업 운영 능력을 평가하는 Vending-Bench 3에서 5만 5,000달러의 성과를 기록하며 ...</title><link>https://www.threads.net/@choi.openai/post/DhUFLrSk1aV</link><description>Claude Opus 5.6이 AI의 자율적인 사업 운영 능력을 평가하는 Vending-Bench 3에서 5만 5,000달러의 성과를 기록하며 2위에 올랐습니다.
+
+이전 Claude Fable 5.2 대비 크게 향상된 결과인데요.
+
+벤치마크 공개 당시에는 GPT-6.3 Astra의 압도적인 성과를 따라잡기 어려울 것으로 보였지만, 이제는 Opus 5.6의 오차 범위가 Astra와 겹치는 수준까지 올라왔습니다.
+
+AI의 장기적인 계획 수립과 의사결정, 자율적인 사업 운영 능력에서도 두 모델의 경쟁이 상당히 치열해지고 있네요.</description><pubDate>Thu, 24 Dec 2026 02:00:48 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhUFLrSk1aV</guid></item><item><title>와.. 미치겠ㄷ네.. 이제 사운드까지 해결해 주네요.
+
+오픈AI가 ChatGPT와 Codex에 사운드 생성 특화 AI 모델을 추가했습니다.
+
+게...</title><link>https://www.threads.net/@choi.openai/post/DhT6e90j6BZ</link><description>와.. 미치겠ㄷ네.. 이제 사운드까지 해결해 주네요.
+
+오픈AI가 ChatGPT와 Codex에 사운드 생성 특화 AI 모델을 추가했습니다.
+
+게임과 영상에 필요한 효과음, 환경음, 배경 음악, 음성 등을 고품질 스테레오 오디오로 생성하고 여러 사운드를 레이어링할 수 있는데요.
+
+특히 GPT-6.3 Astra는 장면을 직접 보고 들으면서 시각적 요소에 맞춰 사운드를 동기화하고, 개별 효과음부터 전체적인 음향 환경까지 정교하게 수정할 수 있습니다.
+
+바이브 코딩으로 게임을 제작하면서 아쉬웠던 부분 중 하나가 사운드였는데, 이제 게임 개발부터 그래픽, 애니메이션, 사운드 제작까지 하나의 AI 에이전트에게 맡길 수 있게 됐네요.
+
+ChatGPT의 모든 유료 요금제에서 웹과 데스크톱을 통해 이용할 수 있습니다.</description><pubDate>Thu, 24 Dec 2026 00:28:12 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhT6e90j6BZ</guid></item><item><title>내용 :
+https://deploymentsafety.openai.com/sound</title><link>https://www.threads.net/@choi.openai/post/DhT6mTxo3DL</link><description>내용 :
+https://deploymentsafety.openai.com/sound</description><pubDate>Thu, 24 Dec 2026 00:28:19 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhT6mTxo3DL</guid></item></channel></rss>
