@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Thu, 24 Dec 2026 15:27:08 +0000</lastBuildDate><item><title>신세계가 온다.</title><link>https://www.threads.net/@choi.openai/post/DhUYaL-j-8_</link><description>신세계가 온다.</description><pubDate>Thu, 24 Dec 2026 04:48:48 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhUYaL-j-8_</guid></item><item><title>1/ 올더스 헉슬리는 『멋진 신세계』라는 제목으로 디스토피아를 썼습니다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Thu, 24 Dec 2026 20:21:36 +0000</lastBuildDate><item><title>신세계가 온다.</title><link>https://www.threads.net/@choi.openai/post/DhUYaL-j-8_</link><description>신세계가 온다.</description><pubDate>Thu, 24 Dec 2026 04:48:48 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhUYaL-j-8_</guid></item><item><title>1/ 올더스 헉슬리는 『멋진 신세계』라는 제목으로 디스토피아를 썼습니다.
 
 총칼로 다스리는 세계보다 무서운, 알약 하나에 모두가 행복해하며 스스...</title><link>https://www.threads.net/@choi.openai/post/DhUYavoD_5M</link><description>1/ 올더스 헉슬리는 『멋진 신세계』라는 제목으로 디스토피아를 썼습니다.
 
@@ -50,41 +50,28 @@ AI 덕분에 개발이 빨라진 폭이 2년 전 5%, 1년 전 10%, 반년 전에
 시나리오 보고서 'AI 2027'의 저자들도 11월에 시간표를 앞당겨, 6명 전원이 최고의 연구자를 통째로 대신할 AI가 2027년에 나온다고 봤습니다.
 
 증기기관은 다음 증기기관을 설계하지 못했습니다.
-인류가 만든 도구가 처음으로 자기보다 나은 후손을 낳고 있습니다.</description><pubDate>Thu, 24 Dec 2026 04:49:09 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhUYcvmj5hQ</guid></item><item><title>엔비디아가 파라미터 수를 늘리지 않고 내부 연산을 반복하는 방식으로 추론 성능을 높이는 오픈웨이트 모델 Nemotron-Labs Dory 2.0...</title><link>https://www.threads.net/@choi.openai/post/DhVa-9egD_O</link><description>엔비디아가 파라미터 수를 늘리지 않고 내부 연산을 반복하는 방식으로 추론 성능을 높이는 오픈웨이트 모델 Nemotron-Labs Dory 2.0 4B를 공개했습니다.
+인류가 만든 도구가 처음으로 자기보다 나은 후손을 낳고 있습니다.</description><pubDate>Thu, 24 Dec 2026 04:49:09 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhUYcvmj5hQ</guid></item><item><title>소프트뱅크 그룹 회장 손정의(Masayoshi Son)는 칩과 데이터센터에 쏟아붓는 막대한 투자를 AI가 회수할 수 있을 것이라는 질문에, 더 ...</title><link>https://www.threads.net/@choi.openai/post/DhVy-Uwk2SI</link><description>소프트뱅크 그룹 회장 손정의(Masayoshi Son)는 칩과 데이터센터에 쏟아붓는 막대한 투자를 AI가 회수할 수 있을 것이라는 질문에, 더 긴 시간 지평으로 보면 충분히 수익을 낼 수 있다고 확신했습니다.
 
-40억 개의 파라미터를 갖춘 모델로, 동일한 24개 레이어를 최대 4회 반복해 연산하는데요.
+그는 14년 뒤인 2040년이 되면 초지능(Superintelligence)과 이를 탑재한 로보틱스(피지컬 AI)가 전 세계 GDP의 약 20%를 대체할 것으로 내다봤습니다.
 
-반복 횟수를 1회에서 4회로 늘리자 AIME 2025는 74.8%에서 94.6%로, SWE-bench Verified는 47.1%에서 65.5%로 상승했습니다.
-최대 9배 규모의 모델과 경쟁할 수 있는 수준입니다.
+현재 1조 달러 미만인 초지능 산업 규모가 14년 만에 약 50배 성장해 연간 46조 달러에 달할 것이라는 전망입니다.
 
-특히 더 많은 반복 연산을 수행한 자기 자신을 교사 모델로 활용하는 자기 증류 방식도 적용됐으며, 4회 반복 시 출력 토큰은 오히려 44% 감소했습니다.
+이에 비하면 현재의 설비투자(CapEx) 규모는 훨씬 적으며, 매출의 약 50%에 달하는 연간 약 25조 달러 수준의 이익을 창출할 수 있다고 추산했습니다.
 
-최근 GLM-5.4에 이어 엔비디아까지 반복 연산 기반 아키텍처에서 좋은 성과를 보여주고 있네요.</description><pubDate>Thu, 24 Dec 2026 14:30:32 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhVa-9egD_O</guid></item><item><title>프로젝트 주소 :
-https://research.nvidia.com/labs/nemotron/dory2.0/</title><link>https://www.threads.net/@choi.openai/post/DhVa_-NAFIU</link><description>프로젝트 주소 :
-https://research.nvidia.com/labs/nemotron/dory2.0/</description><pubDate>Thu, 24 Dec 2026 14:30:41 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhVa_-NAFIU</guid></item><item><title>텐센트가 오픈웨이트 AI 모델 Hy4.1 Flash를 공개했습니다.
+그는 “엄청난 수익을 안겨주는 놀라운 산업이 될 것”이라고 강조했습니다.</description><pubDate>Thu, 24 Dec 2026 18:00:10 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhVy-Uwk2SI</guid></item><item><title>풀영상 :
+https://www.youtube.com/watch?v=cfiaTM2QP78</title><link>https://www.threads.net/@choi.openai/post/DhVy_8uExjS</link><description>풀영상 :
+https://www.youtube.com/watch?v=cfiaTM2QP78</description><pubDate>Thu, 24 Dec 2026 18:00:23 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhVy_8uExjS</guid></item><item><title>구글 X 전 최고비즈니스책임자(CBO) 모 가댓(Mo Gawdat)은 인류가 결국 《젯슨 가족》 같은 풍요로운 유토피아에 도달할 확률이 99.9...</title><link>https://www.threads.net/@choi.openai/post/DhVov40jep_</link><description>구글 X 전 최고비즈니스책임자(CBO) 모 가댓(Mo Gawdat)은 인류가 결국 《젯슨 가족》 같은 풍요로운 유토피아에 도달할 확률이 99.99%라며 장기적인 낙관론을 펼쳤습니다.
 
-기존 Hy4 Flash 대비 프레젠테이션 편집, 문서 작성, 스프레드시트 ...</title><link>https://www.threads.net/@choi.openai/post/DhVUJhdkuZ-</link><description>텐센트가 오픈웨이트 AI 모델 Hy4.1 Flash를 공개했습니다.
+다만 유토피아로 가는 ‘과정’이 지옥 같은 디스토피아가 될 수 있으며, 이미 그 시작점에 와 있다고 경고했습니다.
 
-기존 Hy4 Flash 대비 프레젠테이션 편집, 문서 작성, 스프레드시트 처리 등 실무 능력이 크게 향상됐는데요.
+그는 상호확증파괴가 아닌 ‘상호확증번영(mutually assured prosperity)’을 목표로 윤리적 기준을 세우고 정부에 행동을 촉구해야 한다며, 인류가 방관하지 않고 나선다면 고통의 기간을 2~3년 안으로 줄일 수 있다고 강조했습니다.</description><pubDate>Thu, 24 Dec 2026 16:30:49 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhVov40jep_</guid></item><item><title>풀영상 :
+https://www.youtube.com/watch?v=8w3eAS8uj70</title><link>https://www.threads.net/@choi.openai/post/DhVoxTPDWtH</link><description>풀영상 :
+https://www.youtube.com/watch?v=8w3eAS8uj70</description><pubDate>Thu, 24 Dec 2026 16:31:01 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhVoxTPDWtH</guid></item><item><title>역사학자 유발 하라리(Yuval Harari)는 우주의 언어인 수학을 인간보다 더 잘 이해하는 AI가 등장하면서, 머지않아 인간이 이해할 수 없...</title><link>https://www.threads.net/@choi.openai/post/DhVh2pyE_Wf</link><description>역사학자 유발 하라리(Yuval Harari)는 우주의 언어인 수학을 인간보다 더 잘 이해하는 AI가 등장하면서, 머지않아 인간이 이해할 수 없는 새로운 수학이 만들어질 것이라고 내다봤습니다.
 
-단일 프롬프트를 통한 프론트엔드 제작과 SVG, 2D 애니메이션, 코드 기반 이미지 생성 능력도 개선됐습니다.
+세상이 작동하는 원리를 인간의 두뇌로 파악할 수 없게 되면, 놀라운 신기술 속에서도 원리를 모른 채 살아가는 ‘중세와 마법의 세계’로 되돌아갈 수 있다는 경고입니다.
 
-특히 컴퓨터 제어 능력을 평가하는 OSWorld 2.1에서 기존 모델 대비 6.8%p 상승한 74.9%의 작업 성공률을 기록했습니다.
+그는 만약 금융 시스템이 이런 수학으로 운영된다면, 인류는 오늘날 소와 닭 같은 처지가 될 것이라고 비유했습니다.
 
-모델 가중치는 허깅페이스에 공개됐으며, 출시와 동시에 vLLM과 SGLang을 지원합니다.
-
-중국의 오픈웨이트 모델들도 실무와 컴퓨터 제어 영역에서 굉장히 빠르게 발전하고 있네요.</description><pubDate>Thu, 24 Dec 2026 13:30:49 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhVUJhdkuZ-</guid></item><item><title>허깅페이스 :
-https://huggingface.co/tencent/Hy4.1-flash</title><link>https://www.threads.net/@choi.openai/post/DhVULClEnlT</link><description>허깅페이스 :
-https://huggingface.co/tencent/Hy4.1-flash</description><pubDate>Thu, 24 Dec 2026 13:31:01 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhVULClEnlT</guid></item><item><title>ㅋㅋ 이제 AI 특유의 문체를 감지하는 폰트까지 등장했네요.
-
-AI Slop으로 의심되는 표현에 실시간으로 밑줄을 표시해 주는 697KB 크기의...</title><link>https://www.threads.net/@choi.openai/post/DhVNMKOAQfJ</link><description>ㅋㅋ 이제 AI 특유의 문체를 감지하는 폰트까지 등장했네요.
-
-AI Slop으로 의심되는 표현에 실시간으로 밑줄을 표시해 주는 697KB 크기의 폰트 'Slop Sans'가 공개됐습니다.
-
-90억 개의 파라미터를 가진 AI Slop 탐지 모델의 예측 정보를 OpenType 폰트의 위치 지정 테이블에 압축해 구현했는데요.
-
-별도의 JavaScript 코드 없이 폰트 자체만으로 의심스러운 표현을 표시할 수 있습니다.
-
-물론 AI가 작성한 글인지 확정적으로 판별하는 것은 아니지만, 글을 작성하면서 AI 특유의 상투적인 표현을 줄이는 용도로 활용하면 재미있을 것 같네요.</description><pubDate>Thu, 24 Dec 2026 12:30:00 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhVNMKOAQfJ</guid></item><item><title>주소 :
-https://slopsans.context.dev</title><link>https://www.threads.net/@choi.openai/post/DhVNNivAdYu</link><description>주소 :
-https://slopsans.context.dev</description><pubDate>Thu, 24 Dec 2026 12:30:12 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhVNNivAdYu</guid></item></channel></rss>
+소와 닭은 사료·고기 가격 같은 금융 시스템에 삶을 지배받으면서도 월스트리트의 존재조차 모르듯, “10년 뒤 우리 인간의 모습이 바로 그럴지 모른다”고 강조했습니다.</description><pubDate>Thu, 24 Dec 2026 15:30:34 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhVh2pyE_Wf</guid></item><item><title>풀영상 :
+https://www.youtube.com/watch?v=5snuZNHUkDw</title><link>https://www.threads.net/@choi.openai/post/DhVh4IYE-YS</link><description>풀영상 :
+https://www.youtube.com/watch?v=5snuZNHUkDw</description><pubDate>Thu, 24 Dec 2026 15:30:46 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhVh4IYE-YS</guid></item></channel></rss>
