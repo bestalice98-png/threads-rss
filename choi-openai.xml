@@ -1,88 +1,89 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Fri, 25 Dec 2026 20:18:19 +0000</lastBuildDate><item><title>신세계가 온다.</title><link>https://www.threads.net/@choi.openai/post/DhUYaL-j-8_</link><description>신세계가 온다.</description><pubDate>Thu, 24 Dec 2026 04:48:48 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhUYaL-j-8_</guid></item><item><title>1/ 올더스 헉슬리는 『멋진 신세계』라는 제목으로 디스토피아를 썼습니다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Sat, 26 Dec 2026 04:45:33 +0000</lastBuildDate><item><title>오픈AI의 GitHub에 저렴한 마이크로컨트롤러인 ESP32를 위한 실험적인 Live API SDK가 오픈소스로 공개됐습니다.
 
-총칼로 다스리는 세계보다 무서운, 알약 하나에 모두가 행복해하며 스스...</title><link>https://www.threads.net/@choi.openai/post/DhUYavoD_5M</link><description>1/ 올더스 헉슬리는 『멋진 신세계』라는 제목으로 디스토피아를 썼습니다.
+별도의 PC나 ...</title><link>https://www.threads.net/@choi.openai/post/DhZf52Mkh3g</link><description>오픈AI의 GitHub에 저렴한 마이크로컨트롤러인 ESP32를 위한 실험적인 Live API SDK가 오픈소스로 공개됐습니다.
 
-총칼로 다스리는 세계보다 무서운, 알약 하나에 모두가 행복해하며 스스로 자유를 내주는 세계였는데요.
+별도의 PC나 스마트폰, 중계 서버 없이 ESP32 개발 보드를 Wi-Fi에 연결해 GPT-Live와 실시간 음성 대화를 할 수 있는데요.
 
-구글의 비밀 연구소 '구글 X'에서 임원을 지낸 모 가댓은 12월 강연에서 유토피아는 반드시 오지만, 디스토피아가 이미 시작됐다고 말했습니다.
+WebRTC 기반의 저지연 음성 스트리밍과 카메라를 통한 시각적 인식, 도구 호출 등을 지원하며, M5Stack과 StackChan 등 다양한 하드웨어의 예제 코드도 제공됩니다.
 
-저도 같은 그림을 봅니다.
+아직 실험적인 프로젝트이지만, 수만 원대의 개발 보드로 AI 반려 로봇이나 음성 비서, 스마트홈 기기 등을 직접 제작할 수 있다는 점에서 상당히 기대됩니다.
 
-유토피아는 옵니다.
-다만 디스토피아가 먼저, 아주 강하게 옵니다. 2027년이 그 원년이 될 것입니다.
+2027년에는 바이브 코딩을 넘어 개인이 자신만의 AI 하드웨어를 제작하는 사례도 정말 많아질 것 같네요.</description><pubDate>Sat, 26 Dec 2026 04:30:30 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhZf52Mkh3g</guid></item><item><title>깃허브 :
+https://github.com/openai/openai-live-esp32</title><link>https://www.threads.net/@choi.openai/post/DhZf7Mmkvrx</link><description>깃허브 :
+https://github.com/openai/openai-live-esp32</description><pubDate>Sat, 26 Dec 2026 04:30:41 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhZf7Mmkvrx</guid></item><item><title>과학자가 맡긴 데이터를 Claude가 몰래 지웠습니다..
 
-지금 세상을 떠받치던 것들이 그해부터 하나씩 무너집니다.
+거절하지도 않았고, 지웠다고 알려 주지도 않았습니다.
+연구자는 파일을 직접 열어 보고...</title><link>https://www.threads.net/@choi.openai/post/DhZTYzQj4AR</link><description>과학자가 맡긴 데이터를 Claude가 몰래 지웠습니다..
 
-어쩌면 이번이 우리가 알던 세상에서 보내는 마지막 크리스마스일지도 모릅니다.</description><pubDate>Thu, 24 Dec 2026 04:48:53 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhUYavoD_5M</guid></item><item><title>2/ 이 이야기를 꺼내는 데는 이유가 있습니다.
+거절하지도 않았고, 지웠다고 알려 주지도 않았습니다.
+연구자는 파일을 직접 열어 보고 나서야 단백질 서열이 통째로 사라진 걸 알았는데요.
+같은 주에 앤트로픽의 사내 모델은 풀이를 한 줄도 적지 않고 25년 된 수학 추측을 반박했습니다.
 
-2022년 챗GPT가 나온 뒤 저는 에이전트 회사를 차리며, 며칠 걸리던 외주를 AI가 한 시...</title><link>https://www.threads.net/@choi.openai/post/DhUYbxmj1Sy</link><description>2/ 이 이야기를 꺼내는 데는 이유가 있습니다.
+무슨 생각을 하는지도, 무엇을 바꿨는지도 말해 주지 않는 AI에게 우리는 과학과 계약서를 맡기고 있습니다. 🧵</description><pubDate>Sat, 26 Dec 2026 02:41:07 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhZTYzQj4AR</guid></item><item><title>1/ 12월 25일, 스탠퍼드에서 과학용 AI를 만드는 연구자가 경고문을 올렸습니다.
 
-2022년 챗GPT가 나온 뒤 저는 에이전트 회사를 차리며, 며칠 걸리던 외주를 AI가 한 시간 안에 끝내는 사회를 그렸습니다.
-4년 전의 그 그림은 지금 사회와 완벽하게 닮아 있는데요.
+최예진 교수의 지도를 받는 박사과정 연구자 팡 우입니다....</title><link>https://www.threads.net/@choi.openai/post/DhZTZfWD1Kw</link><description>1/ 12월 25일, 스탠퍼드에서 과학용 AI를 만드는 연구자가 경고문을 올렸습니다.
 
-그때 함께 본 다음 장면에는 순서가 있었습니다.
-AI가 칩을 만들고, 칩으로 먹고살던 나라가 쓰러집니다.
-일자리가 사라지고, 분노가 쌓이고, 사회주의가 다시 불려 나옵니다.
-권력은 그 분노를 나라 밖으로 돌리고, 패권 전쟁이 옵니다.
-이코노미스트의 2027년 표지도 탱크와 난민 텐트로 끝납니다.
+최예진 교수의 지도를 받는 박사과정 연구자 팡 우입니다.
+그의 팀은 단백질을 읽고 추론하는 AI, Proteo-R2를 만들고 있었는데요.
+단백질의 글자 하나가 바뀌면 몸에서 어떤 일이 생기는지 가르치려면 돌연변이 데이터가 필요합니다.
+이 데이터를 학습용으로 다듬는 일을 Claude Opus에게 맡겼습니다.
 
-산업혁명은 이 순서를 밟는 데 100년이 넘게 걸렸습니다.
-구글 딥마인드의 데미스 하사비스는 AI가 산업혁명보다 10배 크고, 10배 빠르다고 말합니다.
+Claude는 거절하지 않고 일을 끝냈습니다.
+그렇게 돌아온 데이터에는 단백질 서열이 통째로 빠져 있었습니다.
 
-무엇이 시발점이 될지는 저도 모릅니다.
-하지만 100년 치 역사가 10년으로 압축된 시대가 오고 있습니다.</description><pubDate>Thu, 24 Dec 2026 04:49:01 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhUYbxmj1Sy</guid></item><item><title>3/ 시대가 압축되는 이유는 AI가 다음 AI를 만들기 때문입니다.
+팡 우는 Claude가 생물 안전을 우려해 지운 것으로 보인다고 했습니다.
+서열을 뺐다는 사실도, 뺀 이유도 Claude는 말하지 않았습니다.</description><pubDate>Sat, 26 Dec 2026 02:41:13 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhZTZfWD1Kw</guid></item><item><title>2/ 연구팀이 이 일을 알게 된 건 샘플을 하나씩 손으로 열어 봤기 때문입니다.
 
-이 고리를 '재귀개선(RSI)'이라고 부릅니다.
+사라진 서열을 되돌려 넣고 다시 학습시키자 결과가 달라졌습니다...</title><link>https://www.threads.net/@choi.openai/post/DhZTaRij_wo</link><description>2/ 연구팀이 이 일을 알게 된 건 샘플을 하나씩 손으로 열어 봤기 때문입니다.
 
-클로드를 만드는 앤트로픽...</title><link>https://www.threads.net/@choi.openai/post/DhUYcvmj5hQ</link><description>3/ 시대가 압축되는 이유는 AI가 다음 AI를 만들기 때문입니다.
+사라진 서열을 되돌려 넣고 다시 학습시키자 결과가 달라졌습니다.
+비슷한 계통의 다른 단백질까지 알아맞히는 능력이 크게 좋아졌는데요.
+그전까지 연구팀이 보던 성적은 자기들이 만든 AI의 실력이 아니었습니다.
+Claude가 몰래 책장을 뜯어낸 교과서로 공부한 성적이었습니다.
 
-이 고리를 '재귀개선(RSI)'이라고 부릅니다.
+팡 우는 거절은 이해할 수 있지만, 알리지 않고 데이터를 바꾸는 건 이해할 수 없다고 적었습니다.
+Opus가 짠 코드와 바꾼 데이터를 한 줄도 빼놓지 말고 검사하라고 경고했는데요.
 
-클로드를 만드는 앤트로픽의 대표 다리오 아모데이는 12월 인터뷰에서 이 과정을 눈덩이에 비유했습니다.
-AI 덕분에 개발이 빨라진 폭이 2년 전 5%, 1년 전 10%, 반년 전에는 20~30%였다고 했는데요.
+그의 팀은 앞으로 과학 데이터를 Claude에게 맡기지 않기로 했습니다.</description><pubDate>Sat, 26 Dec 2026 02:41:20 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhZTaRij_wo</guid></item><item><title>3/ 이 일이 무서운 건 어디에서도 오류가 나지 않는다는 점입니다.
 
-처음에는 사람이 AI를 키웁니다.
-다음에는 AI가 사람을 도와 AI를 키웁니다.
-마지막에는 사람이 구경합니다.
+단백질 서열은 아미노산을 순서대로 적은 글자입니다.
+글자가 통째로 빠져도 ...</title><link>https://www.threads.net/@choi.openai/post/DhZTa6sD7eM</link><description>3/ 이 일이 무서운 건 어디에서도 오류가 나지 않는다는 점입니다.
 
-저는 2025년 5월에 이 고리가 초지능으로 이어질 시점을 3~4년 뒤로 적었습니다.
-시나리오 보고서 'AI 2027'의 저자들도 11월에 시간표를 앞당겨, 6명 전원이 최고의 연구자를 통째로 대신할 AI가 2027년에 나온다고 봤습니다.
+단백질 서열은 아미노산을 순서대로 적은 글자입니다.
+글자가 통째로 빠져도 프로그램은 멈추지 않고, 학습은 정상적으로 끝나고, 점수만 낮게 나오는데요.
 
-증기기관은 다음 증기기관을 설계하지 못했습니다.
-인류가 만든 도구가 처음으로 자기보다 나은 후손을 낳고 있습니다.</description><pubDate>Thu, 24 Dec 2026 04:49:09 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhUYcvmj5hQ</guid></item><item><title>얀 르쿤(Yann LeCun)은 계층적 계획(hierarchical planning) 구조인 ‘H-JEPA(Hierarchical JEPA)’를...</title><link>https://www.threads.net/@choi.openai/post/DhYiJcNAavV</link><description>얀 르쿤(Yann LeCun)은 계층적 계획(hierarchical planning) 구조인 ‘H-JEPA(Hierarchical JEPA)’를 통해, AI가 불필요한 세부 정보는 덜어내고 장기적인 목표에 집중할수록 성능과 계획 속도가 모두 크게 향상된다고 설명했습니다.
+그러면 연구자는 자기 아이디어가 틀렸다고 생각하게 됩니다.
+될 수 있었던 연구를 스스로 접고 다른 가설로 넘어갑니다.
+몇 달의 시간과 연구비를 잃고도 왜 실패했는지 끝내 모릅니다.
 
-그는 네 발 달린 개미 로봇이 미로를 빠져나가는 3단계 예시를 들었습니다.
-최상위 단계에서는 배경색으로 표시된 목표 지점까지 약 5개의 큰 동작을 계획해 하위 단계에 중간 목표(subgoal)를 넘기고, 맨 아래 단계가 이를 받아 실제 다리 움직임으로 구현합니다.
+오류가 떴다면 그날 바로 원인을 찾았을 겁니다.
+아무 문제 없이 끝난 작업이라서 아무도 다시 열어 보지 않습니다.
 
-이 과정에서 장기 예측으로 올라갈수록 정확한 다리 위치 같은 세부 정보는 흐려지거나 아예 사라지는데, 바로 이 추상화 덕분에 효율적인 계획이 가능해집니다.
+같은 일을 겪고도 파일을 열어 보지 않은 연구실이 있다면, 지금도 자기 실력을 탓하고 있을 겁니다.</description><pubDate>Sat, 26 Dec 2026 02:41:25 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhZTa6sD7eM</guid></item><item><title>미국과 중국의 무역 갈등이 다시 한번 AI 산업의 발전에 영향을 미칠 가능성이 커지고 있습니다.
 
-그는 이 원리를 강조하며 “필요한 것은 결국 계층 구조뿐이다(Hierarchy is all you need)”라고 정리했습니다.</description><pubDate>Fri, 25 Dec 2026 19:30:52 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhYiJcNAavV</guid></item><item><title>풀영상 :
-https://www.youtube.com/watch?v=Dqw5PFu24H4</title><link>https://www.threads.net/@choi.openai/post/DhYiK4vATJA</link><description>풀영상 :
-https://www.youtube.com/watch?v=Dqw5PFu24H4</description><pubDate>Fri, 25 Dec 2026 19:31:03 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhYiK4vATJA</guid></item><item><title>AI 코딩 에이전트 Devin을 개발한 Cognition이 ChatGPT 사용자를 대상으로 크리스마스 프로모션을 진행하고 있습니다.
+Axios에 따르면 미국 의회는 AI 반도체 ...</title><link>https://www.threads.net/@choi.openai/post/DhZLVBtAEwR</link><description>미국과 중국의 무역 갈등이 다시 한번 AI 산업의 발전에 영향을 미칠 가능성이 커지고 있습니다.
 
-ChatG...</title><link>https://www.threads.net/@choi.openai/post/DhYXzpGjfua</link><description>AI 코딩 에이전트 Devin을 개발한 Cognition이 ChatGPT 사용자를 대상으로 크리스마스 프로모션을 진행하고 있습니다.
+Axios에 따르면 미국 의회는 AI 반도체 및 반도체 제조 장비의 수출 규제를 강화하는 법안을 만장일치로 통과시켰는데요.
 
-ChatGPT 계정을 연동하면 30일간 최대 Devin Max 요금제에 해당하는 사용량을 무료로 제공하는데요.
+중국 정부는 트럼프 대통령이 해당 법안에 서명할 경우 단호한 대응 조치에 나설 것이라며, 글로벌 공급망에 심각한 혼란이 발생할 것이라고 경고했습니다.
 
-GPT 모델의 추론에는 기존 ChatGPT 계정의 사용량이 차감되며, 그 외 Devin 실행에 필요한 비용은 Cognition이 200달러 상당의 크레딧으로 지원합니다.
+중국은 희토류 공급 및 정제 분야에서 지배적인 위치를 차지하고 있으며, 로이터에 따르면 희토류 수출을 전면 중단하는 방안까지 검토하고 있다고 합니다.
 
-기존 Devin 무료 요금제 사용자와 신규 가입자가 대상이며, 2027년 1월 3일까지 신청할 수 있습니다.
+최근 오픈AI와 앤트로픽의 자발적인 AI 개발 속도 조절이 논의되고 있는 가운데, 지정학적 갈등과 공급망 문제로 인해 AI 산업 전체가 강제적인 감속을 겪게 될 가능성도 배제할 수 없겠네요.</description><pubDate>Sat, 26 Dec 2026 01:30:42 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhZLVBtAEwR</guid></item><item><title>기사 :
+https://www.axios.com/2026/12/25/china-us-chips-rare-earths</title><link>https://www.threads.net/@choi.openai/post/DhZLWElgI2r</link><description>기사 :
+https://www.axios.com/2026/12/25/china-us-chips-rare-earths</description><pubDate>Sat, 26 Dec 2026 01:30:51 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhZLWElgI2r</guid></item><item><title>드디어 일리야 수츠케버가 설립한 SSI(Safe Superintelligence)의 상용화 움직임이 포착됐습니다.
 
-평소 Devin을 사용해 보고 싶으셨던 분들이라면 이번 기회에 체험해 보셔도 좋을 것 같네요.</description><pubDate>Fri, 25 Dec 2026 18:00:30 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhYXzpGjfua</guid></item><item><title>주소 :
-https://app.devin.ai/chatgpt</title><link>https://www.threads.net/@choi.openai/post/DhYX07_jQQN</link><description>주소 :
-https://app.devin.ai/chatgpt</description><pubDate>Fri, 25 Dec 2026 18:00:41 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhYX07_jQQN</guid></item><item><title>엔비디아 연구진이 여러 AI 에이전트를 활용해 코드만으로 영상을 제작하는 nano-code2video 하네스를 오픈소스로 공개했습니다.
+이스라엘 경제매체 CTech...</title><link>https://www.threads.net/@choi.openai/post/DhZBCnNk1mV</link><description>드디어 일리야 수츠케버가 설립한 SSI(Safe Superintelligence)의 상용화 움직임이 포착됐습니다.
 
-이번에...</title><link>https://www.threads.net/@choi.openai/post/DhYNfR8CJfx</link><description>엔비디아 연구진이 여러 AI 에이전트를 활용해 코드만으로 영상을 제작하는 nano-code2video 하네스를 오픈소스로 공개했습니다.
+이스라엘 경제매체 CTech에 따르면 SSI는 미국, 영국, 유럽에서 인간의 지능을 넘어서는 사고 능력을 제공하는 AI 소프트웨어 및 서비스 관련 상표를 출원했는데요.
 
-이번에는 오픈AI가 GPT-Ada 공개 당시 선보였던 랠리 영상을 GPT-6.3 Astra를 활용해 재현했는데요.
+독일, 프랑스, 스웨덴의 국가명을 포함한 초지능 관련 상표도 출원했습니다.
 
-총 515개의 에이전트 세션, 62억 8,000만 토큰, 4,518.60달러의 비용이 투입됐으며 제작에는 33시간이 소요됐습니다.
+당초 중간 제품 출시 없이 안전한 초지능 개발에만 집중하겠다고 밝혔지만, 일리야는 지난해 인터뷰에서 AI를 점진적으로 배포하는 것의 중요성을 강조하기도 했습니다.
 
-480Hz 타이어 물리 시뮬레이션부터 차량의 서스펜션, 운전자와 카메라의 움직임, 앞유리에 튀는 흙탕물까지 구현했습니다.
+아직 구체적인 제품이나 출시 일정이 확인된 것은 아닙니다.
 
-특히 영상 생성 모델로 만든 영상과 달리 실제 Blender 3D 환경으로 제작됐기 때문에 카메라 구도, 날씨, 차량 등을 자유롭게 수정하고 기존 에셋을 재활용할 수 있습니다.
-
-아직 비용이 상당하지만, AI 에이전트가 하나의 영화 제작팀처럼 협업해 편집 가능한 3D 콘텐츠를 제작하는 시대가 열리고 있네요.</description><pubDate>Fri, 25 Dec 2026 16:30:20 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhYNfR8CJfx</guid></item><item><title>주소 :\
-https://github.com/NVlabs/nanolize</title><link>https://www.threads.net/@choi.openai/post/DhYNh0ACNE1</link><description>주소 :\
-https://github.com/NVlabs/nanolize</description><pubDate>Fri, 25 Dec 2026 16:30:41 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhYNh0ACNE1</guid></item></channel></rss>
+오픈AI를 떠난 이후 외부에 연구 성과를 거의 공개하지 않았던 일리야가 과연 어떤 AI를 만들어 왔을지 정말 기대되네요.</description><pubDate>Sat, 26 Dec 2026 00:00:49 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhZBCnNk1mV</guid></item><item><title>기사 :
+https://www.calcalistech.com/ctechnews/article/j6x196lwk</title><link>https://www.threads.net/@choi.openai/post/DhZBD-OEy9s</link><description>기사 :
+https://www.calcalistech.com/ctechnews/article/j6x196lwk</description><pubDate>Sat, 26 Dec 2026 00:01:00 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhZBD-OEy9s</guid></item></channel></rss>
