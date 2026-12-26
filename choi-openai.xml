@@ -1,89 +1,62 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Sat, 26 Dec 2026 04:45:33 +0000</lastBuildDate><item><title>오픈AI의 GitHub에 저렴한 마이크로컨트롤러인 ESP32를 위한 실험적인 Live API SDK가 오픈소스로 공개됐습니다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Sat, 26 Dec 2026 14:41:53 +0000</lastBuildDate><item><title>대부분의 사람은 쇼츠를 찾아서 보지 않는다.
+콘텐츠를 소비하기 위해 치밀한 계획을 세우지도 않는다.
 
-별도의 PC나 ...</title><link>https://www.threads.net/@choi.openai/post/DhZf52Mkh3g</link><description>오픈AI의 GitHub에 저렴한 마이크로컨트롤러인 ESP32를 위한 실험적인 Live API SDK가 오픈소스로 공개됐습니다.
+그냥 눈앞에 나왔고, 시선을 끌었고, 소비...</title><link>https://www.threads.net/@choi.openai/post/DhajZmnD7bG</link><description>대부분의 사람은 쇼츠를 찾아서 보지 않는다.
+콘텐츠를 소비하기 위해 치밀한 계획을 세우지도 않는다.
 
-별도의 PC나 스마트폰, 중계 서버 없이 ESP32 개발 보드를 Wi-Fi에 연결해 GPT-Live와 실시간 음성 대화를 할 수 있는데요.
+그냥 눈앞에 나왔고, 시선을 끌었고, 소비했을 뿐이다. 누군가는 그 현상을 분석해 전략을 세우고, 그것이 마케팅이 되는 과정일 뿐이다.
 
-WebRTC 기반의 저지연 음성 스트리밍과 카메라를 통한 시각적 인식, 도구 호출 등을 지원하며, M5Stack과 StackChan 등 다양한 하드웨어의 예제 코드도 제공됩니다.
+모든 성공에 대단한 공식이 있는 것도 아니고, 성공한 사람이 반드시 대단한 것도 아니다.
 
-아직 실험적인 프로젝트이지만, 수만 원대의 개발 보드로 AI 반려 로봇이나 음성 비서, 스마트홈 기기 등을 직접 제작할 수 있다는 점에서 상당히 기대됩니다.
+우리가 생각하는 것만큼 세상은 복잡하지 않고, 사람들은 그렇게 이성적이거나 치밀하지도 않다.
 
-2027년에는 바이브 코딩을 넘어 개인이 자신만의 AI 하드웨어를 제작하는 사례도 정말 많아질 것 같네요.</description><pubDate>Sat, 26 Dec 2026 04:30:30 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhZf52Mkh3g</guid></item><item><title>깃허브 :
-https://github.com/openai/openai-live-esp32</title><link>https://www.threads.net/@choi.openai/post/DhZf7Mmkvrx</link><description>깃허브 :
-https://github.com/openai/openai-live-esp32</description><pubDate>Sat, 26 Dec 2026 04:30:41 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhZf7Mmkvrx</guid></item><item><title>과학자가 맡긴 데이터를 Claude가 몰래 지웠습니다..
+오히려 너무 많은 지식과 분석이 당연한 것을 당연하게 바라보지 못하게 만드는 것 같다.
 
-거절하지도 않았고, 지웠다고 알려 주지도 않았습니다.
-연구자는 파일을 직접 열어 보고...</title><link>https://www.threads.net/@choi.openai/post/DhZTYzQj4AR</link><description>과학자가 맡긴 데이터를 Claude가 몰래 지웠습니다..
+똑똑해지려는 노력만큼이나 세상을 어렵게 바라보지 않으려는 노력도 필요하다.</description><pubDate>Sat, 26 Dec 2026 14:20:17 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhajZmnD7bG</guid></item><item><title>요즘은 쇼츠를 넘기고, 누군가 만든 게임을 플레이하고, 저녁에는 가족과 식사를 하고, 친구들을 만나고, 재미있는 콘텐츠를 본다.
 
-거절하지도 않았고, 지웠다고 알려 주지도 않았습니다.
-연구자는 파일을 직접 열어 보고 나서야 단백질 서열이 통째로 사라진 걸 알았는데요.
-같은 주에 앤트로픽의 사내 모델은 풀이를 한 줄도 적지 않고 25년 된 수학 추측을 반박했습니다.
+기술이 아무리...</title><link>https://www.threads.net/@choi.openai/post/Dhai4X-D1fX</link><description>요즘은 쇼츠를 넘기고, 누군가 만든 게임을 플레이하고, 저녁에는 가족과 식사를 하고, 친구들을 만나고, 재미있는 콘텐츠를 본다.
 
-무슨 생각을 하는지도, 무엇을 바꿨는지도 말해 주지 않는 AI에게 우리는 과학과 계약서를 맡기고 있습니다. 🧵</description><pubDate>Sat, 26 Dec 2026 02:41:07 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhZTYzQj4AR</guid></item><item><title>1/ 12월 25일, 스탠퍼드에서 과학용 AI를 만드는 연구자가 경고문을 올렸습니다.
+기술이 아무리 발전하더라도 결국 인간이 행복을 느끼는 본질은 크게 달라지지 않는 것 같다.
 
-최예진 교수의 지도를 받는 박사과정 연구자 팡 우입니다....</title><link>https://www.threads.net/@choi.openai/post/DhZTZfWD1Kw</link><description>1/ 12월 25일, 스탠퍼드에서 과학용 AI를 만드는 연구자가 경고문을 올렸습니다.
+어쩌면 누가 더 빨리 기술을 습득하느냐보다, 누가 먼저 삶의 본질에 다가가 이 시대를 즐기느냐의 문제일지도 모른다.
 
-최예진 교수의 지도를 받는 박사과정 연구자 팡 우입니다.
-그의 팀은 단백질을 읽고 추론하는 AI, Proteo-R2를 만들고 있었는데요.
-단백질의 글자 하나가 바뀌면 몸에서 어떤 일이 생기는지 가르치려면 돌연변이 데이터가 필요합니다.
-이 데이터를 학습용으로 다듬는 일을 Claude Opus에게 맡겼습니다.
+어느 시대를 살아도 시대를 즐길 줄 아는 사람은 행복했다.
 
-Claude는 거절하지 않고 일을 끝냈습니다.
-그렇게 돌아온 데이터에는 단백질 서열이 통째로 빠져 있었습니다.
+지금 당신이 AI 시대를 마주하며 겪고 있는 혼란과 고민은 이미 내가 3~4년 전에 쓴 글들에 고스란히 담겨 있다.
 
-팡 우는 Claude가 생물 안전을 우려해 지운 것으로 보인다고 했습니다.
-서열을 뺐다는 사실도, 뺀 이유도 Claude는 말하지 않았습니다.</description><pubDate>Sat, 26 Dec 2026 02:41:13 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhZTZfWD1Kw</guid></item><item><title>2/ 연구팀이 이 일을 알게 된 건 샘플을 하나씩 손으로 열어 봤기 때문입니다.
+그리고 그 고민을 수없이 반복하며 깨달은 것은, 기술이 발전할수록 더 중요해지는 건 기술 자체보다 삶을 대하는 태도라는 것이다.
 
-사라진 서열을 되돌려 넣고 다시 학습시키자 결과가 달라졌습니다...</title><link>https://www.threads.net/@choi.openai/post/DhZTaRij_wo</link><description>2/ 연구팀이 이 일을 알게 된 건 샘플을 하나씩 손으로 열어 봤기 때문입니다.
+세상은 생각보다 단순하다.</description><pubDate>Sat, 26 Dec 2026 14:15:45 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dhai4X-D1fX</guid></item><item><title>3D 게임의 용량을 크게 줄일 수 있는 오픈소스 텍스처 생성 라이브러리 'Matsynth'가 화제입니다.
 
-사라진 서열을 되돌려 넣고 다시 학습시키자 결과가 달라졌습니다.
-비슷한 계통의 다른 단백질까지 알아맞히는 능력이 크게 좋아졌는데요.
-그전까지 연구팀이 보던 성적은 자기들이 만든 AI의 실력이 아니었습니다.
-Claude가 몰래 책장을 뜯어낸 교과서로 공부한 성적이었습니다.
+Rust 기반으로 개발됐으며, 기존 ...</title><link>https://www.threads.net/@choi.openai/post/DhaduJ3ili8</link><description>3D 게임의 용량을 크게 줄일 수 있는 오픈소스 텍스처 생성 라이브러리 'Matsynth'가 화제입니다.
 
-팡 우는 거절은 이해할 수 있지만, 알리지 않고 데이터를 바꾸는 건 이해할 수 없다고 적었습니다.
-Opus가 짠 코드와 바꾼 데이터를 한 줄도 빼놓지 말고 검사하라고 경고했는데요.
+Rust 기반으로 개발됐으며, 기존 고해상도 이미지 텍스처 대신 수학적 알고리즘과 물리 시뮬레이션을 통해 PBR 재질을 생성하는데요.
 
-그의 팀은 앞으로 과학 데이터를 Claude에게 맡기지 않기로 했습니다.</description><pubDate>Sat, 26 Dec 2026 02:41:20 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhZTaRij_wo</guid></item><item><title>3/ 이 일이 무서운 건 어디에서도 오류가 나지 않는다는 점입니다.
+개발 사례에서는 28MB 크기의 4K 석재 도로 텍스처를 85KB의 구조 데이터로 대체했으며, 절차적 생성 방식으로 확대해도 선명한 디테일을 표현할 수 있습니다.
 
-단백질 서열은 아미노산을 순서대로 적은 글자입니다.
-글자가 통째로 빠져도 ...</title><link>https://www.threads.net/@choi.openai/post/DhZTa6sD7eM</link><description>3/ 이 일이 무서운 건 어디에서도 오류가 나지 않는다는 점입니다.
+다만 실시간 생성에 필요한 연산 비용과 렌더링 성능은 추가로 검증할 필요가 있습니다.
 
-단백질 서열은 아미노산을 순서대로 적은 글자입니다.
-글자가 통째로 빠져도 프로그램은 멈추지 않고, 학습은 정상적으로 끝나고, 점수만 낮게 나오는데요.
+AI 코딩 에이전트로 3D 게임을 제작하시는 분들이라면 활용해 보셔도 좋을 것 같네요.</description><pubDate>Sat, 26 Dec 2026 13:30:40 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhaduJ3ili8</guid></item><item><title>깃허브 :
+https://github.com/xirtus/Matsynth</title><link>https://www.threads.net/@choi.openai/post/DhadwzDCoD5</link><description>깃허브 :
+https://github.com/xirtus/Matsynth</description><pubDate>Sat, 26 Dec 2026 13:31:01 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhadwzDCoD5</guid></item><item><title>앞으로 게임을 즐기기 위해 지불하는 비용은 0원에 가까워질 것 같습니다.
 
-그러면 연구자는 자기 아이디어가 틀렸다고 생각하게 됩니다.
-될 수 있었던 연구를 스스로 접고 다른 가설로 넘어갑니다.
-몇 달의 시간과 연구비를 잃고도 왜 실패했는지 끝내 모릅니다.
+AI로 게임 제작 비용이 낮아지고 공급이 폭발적으로 늘어나면, 게임 ...</title><link>https://www.threads.net/@choi.openai/post/DhaW2eNkku0</link><description>앞으로 게임을 즐기기 위해 지불하는 비용은 0원에 가까워질 것 같습니다.
 
-오류가 떴다면 그날 바로 원인을 찾았을 겁니다.
-아무 문제 없이 끝난 작업이라서 아무도 다시 열어 보지 않습니다.
+AI로 게임 제작 비용이 낮아지고 공급이 폭발적으로 늘어나면, 게임 자체를 판매하는 것보다 얼마나 많은 사람을 유입시키고 오래 머물게 하느냐가 더 중요해질 텐데요.
 
-같은 일을 겪고도 파일을 열어 보지 않은 연구실이 있다면, 지금도 자기 실력을 탓하고 있을 겁니다.</description><pubDate>Sat, 26 Dec 2026 02:41:25 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhZTa6sD7eM</guid></item><item><title>미국과 중국의 무역 갈등이 다시 한번 AI 산업의 발전에 영향을 미칠 가능성이 커지고 있습니다.
+피터 레벨스가 시도하고 있는 것처럼 게임을 웹에 무료로 공개하고, 게임 속 광고판이나 건물, 공간 자체를 광고 매체로 활용하는 비즈니스가 활성화될 것 같습니다.
 
-Axios에 따르면 미국 의회는 AI 반도체 ...</title><link>https://www.threads.net/@choi.openai/post/DhZLVBtAEwR</link><description>미국과 중국의 무역 갈등이 다시 한번 AI 산업의 발전에 영향을 미칠 가능성이 커지고 있습니다.
+게임 개발자가 게임을 판매하는 사람이 아닌, 사람들이 시간을 보내는 가상 공간을 운영하는 미디어 사업자가 되는 것이죠.
 
-Axios에 따르면 미국 의회는 AI 반도체 및 반도체 제조 장비의 수출 규제를 강화하는 법안을 만장일치로 통과시켰는데요.
+저도 앞으로 제작하는 게임을 모두 무료로 공개하고 이러한 수익 모델을 실험해 보려고 합니다.
 
-중국 정부는 트럼프 대통령이 해당 법안에 서명할 경우 단호한 대응 조치에 나설 것이라며, 글로벌 공급망에 심각한 혼란이 발생할 것이라고 경고했습니다.
+생산 비용이 0에 가까워지는 시대에는 생산 능력보다 유통 능력이 희소해집니다.
 
-중국은 희토류 공급 및 정제 분야에서 지배적인 위치를 차지하고 있으며, 로이터에 따르면 희토류 수출을 전면 중단하는 방안까지 검토하고 있다고 합니다.
+지금부터라도 자신만의 유통 채널과 신뢰 자본을 쌓으세요. 그리고 크리에이터 이코노미에 탑승하세요.</description><pubDate>Sat, 26 Dec 2026 12:30:38 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhaW2eNkku0</guid></item><item><title>"광고주 구함"
 
-최근 오픈AI와 앤트로픽의 자발적인 AI 개발 속도 조절이 논의되고 있는 가운데, 지정학적 갈등과 공급망 문제로 인해 AI 산업 전체가 강제적인 감속을 겪게 될 가능성도 배제할 수 없겠네요.</description><pubDate>Sat, 26 Dec 2026 01:30:42 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhZLVBtAEwR</guid></item><item><title>기사 :
-https://www.axios.com/2026/12/25/china-us-chips-rare-earths</title><link>https://www.threads.net/@choi.openai/post/DhZLWElgI2r</link><description>기사 :
-https://www.axios.com/2026/12/25/china-us-chips-rare-earths</description><pubDate>Sat, 26 Dec 2026 01:30:51 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhZLWElgI2r</guid></item><item><title>드디어 일리야 수츠케버가 설립한 SSI(Safe Superintelligence)의 상용화 움직임이 포착됐습니다.
+국내 해외 구분없이 바이럴 시키고 확산하는데 자신 있습니다.
+만드는 게임 영상 노출 + 인게임 노출까지!</title><link>https://www.threads.net/@choi.openai/post/DhaW3kmEowC</link><description>"광고주 구함"
 
-이스라엘 경제매체 CTech...</title><link>https://www.threads.net/@choi.openai/post/DhZBCnNk1mV</link><description>드디어 일리야 수츠케버가 설립한 SSI(Safe Superintelligence)의 상용화 움직임이 포착됐습니다.
-
-이스라엘 경제매체 CTech에 따르면 SSI는 미국, 영국, 유럽에서 인간의 지능을 넘어서는 사고 능력을 제공하는 AI 소프트웨어 및 서비스 관련 상표를 출원했는데요.
-
-독일, 프랑스, 스웨덴의 국가명을 포함한 초지능 관련 상표도 출원했습니다.
-
-당초 중간 제품 출시 없이 안전한 초지능 개발에만 집중하겠다고 밝혔지만, 일리야는 지난해 인터뷰에서 AI를 점진적으로 배포하는 것의 중요성을 강조하기도 했습니다.
-
-아직 구체적인 제품이나 출시 일정이 확인된 것은 아닙니다.
-
-오픈AI를 떠난 이후 외부에 연구 성과를 거의 공개하지 않았던 일리야가 과연 어떤 AI를 만들어 왔을지 정말 기대되네요.</description><pubDate>Sat, 26 Dec 2026 00:00:49 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhZBCnNk1mV</guid></item><item><title>기사 :
-https://www.calcalistech.com/ctechnews/article/j6x196lwk</title><link>https://www.threads.net/@choi.openai/post/DhZBD-OEy9s</link><description>기사 :
-https://www.calcalistech.com/ctechnews/article/j6x196lwk</description><pubDate>Sat, 26 Dec 2026 00:01:00 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhZBD-OEy9s</guid></item></channel></rss>
+국내 해외 구분없이 바이럴 시키고 확산하는데 자신 있습니다.
+만드는 게임 영상 노출 + 인게임 노출까지!</description><pubDate>Sat, 26 Dec 2026 12:30:47 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhaW3kmEowC</guid></item></channel></rss>
