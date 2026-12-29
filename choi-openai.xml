@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Mon, 28 Dec 2026 23:59:53 +0000</lastBuildDate><item><title>2026년을 마무리하며 🧵</title><link>https://www.threads.net/@choi.openai/post/DhfEdV6j1VJ</link><description>2026년을 마무리하며 🧵</description><pubDate>Mon, 28 Dec 2026 08:26:07 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhfEdV6j1VJ</guid></item><item><title>1/ 누가 진솔하게 최선을 다했는지 알아주는 시대가 오면 좋겠습니다.
+<rss version="2.0"><channel><title>@choi.openai - Threads</title><link>https://www.threads.net/@choi.openai</link><description>Threads posts from @choi.openai</description><lastBuildDate>Tue, 29 Dec 2026 06:02:23 +0000</lastBuildDate><item><title>2026년을 마무리하며 🧵</title><link>https://www.threads.net/@choi.openai/post/DhfEdV6j1VJ</link><description>2026년을 마무리하며 🧵</description><pubDate>Mon, 28 Dec 2026 08:26:07 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhfEdV6j1VJ</guid></item><item><title>1/ 누가 진솔하게 최선을 다했는지 알아주는 시대가 오면 좋겠습니다.
 
 연말이 되면 누가 얼마를 벌었고 누가 얼마나 유명해졌는지가 먼저 보입니다...</title><link>https://www.threads.net/@choi.openai/post/DhfEdpLD-Wz</link><description>1/ 누가 진솔하게 최선을 다했는지 알아주는 시대가 오면 좋겠습니다.
 
@@ -35,44 +35,81 @@ AI가 글도 그림도 몇 초 만에 만들어 주니, 결과만 봐서는 그 
 Claude Code를 만든 보리스 체르니도 시제품이 나온 지 이틀쯤 지나 팀원들에게 써 보라고 줬습니다.
 쓰라고 시킨 적이 없는데도 사내 사용자 그래프는 수직으로 올랐습니다.
 
-저도 그렇게 쓰다가 사업 하나를 기획하게 됐습니다.</description><pubDate>Mon, 28 Dec 2026 08:26:21 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhfDwW4j1OW</guid></item><item><title>Sand.ai가 4,820억 파라미터 규모의 최전선 영상 생성 AI 모델 MAGI-2의 가중치와 추론 코드를 공개했습니다.
+저도 그렇게 쓰다가 사업 하나를 기획하게 됐습니다.</description><pubDate>Mon, 28 Dec 2026 08:26:21 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhfDwW4j1OW</guid></item><item><title>와.. 1985년에 출시된 슈퍼 마리오 브라더스 게임 내부에서 GPT 구조의 언어 모델을 구동하는 데 성공했습니다.
 
-토큰당 약 270억...</title><link>https://www.threads.net/@choi.openai/post/Dhgr9TmDJQq</link><description>Sand.ai가 4,820억 파라미터 규모의 최전선 영상 생성 AI 모델 MAGI-2의 가중치와 추론 코드를 공개했습니다.
+한 개발자가 Gemini ...</title><link>https://www.threads.net/@choi.openai/post/DhhYirADWMi</link><description>와.. 1985년에 출시된 슈퍼 마리오 브라더스 게임 내부에서 GPT 구조의 언어 모델을 구동하는 데 성공했습니다.
 
-토큰당 약 270억 개의 파라미터를 활성화하는 MoE 모델로, 이미지·영상·오디오를 레퍼런스로 활용할 수 있으며 영상과 음성을 동시에 생성합니다.
+한 개발자가 Gemini 4 Neon을 활용해 가중치가 300바이트도 되지 않는 초소형 Transformer를 구현했는데요.
 
-단 16단계의 샘플링으로 720p 영상과 동기화된 오디오를 생성할 수 있는데요.
+게임 ROM을 수정하지 않고 컨트롤러의 버튼 입력만으로 임의의 코드를 실행하는 기법을 활용했습니다.
 
-SGLang과 vLLM-Omni도 출시와 동시에 지원하며, 커뮤니티에서는 ComfyUI 통합까지 등장했습니다.
+단 2KB의 RAM을 갖춘 NES 환경에서 KV 캐시, 인과적 어텐션, 소프트맥스 샘플링까지 구현했으며, 32개 토큰의 제한된 어휘로 텍스트를 생성합니다.
 
-다만 BF16 기준 가중치만 약 965GB에 달해 일반 소비자용 GPU에서 구동하기는 어렵습니다.
+물론 실용적인 언어 모델보다는 기술적 실험에 가깝지만, AI를 활용해 극도로 제한된 컴퓨팅 환경에서도 AI 모델을 구현하는 사례들이 계속 등장하고 있다는 점이 정말 놀랍네요.</description><pubDate>Tue, 29 Dec 2026 06:00:05 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhhYirADWMi</guid></item><item><title>주소 :
+https://x.com/will_echols/status/2137311387705622532?SJ=-TbNfkj1NSDGB-3T3nI...</title><link>https://www.threads.net/@choi.openai/post/DhhYkPzjRdU</link><description>주소 :
+https://x.com/will_echols/status/2137311387705622532?SJ=-TbNfkj1NSDGB-3T3nI&amp;s=20</description><pubDate>Tue, 29 Dec 2026 06:00:18 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhhYkPzjRdU</guid></item><item><title>지적재산권은 끝났다.
 
-개발자 커뮤니티를 통한 최적화가 이루어진다면 영상 생성 AI 시장에서도 DeepSeek와 같은 변화가 일어날 수 있겠네요.</description><pubDate>Mon, 28 Dec 2026 23:30:30 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dhgr9TmDJQq</guid></item><item><title>깃허브 :
-https://github.com/SandAI-org/MAGI-2</title><link>https://www.threads.net/@choi.openai/post/Dhgr-WZDPF0</link><description>깃허브 :
-https://github.com/SandAI-org/MAGI-2</description><pubDate>Mon, 28 Dec 2026 23:30:39 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dhgr-WZDPF0</guid></item><item><title>와.. 이제 아이폰으로 아이폰 앱을 개발할 수 있게 됐습니다.
+AI로 누구나 손오공과 피카츄가 등장하는 영상을 만들 수 있는 시대가 됐습니다.
 
-오픈AI가 Codex Cloud에 iOS 앱 개발 및 실시간 프리뷰 기능을 추가...</title><link>https://www.threads.net/@choi.openai/post/Dhgg5Wgj9e4</link><description>와.. 이제 아이폰으로 아이폰 앱을 개발할 수 있게 됐습니다.
+최근에는 한 개인이 단 5일 만에 AI...</title><link>https://www.threads.net/@choi.openai/post/DhhQb-Ij7yL</link><description>지적재산권은 끝났다.
 
-오픈AI가 Codex Cloud에 iOS 앱 개발 및 실시간 프리뷰 기능을 추가했습니다.
+AI로 누구나 손오공과 피카츄가 등장하는 영상을 만들 수 있는 시대가 됐습니다.
 
-별도의 Xcode 설치나 개발 환경 설정 없이 자연어로 원하는 앱을 설명하면, 채팅 화면에서 실제 앱을 조작하고 테스트하면서 지속적으로 수정할 수 있는데요.
+최근에는 한 개인이 단 5일 만에 AI로 제작한 103분 분량의 '귀멸의 칼날' 영화가 공개됐지만, 이틀 만에 삭제됐습니다.
 
-아이폰과 아이패드 앱 개발을 모두 지원하며, ChatGPT Plus, Pro, Business 사용자는 모바일과 데스크톱에서 이용할 수 있습니다.
+지금은 볼 수 없지만, 앞으로 이런 수준의 영화를 만들 수 있는 사람은 계속해서 늘어날 것입니다.
 
-이제 맥북조차 없이 아이폰 하나만 들고 다니면서 iOS 앱을 개발하는 시대가 열렸네요.</description><pubDate>Mon, 28 Dec 2026 21:54:07 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/Dhgg5Wgj9e4</guid></item><item><title>어릴 때 PC 게임을 워낙 많이 해서인지 게임을 하지 않은 지 10년이 된 것 같다. ( 최근엔 게임을 만들어 플레이하기는 하지만 )
+IP를 보유한 기업들은 이제 선택해야 합니다. 
 
-매일같이...</title><link>https://www.threads.net/@choi.openai/post/DhgT9xvjp44</link><description>어릴 때 PC 게임을 워낙 많이 해서인지 게임을 하지 않은 지 10년이 된 것 같다. ( 최근엔 게임을 만들어 플레이하기는 하지만 )
+창작물을 하나씩 삭제하며 기존의 권리를 지킬 것인지, IP를 개방하고 새로운 창작 생태계 속에서 수익을 공유할 것인지 말입니다. 🧵</description><pubDate>Tue, 29 Dec 2026 04:49:16 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhhQb-Ij7yL</guid></item><item><title>1/ 12월 26일, 103분짜리 '귀멸의 칼날' 영화가 유튜브와 커뮤니티에 올라왔습니다.
 
-매일같이 에어팟을 끼고 살았는데, 이제는 에어팟을 쓰지 않은 지도 2년이 다 되어간다.
+제작사 작품이 아니라, Ezjie라는 이용자가 닷새...</title><link>https://www.threads.net/@choi.openai/post/DhhQcpuj9A4</link><description>1/ 12월 26일, 103분짜리 '귀멸의 칼날' 영화가 유튜브와 커뮤니티에 올라왔습니다.
 
-그저 질렸던 것 같다.
+제작사 작품이 아니라, Ezjie라는 이용자가 닷새 정도 걸려 혼자 만든 AI 팬 영화입니다.
+아직 애니메이션으로 나오지 않은 마지막 결전을 Kling 4.5로 그렸고, 장면 1,519개를 이어 붙였는데요.
 
-어느 순간부터 주변의 소음은 잔잔한 백색소음이자 사람 사는 소리로 들렸고, 게임 속 세상만큼이나 현실에도 즐길 것이 많다는 걸 알게 되었다.
+이틀 뒤 유튜브 영상은 소니뮤직 재팬의 요청으로 내려갔고, 커뮤니티 영상도 저작권 신고로 재생이 막혔습니다.
+만든 사람도 자기 것이 아닌 세계와 캐릭터를 빌렸다고 인정했습니다.
 
-AI 시대의 가장 큰 위협 중 하나는 사고의 외주화일지도 모른다.
+요즘 IP는 끝났다는 이야기가 왜 나오는지 알 것 같습니다.
 
-하지만 모든 사고를 외주화할 수 있는 시대가 오더라도, 누군가는 그것마저 질려 스스로 고민하고 사유하는 즐거움을 찾아 나설 것이다.
+영화 한 편은 지울 수 있어도, 같은 일을 할 수 있는 사람은 계속 늘어나기 때문입니다.</description><pubDate>Tue, 29 Dec 2026 04:49:22 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhhQcpuj9A4</guid></item><item><title>2/ 저는 이 문제의 힌트를 AI 회사들이 돈을 버는 방식에서 찾았습니다.
 
-복잡한 속세를 잠시 벗어나 템플스테이를 하듯, 효율과 편리함이 극에 달한 시대에는 오히려 비효율과 불편함이 하나의 취향이 될 수도 있지 않을까.
+오픈AI는 12월 21일, 공개하지 않은 모델을 일부 기업에만 열어...</title><link>https://www.threads.net/@choi.openai/post/DhhQdnVD1DO</link><description>2/ 저는 이 문제의 힌트를 AI 회사들이 돈을 버는 방식에서 찾았습니다.
 
-더 이상 생각하지 않아도 되는 시대에, 생각하는 행위 자체가 하나의 즐거움이 되는 것처럼.</description><pubDate>Mon, 28 Dec 2026 20:00:51 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhgT9xvjp44</guid></item></channel></rss>
+오픈AI는 12월 21일, 공개하지 않은 모델을 일부 기업에만 열어 주는 보이저 프로그램을 시작했습니다.
+그레그 브록먼 사장은 고객이 번 매출의 일부를 받는 방식도 가격에 들어갈 수 있다고 말했는데요.
+
+엔비디아는 7월에 GPU를 판 뒤에도, 그 GPU로 번 클라우드 매출의 일부를 받는 방식을 공개했습니다.
+모델을 무료로 푼 Kimi도 빅테크가 그 모델로 번 매출의 최대 30%를 받는 협상을 했다고 로이터가 보도했습니다.
+
+한 번 팔고 끝내기보다, 먼저 쓰게 하고 성공한 만큼 나눠 받겠다는 겁니다.
+
+IP를 가진 회사도 이제 같은 선택을 앞두고 있습니다.</description><pubDate>Tue, 29 Dec 2026 04:49:29 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhhQdnVD1DO</guid></item><item><title>3/ IP도 접근권을 먼저 열 수 있다고 생각합니다.
+
+지금까지 유명 캐릭터를 정식으로 쓰려면 회사와 개별 계약을 맺어야 했습니다.
+혼자 영상이...</title><link>https://www.threads.net/@choi.openai/post/DhhQed_D91p</link><description>3/ IP도 접근권을 먼저 열 수 있다고 생각합니다.
+
+지금까지 유명 캐릭터를 정식으로 쓰려면 회사와 개별 계약을 맺어야 했습니다.
+혼자 영상이나 게임을 만드는 사람은 협상을 시작하기도 어려워서, 포기하거나 허락 없이 썼는데요.
+
+접근권을 열어 두면 순서가 바뀝니다.
+누구나 정해진 규칙 안에서 만들고, 실제로 수익이 생겼을 때만 일정 비율을 나누는 겁니다.
+
+'귀멸의 칼날' 영화에도 이런 길이 있었다면, 103분짜리 작품이 이틀 만에 사라지지는 않았을 것 같습니다.
+
+포트나이트에는 이미 레고와 오징어 게임, 케이팝 데몬 헌터스로 게임을 만드는 도구가 열려 있습니다.
+
+어차피 도용을 다 막을 수 없다면, 규칙 안에서 당당하게 쓰게 하고 함께 버는 편이 낫습니다.</description><pubDate>Tue, 29 Dec 2026 04:49:37 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhhQed_D91p</guid></item><item><title>바이브 코딩으로 게임을 개발하시는 분들은 꼭 활용해 보세요.
+
+OpenGame이 2,300개 이상의 오리지널 3D 캐릭터와 160개 이상의 애니...</title><link>https://www.threads.net/@choi.openai/post/DhhHeRsEmCL</link><description>바이브 코딩으로 게임을 개발하시는 분들은 꼭 활용해 보세요.
+
+OpenGame이 2,300개 이상의 오리지널 3D 캐릭터와 160개 이상의 애니메이션 프리셋을 제공하는 무료 라이브러리를 공개했습니다.
+
+캐릭터는 리깅까지 완료된 상태이며, FBX와 GLB 형식을 지원해 다양한 게임 엔진에서 활용할 수 있는데요.
+
+MCP, CLI, API도 무료로 제공해 Codex나 Claude Code가 게임 개발 과정에서 필요한 캐릭터를 직접 검색하고 가져올 수 있습니다. 별도의 계정이나 API 키도 필요하지 않습니다.
+
+출처 표기 없이 상업용 게임에도 활용할 수 있다고 합니다.</description><pubDate>Tue, 29 Dec 2026 03:30:56 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhhHeRsEmCL</guid></item><item><title>주소 :
+https://opengame.io/gcd</title><link>https://www.threads.net/@choi.openai/post/DhhHfk-Erxs</link><description>주소 :
+https://opengame.io/gcd</description><pubDate>Tue, 29 Dec 2026 03:31:07 +0000</pubDate><guid>https://www.threads.net/@choi.openai/post/DhhHfk-Erxs</guid></item></channel></rss>
